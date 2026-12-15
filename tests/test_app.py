@@ -407,6 +407,20 @@ class TnstcAiTestCase(unittest.TestCase):
         conn.close()
         self.assertEqual(row, ("Arjun", "arjun@example.com", "ta"))
 
+    def test_vercel_entrypoint_and_cold_start_autoseed(self) -> None:
+        fresh_db = str(Path(self.temp_dir.name) / "vercel_cold.db")
+        cold_app = create_app({"TESTING": False, "DATABASE_PATH": fresh_db})
+        with cold_app.test_client() as cold_client:
+            res = cold_client.get("/api/health")
+            self.assertEqual(res.status_code, 200)
+            counts = res.get_json()["database"]["counts"]
+            self.assertEqual(counts["bus_stops"], 171)
+            self.assertEqual(counts["routes"], 940)
+
+        import api.index as vercel_entry
+
+        self.assertIsNotNone(vercel_entry.app)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -41,14 +42,25 @@ def _parse_csv(value: str | None, default: list[str]) -> list[str]:
 
 
 def _resolve_db_path(raw_path: str | None) -> str:
-    """Resolve SQLite database path relative to project root unless absolute or :memory:."""
+    """Resolve SQLite database path; use writable temp storage automatically on Vercel."""
     target = (raw_path or "database/tnstc_ai.db").strip()
     if target == ":memory:":
         return target
+    if os.getenv("VERCEL") and not Path(target).is_absolute():
+        return str(Path(tempfile.gettempdir()) / Path(target).name)
     path_obj = Path(target)
     if not path_obj.is_absolute():
         path_obj = BASE_DIR / path_obj
     return str(path_obj)
+
+
+def _default_cors_origins() -> list[str]:
+    """Build default CORS origins including Vercel deployment URL if present."""
+    origins = ["http://127.0.0.1:5000", "http://localhost:5000"]
+    vercel_url = os.getenv("VERCEL_URL", "").strip()
+    if vercel_url:
+        origins.append(f"https://{vercel_url}")
+    return origins
 
 
 _PLACEHOLDER_KEY_MARKERS = {
@@ -85,7 +97,7 @@ class Config:
     RATE_LIMIT: str = os.getenv("RATE_LIMIT", "30/minute").strip() or "30/minute"
     CORS_ORIGINS: list[str] = _parse_csv(
         os.getenv("CORS_ORIGINS"),
-        default=["http://127.0.0.1:5000", "http://localhost:5000"],
+        default=_default_cors_origins(),
     )
 
     SUPPORTED_LANGUAGES: list[str] = _parse_csv(

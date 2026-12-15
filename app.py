@@ -32,8 +32,8 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
     """Create and configure the TNSTC AI Flask application."""
     app = Flask(
         __name__,
-        template_folder="templates",
-        static_folder="static",
+        template_folder=str(Config.BASE_DIR / "templates"),
+        static_folder=str(Config.BASE_DIR / "static"),
     )
 
     app.config.from_mapping(Config.to_dict())
@@ -47,10 +47,17 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
     cors_origins = app.config.get("CORS_ORIGINS", Config.CORS_ORIGINS)
     CORS(app, resources={r"/api/*": {"origins": cors_origins}})
 
-    # Register SQLite teardown and initialize schema if missing
+    # Register SQLite teardown, initialize schema, and auto-seed empty non-test DBs (e.g. Vercel /tmp)
     db_module.init_app(app)
     with app.app_context():
-        db_module.init_db(str(app.config["DATABASE_PATH"]))
+        db_path = str(app.config["DATABASE_PATH"])
+        db_module.init_db(db_path)
+        if not app.config.get("TESTING"):
+            health = db_module.check_db_health(db_path)
+            if health.get("connected") and health.get("counts", {}).get("bus_stops", 0) == 0:
+                from database.seed_data import seed_database
+
+                seed_database(db_path)
 
     # Register blueprints
     app.register_blueprint(web_bp)
