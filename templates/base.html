@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="{{ default_lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">{{ t('meta.title') }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-api-base="{{ request.script_root }}" data-default-lang="{{ default_lang }}">
+  <!-- Persistent Prototype Notice Banner -->
+  <div class="prototype-banner" role="region" aria-label="{{ t('disclaimer.banner') }}">
+    <div class="container prototype-banner__inner">
+      <span class="prototype-badge" aria-hidden="true">DEMO</span>
+      <p class="prototype-banner__text" data-i18n="disclaimer.banner">{{ t('disclaimer.banner') }}</p>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <nav class="container navbar" aria-label="Main Navigation">
+      <a href="{{ url_for('web.index') }}" class="brand" aria-label="TNSTC AI">
+        <svg class="brand-mark" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#tnstcBrandGrad)" />
+          <rect x="9" y="11" width="22" height="14" rx="4" stroke="#FFFFFF" stroke-width="2.2" />
+          <path d="M10 19H30" stroke="#FFFFFF" stroke-width="1.8" />
+          <circle cx="14" cy="28" r="2.2" fill="#FBBF24" />
+          <circle cx="26" cy="28" r="2.2" fill="#FBBF24" />
+          <path d="M16 14.5H24" stroke="#99F6E4" stroke-width="2" stroke-linecap="round" />
+          <defs>
+            <linearGradient id="tnstcBrandGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0B3C5D" />
+              <stop offset="1" stop-color="#0F766E" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-text">
+          <strong class="brand-name" data-i18n="meta.brand">{{ t('meta.brand') }}</strong>
+          <small class="brand-sub" data-i18n="meta.brand_sub">{{ t('meta.brand_sub') }}</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        data-i18n-aria="nav.menu_toggle"
+        aria-label="{{ t('nav.menu_toggle') }}"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <div id="navMenu" class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="{{ url_for('web.index') }}" class="nav-link {% if active_page == 'home' %}is-active{% endif %}" data-i18n="nav.home">{{ t('nav.home') }}</a></li>
+          <li><a href="{{ url_for('web.about') }}" class="nav-link {% if active_page == 'about' %}is-active{% endif %}" data-i18n="nav.about">{{ t('nav.about') }}</a></li>
+          <li><a href="{{ url_for('web.services') }}" class="nav-link {% if active_page == 'services' %}is-active{% endif %}" data-i18n="nav.services">{{ t('nav.services') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#bus-info" class="nav-link" data-i18n="nav.bus_info">{{ t('nav.bus_info') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#chatbot" class="nav-link" data-i18n="nav.chatbot">{{ t('nav.chatbot') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#contact" class="nav-link" data-i18n="nav.contact">{{ t('nav.contact') }}</a></li>
+        </ul>
+
+        <div class="lang-switch" role="group" data-i18n-aria="nav.lang_toggle_label" aria-label="{{ t('nav.lang_toggle_label') }}">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" data-i18n="nav.lang_en">{{ t('nav.lang_en') }}</button>
+          <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false" data-i18n="nav.lang_ta">{{ t('nav.lang_ta') }}</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2 class="footer-title" data-i18n="meta.brand">{{ t('meta.brand') }}</h2>
+        <p class="footer-tag" data-i18n="footer.project_tag">{{ t('footer.project_tag') }}</p>
+        <p class="footer-disclaimer" data-i18n="disclaimer.footer">{{ t('disclaimer.footer') }}</p>
+      </div>
+
+      <div class="footer-links">
+        <h3 data-i18n="footer.quick_links">{{ t('footer.quick_links') }}</h3>
+        <ul>
+          <li><a href="{{ url_for('web.index') }}" data-i18n="nav.home">{{ t('nav.home') }}</a></li>
+          <li><a href="{{ url_for('web.about') }}" data-i18n="nav.about">{{ t('nav.about') }}</a></li>
+          <li><a href="{{ url_for('web.services') }}" data-i18n="nav.services">{{ t('nav.services') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#bus-info" data-i18n="nav.bus_info">{{ t('nav.bus_info') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#chatbot" data-i18n="nav.chatbot">{{ t('nav.chatbot') }}</a></li>
+          <li><a href="{{ url_for('web.index') }}#contact" data-i18n="nav.contact">{{ t('nav.contact') }}</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-tech">
+        <p data-i18n="footer.tech_note">{{ t('footer.tech_note') }}</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Region -->
+  <div id="toastRegion" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="{{ url_for('static', filename='js/i18n.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/chat.js') }}" defer></script>
+</body>
+</html>

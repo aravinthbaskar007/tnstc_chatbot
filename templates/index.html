@@ -1,0 +1,303 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-eyebrow" data-i18n="hero.eyebrow">{{ t('hero.eyebrow') }}</span>
+      <h1 class="hero-title" data-i18n="hero.title">{{ t('hero.title') }}</h1>
+      <p class="hero-tagline" data-i18n="hero.tagline">{{ t('hero.tagline') }}</p>
+      <p class="hero-description" data-i18n="hero.description">{{ t('hero.description') }}</p>
+
+      <div class="hero-actions">
+        <a href="#chatbot" id="startChattingBtn" class="btn btn-primary" data-i18n="hero.cta_chat">{{ t('hero.cta_chat') }}</a>
+        <a href="#bus-info" id="exploreServicesBtn" class="btn btn-secondary" data-i18n="hero.cta_services">{{ t('hero.cta_services') }}</a>
+      </div>
+
+      <div class="hero-stats" aria-label="Dataset summary">
+        <div class="stat-pill">
+          <strong id="statRoutesCount">--</strong>
+          <span data-i18n="hero.stat_routes">{{ t('hero.stat_routes') }}</span>
+        </div>
+        <div class="stat-pill">
+          <strong id="statStopsCount">--</strong>
+          <span data-i18n="hero.stat_stops">{{ t('hero.stat_stops') }}</span>
+        </div>
+        <div class="stat-pill">
+          <strong>2</strong>
+          <span data-i18n="hero.stat_bilingual">{{ t('hero.stat_bilingual') }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="hero-svg" viewBox="0 0 460 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="12" y="16" width="436" height="288" rx="24" fill="url(#heroPanel)" stroke="rgba(15,118,110,0.22)" />
+        <!-- Route Line and Stops -->
+        <path d="M52 246 C125 246, 150 185, 226 185 C302 185, 325 242, 404 242" stroke="#0F766E" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" />
+        <circle cx="52" cy="246" r="10" fill="#0B3C5D" stroke="#FFFFFF" stroke-width="3" />
+        <circle cx="226" cy="185" r="10" fill="#D97706" stroke="#FFFFFF" stroke-width="3" />
+        <circle cx="404" cy="242" r="10" fill="#0F766E" stroke="#FFFFFF" stroke-width="3" />
+
+        <!-- Stop Pin Labels -->
+        <rect x="28" y="264" width="64" height="22" rx="11" fill="#0B3C5D" />
+        <rect x="192" y="148" width="68" height="22" rx="11" fill="#D97706" />
+        <rect x="364" y="260" width="70" height="22" rx="11" fill="#0F766E" />
+
+        <!-- Stylized Intercity Coach SVG -->
+        <g transform="translate(106, 54)">
+          <rect x="10" y="18" width="236" height="92" rx="18" fill="#0B3C5D" />
+          <rect x="18" y="26" width="220" height="52" rx="12" fill="#134E73" />
+          <rect x="28" y="34" width="46" height="32" rx="6" fill="#CCFBF1" />
+          <rect x="82" y="34" width="46" height="32" rx="6" fill="#CCFBF1" />
+          <rect x="136" y="34" width="46" height="32" rx="6" fill="#CCFBF1" />
+          <rect x="190" y="34" width="38" height="38" rx="6" fill="#99F6E4" />
+          <rect x="10" y="84" width="236" height="10" fill="#0F766E" />
+          <rect x="226" y="80" width="14" height="12" rx="3" fill="#FBBF24" />
+          <circle cx="64" cy="112" r="18" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" />
+          <circle cx="64" cy="112" r="6" fill="#94A3B8" />
+          <circle cx="192" cy="112" r="18" fill="#1E293B" stroke="#FFFFFF" stroke-width="4" />
+          <circle cx="192" cy="112" r="6" fill="#94A3B8" />
+          <!-- AI Signal Waves -->
+          <path d="M214 6 C228 2, 240 12, 244 26" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" />
+          <path d="M222 -6 C242 -10, 256 4, 260 22" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round" />
+        </g>
+
+        <defs>
+          <linearGradient id="heroPanel" x1="12" y1="16" x2="448" y2="304" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#F0FDFA" />
+            <stop offset="1" stop-color="#EFF6FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- Shared API-driven Datalist for Location Autocomplete -->
+<datalist id="stopOptionsList"></datalist>
+
+<!-- Bus Information Explorer -->
+<section id="bus-info" class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="bus_info.heading">{{ t('bus_info.heading') }}</h2>
+      <p data-i18n="bus_info.subheading">{{ t('bus_info.subheading') }}</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="{{ t('bus_info.heading') }}">
+      <button type="button" role="tab" id="tabRoutes" class="tab-btn is-active" aria-selected="true" aria-controls="panelRoutes" data-tab="routes" data-i18n="bus_info.tab_routes">{{ t('bus_info.tab_routes') }}</button>
+      <button type="button" role="tab" id="tabSchedules" class="tab-btn" aria-selected="false" aria-controls="panelSchedules" data-tab="schedules" data-i18n="bus_info.tab_schedules">{{ t('bus_info.tab_schedules') }}</button>
+      <button type="button" role="tab" id="tabFares" class="tab-btn" aria-selected="false" aria-controls="panelFares" data-tab="fares" data-i18n="bus_info.tab_fares">{{ t('bus_info.tab_fares') }}</button>
+      <button type="button" role="tab" id="tabStops" class="tab-btn" aria-selected="false" aria-controls="panelStops" data-tab="stops" data-i18n="bus_info.tab_stops">{{ t('bus_info.tab_stops') }}</button>
+    </div>
+
+    <!-- Tab Panel 1: Route Search -->
+    <div id="panelRoutes" role="tabpanel" aria-labelledby="tabRoutes" class="tab-panel is-active">
+      <form id="routeSearchForm" class="search-form card" novalidate>
+        <div class="form-row">
+          <div class="field-group">
+            <label for="routeFrom" data-i18n="bus_info.label_from">{{ t('bus_info.label_from') }}</label>
+            <input id="routeFrom" name="from" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_from" placeholder="{{ t('bus_info.placeholder_from') }}" autocomplete="off">
+          </div>
+          <div class="swap-wrap">
+            <button type="button" id="swapRouteBtn" class="btn-icon" data-i18n-aria="bus_info.btn_swap" aria-label="{{ t('bus_info.btn_swap') }}" title="Swap">&#8646;</button>
+          </div>
+          <div class="field-group">
+            <label for="routeTo" data-i18n="bus_info.label_to">{{ t('bus_info.label_to') }}</label>
+            <input id="routeTo" name="to" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_to" placeholder="{{ t('bus_info.placeholder_to') }}" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="routeDate" data-i18n="bus_info.label_date">{{ t('bus_info.label_date') }}</label>
+            <input id="routeDate" name="date" type="date">
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="bus_info.btn_search">{{ t('bus_info.btn_search') }}</button>
+          <button type="button" id="routeResetBtn" class="btn btn-ghost" data-i18n="bus_info.btn_reset">{{ t('bus_info.btn_reset') }}</button>
+        </div>
+      </form>
+      <div id="routeResults" class="results-container" aria-live="polite"></div>
+    </div>
+
+    <!-- Tab Panel 2: Bus Timings -->
+    <div id="panelSchedules" role="tabpanel" aria-labelledby="tabSchedules" class="tab-panel" hidden>
+      <form id="scheduleSearchForm" class="search-form card" novalidate>
+        <div class="form-row form-row--4">
+          <div class="field-group">
+            <label for="schedFrom" data-i18n="bus_info.label_from">{{ t('bus_info.label_from') }}</label>
+            <input id="schedFrom" name="from" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_from" placeholder="{{ t('bus_info.placeholder_from') }}" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="schedTo" data-i18n="bus_info.label_to">{{ t('bus_info.label_to') }}</label>
+            <input id="schedTo" name="to" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_to" placeholder="{{ t('bus_info.placeholder_to') }}" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="schedDate" data-i18n="bus_info.label_date">{{ t('bus_info.label_date') }}</label>
+            <input id="schedDate" name="date" type="date">
+          </div>
+          <div class="field-group">
+            <label for="schedBusType" data-i18n="bus_info.label_bus_type">{{ t('bus_info.label_bus_type') }}</label>
+            <select id="schedBusType" name="bus_type">
+              <option value="" data-i18n="bus_info.all_bus_types">{{ t('bus_info.all_bus_types') }}</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="bus_info.btn_search">{{ t('bus_info.btn_search') }}</button>
+          <button type="button" id="schedResetBtn" class="btn btn-ghost" data-i18n="bus_info.btn_reset">{{ t('bus_info.btn_reset') }}</button>
+        </div>
+      </form>
+      <div id="scheduleResults" class="results-container" aria-live="polite"></div>
+    </div>
+
+    <!-- Tab Panel 3: Fare Information -->
+    <div id="panelFares" role="tabpanel" aria-labelledby="tabFares" class="tab-panel" hidden>
+      <form id="fareSearchForm" class="search-form card" novalidate>
+        <div class="form-row form-row--3">
+          <div class="field-group">
+            <label for="fareFrom" data-i18n="bus_info.label_from">{{ t('bus_info.label_from') }}</label>
+            <input id="fareFrom" name="from" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_from" placeholder="{{ t('bus_info.placeholder_from') }}" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="fareTo" data-i18n="bus_info.label_to">{{ t('bus_info.label_to') }}</label>
+            <input id="fareTo" name="to" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_to" placeholder="{{ t('bus_info.placeholder_to') }}" autocomplete="off">
+          </div>
+          <div class="field-group">
+            <label for="fareBusType" data-i18n="bus_info.label_bus_type">{{ t('bus_info.label_bus_type') }}</label>
+            <select id="fareBusType" name="bus_type">
+              <option value="" data-i18n="bus_info.all_bus_types">{{ t('bus_info.all_bus_types') }}</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="bus_info.btn_search">{{ t('bus_info.btn_search') }}</button>
+          <button type="button" id="fareResetBtn" class="btn btn-ghost" data-i18n="bus_info.btn_reset">{{ t('bus_info.btn_reset') }}</button>
+        </div>
+      </form>
+      <div id="fareResults" class="results-container" aria-live="polite"></div>
+    </div>
+
+    <!-- Tab Panel 4: Bus Stops -->
+    <div id="panelStops" role="tabpanel" aria-labelledby="tabStops" class="tab-panel" hidden>
+      <form id="stopSearchForm" class="search-form card" novalidate>
+        <div class="form-row form-row--1">
+          <div class="field-group">
+            <label for="stopQueryInput" data-i18n="bus_info.label_stop_query">{{ t('bus_info.label_stop_query') }}</label>
+            <input id="stopQueryInput" name="q" type="text" list="stopOptionsList" data-i18n-placeholder="bus_info.placeholder_stop_query" placeholder="{{ t('bus_info.placeholder_stop_query') }}" autocomplete="off">
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="bus_info.btn_search">{{ t('bus_info.btn_search') }}</button>
+          <button type="button" id="stopResetBtn" class="btn btn-ghost" data-i18n="bus_info.btn_reset">{{ t('bus_info.btn_reset') }}</button>
+        </div>
+      </form>
+      <div id="stopResults" class="results-container" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- AI Chatbot Section -->
+<section id="chatbot" class="section section--tinted">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="chatbot.heading">{{ t('chatbot.heading') }}</h2>
+      <p data-i18n="chatbot.subheading">{{ t('chatbot.subheading') }}</p>
+    </div>
+
+    <div class="chat-shell card">
+      <div class="chat-toolbar">
+        <span class="chat-status-pill" data-i18n="chatbot.badge_grounded">{{ t('chatbot.badge_grounded') }}</span>
+        <button type="button" id="clearChatBtn" class="btn btn-ghost btn-sm" data-i18n="chatbot.btn_clear">{{ t('chatbot.btn_clear') }}</button>
+      </div>
+
+      <div id="chatMessages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions" tabindex="0"></div>
+
+      <div id="typingIndicator" class="typing-indicator" hidden>
+        <span class="typing-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-i18n="chatbot.typing">{{ t('chatbot.typing') }}</span>
+      </div>
+
+      <div class="suggested-chips-wrap">
+        <p class="chips-label" data-i18n="chatbot.chips_heading">{{ t('chatbot.chips_heading') }}</p>
+        <div id="suggestedChips" class="suggested-chips" role="list"></div>
+      </div>
+
+      <form id="chatForm" class="chat-form" novalidate>
+        <label for="chatInput" class="sr-only" data-i18n="chatbot.input_label">{{ t('chatbot.input_label') }}</label>
+        <div class="chat-input-wrap">
+          <textarea
+            id="chatInput"
+            rows="2"
+            data-i18n-placeholder="chatbot.input_placeholder"
+            placeholder="{{ t('chatbot.input_placeholder') }}"
+            maxlength="{{ public_config.max_message_length }}"
+          ></textarea>
+          <button type="submit" id="chatSendBtn" class="btn btn-primary" data-i18n="chatbot.btn_send">{{ t('chatbot.btn_send') }}</button>
+        </div>
+        <div class="chat-form-meta">
+          <span class="chat-hint" data-i18n="chatbot.hint_enter">{{ t('chatbot.hint_enter') }}</span>
+          <span id="chatCharCounter" class="char-counter">0 / {{ public_config.max_message_length }}</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Ticket Booking Guidance Section -->
+<section id="booking-guidance" class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="booking.heading">{{ t('booking.heading') }}</h2>
+      <p data-i18n="booking.subheading">{{ t('booking.subheading') }}</p>
+    </div>
+
+    <div class="alert-box alert-box--warning" role="note">
+      <p data-i18n="booking.prototype_notice">{{ t('booking.prototype_notice') }}</p>
+    </div>
+
+    <div id="bookingStepsGrid" class="steps-grid"></div>
+
+    <div id="bookingLinkArea" class="booking-link-area"></div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section section--tinted">
+  <div class="container container--narrow">
+    <div class="section-header">
+      <h2 data-i18n="contact.heading">{{ t('contact.heading') }}</h2>
+      <p data-i18n="contact.subheading">{{ t('contact.subheading') }}</p>
+    </div>
+
+    <form id="contactForm" class="card contact-form" novalidate>
+      <div class="form-row form-row--2">
+        <div class="field-group">
+          <label for="contactName" data-i18n="contact.label_name">{{ t('contact.label_name') }}</label>
+          <input id="contactName" name="name" type="text" required maxlength="100" data-i18n-placeholder="contact.placeholder_name" placeholder="{{ t('contact.placeholder_name') }}">
+        </div>
+        <div class="field-group">
+          <label for="contactEmail" data-i18n="contact.label_email">{{ t('contact.label_email') }}</label>
+          <input id="contactEmail" name="email" type="email" required maxlength="150" data-i18n-placeholder="contact.placeholder_email" placeholder="{{ t('contact.placeholder_email') }}">
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="contactSubject" data-i18n="contact.label_subject">{{ t('contact.label_subject') }}</label>
+        <input id="contactSubject" name="subject" type="text" required maxlength="160" data-i18n-placeholder="contact.placeholder_subject" placeholder="{{ t('contact.placeholder_subject') }}">
+      </div>
+
+      <div class="field-group">
+        <label for="contactMessage" data-i18n="contact.label_message">{{ t('contact.label_message') }}</label>
+        <textarea id="contactMessage" name="message" rows="4" required maxlength="2000" data-i18n-placeholder="contact.placeholder_message" placeholder="{{ t('contact.placeholder_message') }}"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" id="contactSubmitBtn" class="btn btn-primary" data-i18n="contact.btn_submit">{{ t('contact.btn_submit') }}</button>
+      </div>
+      <div id="contactFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+{% endblock %}

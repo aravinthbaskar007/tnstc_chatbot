@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <h1 data-i18n="about_page.heading">{{ t('about_page.heading') }}</h1>
+    <p class="page-subtitle" data-i18n="about_page.subtitle">{{ t('about_page.subtitle') }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container stack-lg">
+    <article class="card">
+      <h2 data-i18n="about_page.overview_title">{{ t('about_page.overview_title') }}</h2>
+      <p data-i18n="about_page.overview_body">{{ t('about_page.overview_body') }}</p>
+    </article>
+
+    <article class="card">
+      <h2 data-i18n="about_page.principles_title">{{ t('about_page.principles_title') }}</h2>
+      <ul id="aboutPrinciplesList" class="bullet-list"></ul>
+    </article>
+
+    <article class="card card--warning">
+      <h2 data-i18n="about_page.limitations_title">{{ t('about_page.limitations_title') }}</h2>
+      <ul id="aboutLimitationsList" class="bullet-list"></ul>
+    </article>
+  </div>
+</section>
+{% endblock %}

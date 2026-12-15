@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "TNSTC AI – Intelligent Bus Information & Passenger Assistance",
+    "brand": "TNSTC AI",
+    "brand_sub": "Smart Transit Assistant"
+  },
+  "disclaimer": {
+    "banner": "Student project prototype. Not an official TNSTC service. Sample data is for demonstration.",
+    "footer": "Student project prototype. Not an official TNSTC service. Sample data is for demonstration. Do not rely on sample records for final travel without checking the official portal.",
+    "badge_demo": "Demo Data",
+    "badge_verified": "Verified"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "bus_info": "Bus Information",
+    "chatbot": "Chatbot",
+    "contact": "Contact",
+    "lang_toggle_label": "Switch Language",
+    "lang_en": "English",
+    "lang_ta": "தமிழ்",
+    "menu_toggle": "Toggle navigation menu"
+  },
+  "hero": {
+    "eyebrow": "AI-Powered Tamil Nadu Transit Guide (Prototype)",
+    "title": "Your Smart Companion for Bus Travel",
+    "tagline": "Your Intelligent Bus Travel Assistant",
+    "description": "Get bus routes, timings, fare information and travel assistance through an AI-powered chatbot.",
+    "cta_chat": "Start Chatting",
+    "cta_services": "Explore Bus Services",
+    "stat_routes": "Demo Corridors",
+    "stat_stops": "Major Bus Stands",
+    "stat_bilingual": "English & தமிழ்"
+  },
+  "bus_info": {
+    "heading": "Bus Information Explorer",
+    "subheading": "Search routes, schedules, fares, and bus stands directly from the SQLite database. Every entry displays its source and verification status.",
+    "tab_routes": "Route Search",
+    "tab_schedules": "Bus Timings",
+    "tab_fares": "Fare Information",
+    "tab_stops": "Bus Stops",
+    "label_from": "From (Origin)",
+    "placeholder_from": "e.g. Chennai, Trichy, திருச்சி",
+    "label_to": "To (Destination)",
+    "placeholder_to": "e.g. Madurai, Kovai, மதுரை",
+    "label_date": "Journey Date (Optional)",
+    "label_bus_type": "Bus Type (Optional)",
+    "all_bus_types": "All Bus Types",
+    "label_stop_query": "Search Bus Stand or District",
+    "placeholder_stop_query": "e.g. Kilambakkam, Trichy, கோவை",
+    "btn_search": "Search",
+    "btn_reset": "Reset",
+    "btn_swap": "Swap origin and destination",
+    "loading": "Loading transit records...",
+    "empty_routes": "No matching routes found in the current database. Try another origin or destination (such as Chennai, Madurai, Coimbatore, Trichy, Salem, or Ooty).",
+    "empty_schedules": "No bus timings matched your filters.",
+    "empty_fares": "No fare records matched your filters.",
+    "empty_stops": "No bus stands matched your search.",
+    "error_fetch": "Unable to load records right now. Please try again.",
+    "error_route_params": "Please enter at least an Origin or Destination before searching.",
+    "field_service": "Service",
+    "field_departure": "Departure",
+    "field_arrival": "Arrival",
+    "field_days": "Operating Days",
+    "field_via": "Via",
+    "field_distance": "Distance",
+    "field_duration": "Est. Duration",
+    "field_fare": "Fare",
+    "field_bus_type": "Bus Type",
+    "field_route": "Route",
+    "field_source": "Source",
+    "field_updated": "Last Updated",
+    "field_district": "District",
+    "field_facilities": "Facilities",
+    "field_travel_info": "Travel Notes",
+    "field_serving_routes": "Connected Routes",
+    "fare_not_verified": "Fare not verified",
+    "schedule_none": "No sample schedule listed for this date filter.",
+    "km_unit": "km"
+  },
+  "chatbot": {
+    "heading": "Ask TNSTC AI Assistant",
+    "subheading": "Ask in English or Tamil about routes, timings, fares, bus stands, or booking steps. Replies are strictly grounded in our database.",
+    "welcome": "Vanakkam! I am TNSTC AI, your student-project bus travel assistant. Ask me about demo routes, timings, fares, bus stands, or how official TNSTC ticket booking works.",
+    "chips_heading": "Suggested Questions",
+    "suggested_questions": [
+      "What buses run from Chennai to Madurai?",
+      "Show bus timings from Chennai to Coimbatore",
+      "What is the bus fare from Chennai to Trichy?",
+      "Tell me about Madurai Mattuthavani bus stand",
+      "Are there buses from Coimbatore to Ooty?",
+      "How do I book an official TNSTC bus ticket?",
+      "What ID proof and luggage rules should I follow?"
+    ],
+    "input_label": "Type your travel question",
+    "input_placeholder": "Ask about routes, timings, fares, or bus stands (English or தமிழ்)...",
+    "btn_send": "Send",
+    "btn_clear": "Clear Chat",
+    "typing": "TNSTC AI is checking the database and composing a reply...",
+    "hint_enter": "Press Enter to send, Shift+Enter for a new line.",
+    "char_unit": "chars",
+    "error_empty": "Please enter a question before sending.",
+    "error_too_long": "Your message exceeds the maximum character limit.",
+    "error_generic": "Unable to reach the AI assistant right now. Please try again or use the search tabs above.",
+    "cleared_toast": "Conversation cleared.",
+    "badge_grounded": "Database-Grounded Reply",
+    "meta_records": "Matched DB records"
+  },
+  "booking": {
+    "heading": "Ticket Booking Guidance",
+    "subheading": "Follow these steps to reserve seats through official Tamil Nadu State Transport Corporation channels.",
+    "prototype_notice": "Important: This prototype does NOT book seats, process payments, or issue tickets. It is an educational information assistant only.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Search Your Route & Date",
+        "desc": "Enter your boarding point, destination, and journey date on the official TNSTC e-ticketing portal or mobile app."
+      },
+      {
+        "num": "02",
+        "title": "Choose Bus Service & Class",
+        "desc": "Compare departure timings and service classes (Express, Ultra Deluxe, AC Seater, or AC Sleeper)."
+      },
+      {
+        "num": "03",
+        "title": "Check Live Seat Availability",
+        "desc": "Verify real-time seat layouts, boarding point details, and total fare including reservation charges on the official site."
+      },
+      {
+        "num": "04",
+        "title": "Confirm & Pay Officially",
+        "desc": "Enter passenger details, complete payment securely on the official portal, and keep your e-ticket with a valid photo ID."
+      }
+    ],
+    "official_cta": "Open Official Booking Portal",
+    "no_url_notice": "Official booking link is not configured in this demo environment (BOOKING_URL is empty in .env)."
+  },
+  "contact": {
+    "heading": "Feedback & Project Contact",
+    "subheading": "Send feedback, report missing demo routes, or share suggestions for this academic prototype.",
+    "label_name": "Full Name",
+    "placeholder_name": "Enter your name",
+    "label_email": "Email Address",
+    "placeholder_email": "you@example.com",
+    "label_subject": "Subject",
+    "placeholder_subject": "e.g. Suggestion for route dataset",
+    "label_message": "Message",
+    "placeholder_message": "Write your feedback or question...",
+    "btn_submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Thank you! Your message has been saved to the project database.",
+    "error_validation": "Please fill in all fields with a valid email address.",
+    "error_submit": "Could not submit your message right now. Please try again."
+  },
+  "about_page": {
+    "heading": "About TNSTC AI",
+    "subtitle": "An academic full-stack & AI engineering prototype for bilingual passenger assistance.",
+    "overview_title": "Project Overview",
+    "overview_body": "TNSTC AI is a college final-year project demonstrating how structured SQLite transit data and Retrieval-Augmented Generation (RAG) with Google Gemini can assist bus passengers in both English and Tamil without fabricating schedules or fares.",
+    "principles_title": "Core Design Principles",
+    "principles": [
+      "Zero Hardcoded Transport Data: All stops, aliases, routes, schedules, fares, and FAQs live in SQLite loaded from editable JSON seed files.",
+      "Strict Grounding & Honesty: Every record carries source, is_verified, and last_updated metadata. When verified data is absent, the AI states so plainly.",
+      "Full Bilingual Experience: Seamless English and Tamil UI switching without page reload, plus Tamil place-alias resolution (e.g., திருச்சி / Trichy / Tiruchirappalli).",
+      "Security & Configuration Hygiene: Secrets and model names are loaded solely from environment variables via python-dotenv."
+    ],
+    "limitations_title": "Known Limitations",
+    "limitations": [
+      "Uses sample demonstration data (is_verified = 0) unless an administrator imports verified official records.",
+      "No real-time GPS bus tracking, live seat inventory, ticket booking, or payment gateway integration.",
+      "AI chatbot responses require a valid GEMINI_API_KEY configured in the server .env file."
+    ]
+  },
+  "services_page": {
+    "heading": "Passenger Assistance Services",
+    "subtitle": "Explore every capability built into the TNSTC AI platform.",
+    "cards": [
+      {
+        "title": "Bilingual Route Search",
+        "desc": "Search corridors by English or Tamil city names and common aliases (such as Kovai, Trichy, Nellai, or திருச்சி)."
+      },
+      {
+        "title": "Schedule & Timing Lookup",
+        "desc": "Filter sample departures by origin, destination, optional travel date, and service class."
+      },
+      {
+        "title": "Transparent Fare Directory",
+        "desc": "Inspect class-wise fares with explicit Verified / Demo badges and clear 'Fare not verified' notices when absent."
+      },
+      {
+        "title": "Major Bus Stand Guide",
+        "desc": "Discover terminal facilities, district details, connected corridors, and local transit notes."
+      },
+      {
+        "title": "Gemini AI Travel Chatbot",
+        "desc": "Ask natural-language questions in English or Tamil with multi-turn session memory grounded strictly in SQLite."
+      },
+      {
+        "title": "Official Booking Guidance",
+        "desc": "Step-by-step instructions for reserving tickets safely on official transport portals without misleading claims."
+      }
+    ],
+    "cta_try": "Try Services on Home Page"
+  },
+  "footer": {
+    "project_tag": "College Final-Year Project Prototype",
+    "quick_links": "Quick Links",
+    "tech_note": "Built with Python, Flask, SQLite & Google Gemini SDK"
+  }
+}

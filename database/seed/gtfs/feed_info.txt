@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version
+"reclaim.city (unofficial, from the TNSTC/SETC public booking timetables)",https://maps.reclaim.city/tnstc/,en,20261121,20270520,20261121

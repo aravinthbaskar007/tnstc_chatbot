@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "python -m database.seed_data && gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 app:app"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 60
+restartPolicyType = "ON_FAILURE"

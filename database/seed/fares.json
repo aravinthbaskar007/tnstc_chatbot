@@ -1,0 +1,280 @@
+{
+  "_metadata": {
+    "notice": "DEMONSTRATION DATA ONLY. Fares below are illustrative sample figures for academic demonstration and NOT official TNSTC tariffs. Entries with null fare_inr intentionally demonstrate unverified/unavailable fare handling.",
+    "default_source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+    "is_verified": 0,
+    "last_updated": "2026-12-01"
+  },
+  "fares": [
+    {
+      "route_code": "R-CHN-MDU",
+      "bus_type": "Express",
+      "fare_inr": 445.0,
+      "concession_note_en": "Demo base fare estimate; check official portal for exact stage tariff.",
+      "concession_note_ta": "மாதிரி அடிப்படைக் கட்டண மதிப்பீடு; துல்லியமான கட்டணத்திற்கு அதிகாரப்பூர்வ தளத்தைப் பார்க்கவும்.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-MDU",
+      "bus_type": "Super Deluxe",
+      "fare_inr": 540.0,
+      "concession_note_en": "Demo base fare estimate; reservation fees may apply officially.",
+      "concession_note_ta": "மாதிரி கட்டண மதிப்பீடு; அதிகாரப்பூர்வ முன்பதிவுக் கட்டணம் கூடுதலாக இருக்கலாம்.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-MDU",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 610.0,
+      "concession_note_en": "Demo base fare estimate.",
+      "concession_note_ta": "மாதிரி அடிப்படைக் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-MDU",
+      "bus_type": "AC Sleeper",
+      "fare_inr": 980.0,
+      "concession_note_en": "Demo AC sleeper fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி ஸ்லீப்பர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-CBE",
+      "bus_type": "AC Seater",
+      "fare_inr": 790.0,
+      "concession_note_en": "Demo AC seater fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி சீட்டர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-CBE",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 650.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-CBE",
+      "bus_type": "AC Sleeper",
+      "fare_inr": 1080.0,
+      "concession_note_en": "Demo AC sleeper fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி ஸ்லீப்பர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TRY",
+      "bus_type": "Express",
+      "fare_inr": 310.0,
+      "concession_note_en": "Demo Express fare estimate.",
+      "concession_note_ta": "மாதிரி எக்ஸ்பிரஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TRY",
+      "bus_type": "Super Deluxe",
+      "fare_inr": 370.0,
+      "concession_note_en": "Demo Super Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி சூப்பர் டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TRY",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 430.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-SLM",
+      "bus_type": "Express",
+      "fare_inr": 325.0,
+      "concession_note_en": "Demo Express fare estimate.",
+      "concession_note_ta": "மாதிரி எக்ஸ்பிரஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-SLM",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 440.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-SLM",
+      "bus_type": "AC Seater",
+      "fare_inr": 520.0,
+      "concession_note_en": "Demo AC seater fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி சீட்டர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TVL",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 760.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TVL",
+      "bus_type": "AC Sleeper",
+      "fare_inr": 1240.0,
+      "concession_note_en": "Demo AC sleeper fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி ஸ்லீப்பர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-CBE",
+      "bus_type": "Express",
+      "fare_inr": 235.0,
+      "concession_note_en": "Demo Express fare estimate.",
+      "concession_note_ta": "மாதிரி எக்ஸ்பிரஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-CBE",
+      "bus_type": "Super Deluxe",
+      "fare_inr": 285.0,
+      "concession_note_en": "Demo Super Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி சூப்பர் டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-CBE",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 330.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CBE-OTY",
+      "bus_type": "Express",
+      "fare_inr": 120.0,
+      "concession_note_en": "Demo hill-route fare estimate.",
+      "concession_note_ta": "மாதிரி மலைப்பாதை கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CBE-OTY",
+      "bus_type": "Ordinary",
+      "fare_inr": 95.0,
+      "concession_note_en": "Demo hill-route ordinary fare estimate.",
+      "concession_note_ta": "மாதிரி மலைப்பாதை சாதாரணக் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-TRY-TNJ",
+      "bus_type": "Express",
+      "fare_inr": 65.0,
+      "concession_note_en": "Demo short-haul fare estimate.",
+      "concession_note_ta": "மாதிரி குறுகிய தூரக் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-KKM",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": 880.0,
+      "concession_note_en": "Demo Ultra Deluxe fare estimate.",
+      "concession_note_ta": "மாதிரி அல்ட்ரா டீலக்ஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-KKM",
+      "bus_type": "AC Sleeper",
+      "fare_inr": 1390.0,
+      "concession_note_en": "Demo AC sleeper fare estimate.",
+      "concession_note_ta": "மாதிரி ஏசி ஸ்லீப்பர் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-RMD",
+      "bus_type": "Express",
+      "fare_inr": 195.0,
+      "concession_note_en": "Demo Express fare estimate.",
+      "concession_note_ta": "மாதிரி எக்ஸ்பிரஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-RMD",
+      "bus_type": "AC Seater",
+      "fare_inr": null,
+      "concession_note_en": "Fare not verified in sample dataset; check official counter or portal.",
+      "concession_note_ta": "மாதிரி தரவில் கட்டணம் சரிபார்க்கப்படவில்லை; அதிகாரப்பூர்வ கவுண்டர் அல்லது இணையதளத்தில் சரிபார்க்கவும்.",
+      "source": "DEMONSTRATION DATA - Fare Pending Verification",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-VLR",
+      "bus_type": "Express",
+      "fare_inr": 155.0,
+      "concession_note_en": "Demo Express fare estimate.",
+      "concession_note_ta": "மாதிரி எக்ஸ்பிரஸ் கட்டண மதிப்பீடு.",
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-VLR",
+      "bus_type": "Ultra Deluxe",
+      "fare_inr": null,
+      "concession_note_en": "Fare not verified in sample dataset.",
+      "concession_note_ta": "மாதிரி தரவில் கட்டணம் சரிபார்க்கப்படவில்லை.",
+      "source": "DEMONSTRATION DATA - Fare Pending Verification",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    }
+  ]
+}

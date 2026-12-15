@@ -1,0 +1,8 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+SETC,State Express Transport Corporation Tamil Nadu Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-COI,Tamil Nadu State Transport Corporation (Coimbatore) Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-KUM,Tamil Nadu State Transport Corporation (Kumbakonam) Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-MAD,Tamil Nadu State Transport Corporation (Madurai) Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-SAL,Tamil Nadu State Transport Corporation (Salem) Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-TIR,Tamil Nadu State Transport Corporation (Tirunelveli) Ltd,https://www.tnstc.in/,Asia/Kolkata,en
+TNSTC-VIL,Tamil Nadu State Transport Corporation (Villupuram) Ltd,https://www.tnstc.in/,Asia/Kolkata,en

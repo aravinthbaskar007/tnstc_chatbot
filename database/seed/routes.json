@@ -1,0 +1,251 @@
+{
+  "_metadata": {
+    "notice": "DEMONSTRATION DATA ONLY. These bus routes are sample records created for a college project prototype and are NOT verified official TNSTC data.",
+    "default_source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+    "is_verified": 0,
+    "last_updated": "2026-12-01"
+  },
+  "routes": [
+    {
+      "route_code": "R-CHN-MDU",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "MDU-MGR",
+      "route_name_en": "Chennai Kilambakkam to Madurai Mattuthavani",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - மதுரை மாட்டுத்தாவணி",
+      "via_en": "Tindivanam, Villupuram, Trichy, Melur",
+      "via_ta": "திண்டிவனம், விழுப்புரம், திருச்சி, மேலூர்",
+      "distance_km": 430,
+      "estimated_duration_en": "7h 30m to 8h 30m (demo estimate)",
+      "estimated_duration_ta": "7 மணி 30 நிமிடம் முதல் 8 மணி 30 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Frequent day and overnight services shown in sample dataset.",
+      "frequency_note_ta": "மாதிரி தரவில் பகல் மற்றும் இரவு நேரப் பேருந்துகள் உள்ளன.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "TRY-CTR", "stop_order": 2, "approx_offset_minutes": 300},
+        {"stop_code": "MDU-MGR", "stop_order": 3, "approx_offset_minutes": 480}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-CBE",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "CBE-GP",
+      "route_name_en": "Chennai Kilambakkam to Coimbatore Gandhipuram",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - கோயம்புத்தூர் காந்திபுரம்",
+      "via_en": "Villupuram, Ulundurpet, Salem, Erode, Avinashi",
+      "via_ta": "விழுப்புரம், உளுந்தூர்பேட்டை, சேலம், ஈரோடு, அவிநாசி",
+      "distance_km": 480,
+      "estimated_duration_en": "8h 30m to 9h 30m (demo estimate)",
+      "estimated_duration_ta": "8 மணி 30 நிமிடம் முதல் 9 மணி 30 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Daytime express and overnight sleeper services in sample dataset.",
+      "frequency_note_ta": "மாதிரி தரவில் பகல் விரைவு மற்றும் இரவு படுக்கை வசதி பேருந்துகள் உள்ளன.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "SLM-NEW", "stop_order": 2, "approx_offset_minutes": 330},
+        {"stop_code": "ERD-CTR", "stop_order": 3, "approx_offset_minutes": 405},
+        {"stop_code": "CBE-GP", "stop_order": 4, "approx_offset_minutes": 540}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TRY",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "TRY-CTR",
+      "route_name_en": "Chennai Kilambakkam to Trichy Central",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - திருச்சி மத்திய பேருந்து நிலையம்",
+      "via_en": "Melmaruvathur, Tindivanam, Villupuram, Perambalur",
+      "via_ta": "மேல்மருவத்தூர், திண்டிவனம், விழுப்புரம், பெரம்பலூர்",
+      "distance_km": 295,
+      "estimated_duration_en": "5h 00m to 5h 45m (demo estimate)",
+      "estimated_duration_ta": "5 மணி முதல் 5 மணி 45 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Regular corridor departures in sample dataset.",
+      "frequency_note_ta": "மாதிரி தரவில் வழக்கமான இடைவெளியில் பேருந்துகள் உள்ளன.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "TRY-CTR", "stop_order": 2, "approx_offset_minutes": 320}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-SLM",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "SLM-NEW",
+      "route_name_en": "Chennai Kilambakkam to Salem New Bus Stand",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - சேலம் புதிய பேருந்து நிலையம்",
+      "via_en": "Tindivanam, Villupuram, Kallakurichi, Attur",
+      "via_ta": "திண்டிவனம், விழுப்புரம், கள்ளக்குறிச்சி, ஆத்தூர்",
+      "distance_km": 310,
+      "estimated_duration_en": "5h 30m to 6h 15m (demo estimate)",
+      "estimated_duration_ta": "5 மணி 30 நிமிடம் முதல் 6 மணி 15 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Morning, afternoon, and night sample services.",
+      "frequency_note_ta": "காலை, மதியம் மற்றும் இரவு நேர மாதிரி சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "SLM-NEW", "stop_order": 2, "approx_offset_minutes": 345}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-TVL",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "TVL-NEW",
+      "route_name_en": "Chennai Kilambakkam to Tirunelveli New Bus Stand",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - திருநெல்வேலி புதிய பேருந்து நிலையம்",
+      "via_en": "Villupuram, Trichy, Madurai, Virudhunagar, Kovilpatti",
+      "via_ta": "விழுப்புரம், திருச்சி, மதுரை, விருதுநகர், கோவில்பட்டி",
+      "distance_km": 590,
+      "estimated_duration_en": "10h 00m to 11h 15m (demo estimate)",
+      "estimated_duration_ta": "10 மணி முதல் 11 மணி 15 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Overnight long-distance SETC sample departures.",
+      "frequency_note_ta": "நீண்ட தூர இரவு நேர SETC மாதிரி சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "TRY-CTR", "stop_order": 2, "approx_offset_minutes": 300},
+        {"stop_code": "MDU-MGR", "stop_order": 3, "approx_offset_minutes": 480},
+        {"stop_code": "TVL-NEW", "stop_order": 4, "approx_offset_minutes": 645}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-CBE",
+      "origin_code": "MDU-MGR",
+      "destination_code": "CBE-GP",
+      "route_name_en": "Madurai Mattuthavani to Coimbatore Gandhipuram",
+      "route_name_ta": "மதுரை மாட்டுத்தாவணி - கோயம்புத்தூர் காந்திபுரம்",
+      "via_en": "Dindigul, Oddanchatram, Palani, Udumalpet, Pollachi",
+      "via_ta": "திண்டுக்கல், ஒட்டன்சத்திரம், பழனி, உடுமலைப்பேட்டை, பொள்ளாச்சி",
+      "distance_km": 215,
+      "estimated_duration_en": "4h 30m to 5h 15m (demo estimate)",
+      "estimated_duration_ta": "4 மணி 30 நிமிடம் முதல் 5 மணி 15 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Day and evening intercity sample services.",
+      "frequency_note_ta": "பகல் மற்றும் மாலை நேர நகரங்களுக்கிடையேயான மாதிரி பேருந்துகள்.",
+      "intermediate_stops": [
+        {"stop_code": "MDU-MGR", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "CBE-UKD", "stop_order": 2, "approx_offset_minutes": 270},
+        {"stop_code": "CBE-GP", "stop_order": 3, "approx_offset_minutes": 290}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CBE-OTY",
+      "origin_code": "CBE-UKD",
+      "destination_code": "OTY-STD",
+      "route_name_en": "Coimbatore Ukkadam to Ooty Central",
+      "route_name_ta": "கோயம்புத்தூர் உக்கடம் - ஊட்டி மத்திய பேருந்து நிலையம்",
+      "via_en": "Gandhipuram, Mettupalayam, Coonoor",
+      "via_ta": "காந்திபுரம், மேட்டுப்பாளையம், குன்னூர்",
+      "distance_km": 90,
+      "estimated_duration_en": "3h 00m to 3h 30m (demo estimate)",
+      "estimated_duration_ta": "3 மணி முதல் 3 மணி 30 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Hill-route daytime services in sample dataset.",
+      "frequency_note_ta": "மாதிரி தரவில் பகல் நேர மலைப்பாதை பேருந்துகள்.",
+      "intermediate_stops": [
+        {"stop_code": "CBE-UKD", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "CBE-GP", "stop_order": 2, "approx_offset_minutes": 25},
+        {"stop_code": "OTY-STD", "stop_order": 3, "approx_offset_minutes": 195}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-TRY-TNJ",
+      "origin_code": "TRY-CTR",
+      "destination_code": "TNJ-NEW",
+      "route_name_en": "Trichy Central to Thanjavur New Bus Stand",
+      "route_name_ta": "திருச்சி மத்திய பேருந்து நிலையம் - தஞ்சாவூர் புதிய பேருந்து நிலையம்",
+      "via_en": "Thuvakudi, Sengipatti, Vallam",
+      "via_ta": "துவாக்குடி, செங்கிப்பட்டி, வல்லம்",
+      "distance_km": 58,
+      "estimated_duration_en": "1h 15m to 1h 35m (demo estimate)",
+      "estimated_duration_ta": "1 மணி 15 நிமிடம் முதல் 1 மணி 35 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Short-haul delta corridor sample services.",
+      "frequency_note_ta": "குறுகிய தூர டெல்டா வழித்தட மாதிரி சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "TRY-CTR", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "TNJ-NEW", "stop_order": 2, "approx_offset_minutes": 85}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-KKM",
+      "origin_code": "CHN-KCBT",
+      "destination_code": "KKM-STD",
+      "route_name_en": "Chennai Kilambakkam to Kanyakumari",
+      "route_name_ta": "சென்னை கிளாம்பாக்கம் - கன்னியாகுமரி",
+      "via_en": "Villupuram, Trichy, Madurai, Tirunelveli, Nagercoil",
+      "via_ta": "விழுப்புரம், திருச்சி, மதுரை, திருநெல்வேலி, நாகர்கோவில்",
+      "distance_km": 670,
+      "estimated_duration_en": "11h 45m to 12h 45m (demo estimate)",
+      "estimated_duration_ta": "11 மணி 45 நிமிடம் முதல் 12 மணி 45 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Long-haul evening/overnight sample services.",
+      "frequency_note_ta": "நீண்ட தூர மாலை/இரவு மாதிரி சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-KCBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "TRY-CTR", "stop_order": 2, "approx_offset_minutes": 300},
+        {"stop_code": "MDU-MGR", "stop_order": 3, "approx_offset_minutes": 480},
+        {"stop_code": "TVL-NEW", "stop_order": 4, "approx_offset_minutes": 640},
+        {"stop_code": "KKM-STD", "stop_order": 5, "approx_offset_minutes": 735}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-MDU-RMD",
+      "origin_code": "MDU-MGR",
+      "destination_code": "RMD-STD",
+      "route_name_en": "Madurai Mattuthavani to Rameswaram",
+      "route_name_ta": "மதுரை மாட்டுத்தாவணி - இராமேஸ்வரம்",
+      "via_en": "Manamadurai, Paramakudi, Ramanathapuram, Mandapam",
+      "via_ta": "மானாமதுரை, பரமக்குடி, இராமநாதபுரம், மண்டபம்",
+      "distance_km": 175,
+      "estimated_duration_en": "3h 45m to 4h 30m (demo estimate)",
+      "estimated_duration_ta": "3 மணி 45 நிமிடம் முதல் 4 மணி 30 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Morning and afternoon sample coastal services.",
+      "frequency_note_ta": "காலை மற்றும் மதிய நேர மாதிரி கடற்கரை சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "MDU-MGR", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "RMD-STD", "stop_order": 2, "approx_offset_minutes": 240}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "route_code": "R-CHN-VLR",
+      "origin_code": "CHN-CMBT",
+      "destination_code": "VLR-NEW",
+      "route_name_en": "Chennai Koyambedu to Vellore New Bus Stand",
+      "route_name_ta": "சென்னை கோயம்பேடு - வேலூர் புதிய பேருந்து நிலையம்",
+      "via_en": "Poonamallee, Sriperumbudur, Kanchipuram Bypass, Arcot",
+      "via_ta": "பூந்தமல்லி, ஸ்ரீபெரும்புதூர், காஞ்சிபுரம் புறவழிச்சாலை, ஆற்காடு",
+      "distance_km": 140,
+      "estimated_duration_en": "3h 00m to 3h 30m (demo estimate)",
+      "estimated_duration_ta": "3 மணி முதல் 3 மணி 30 நிமிடம் வரை (மாதிரி மதிப்பீடு)",
+      "frequency_note_en": "Daytime NH-48 express sample departures.",
+      "frequency_note_ta": "பகல் நேர NH-48 விரைவு மாதிரி சேவைகள்.",
+      "intermediate_stops": [
+        {"stop_code": "CHN-CMBT", "stop_order": 1, "approx_offset_minutes": 0},
+        {"stop_code": "VLR-NEW", "stop_order": 2, "approx_offset_minutes": 195}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    }
+  ]
+}

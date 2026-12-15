@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: tnstc-ai-chatbot
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python -m database.seed_data
+    startCommand: python -m database.seed_data && gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: DATABASE_PATH
+        value: database/tnstc_ai.db
+      - key: BOOKING_URL
+        value: ""
+      - key: CHAT_HISTORY_TURNS
+        value: "6"
+      - key: MAX_MESSAGE_LENGTH
+        value: "500"
+      - key: GEMINI_TIMEOUT_SECONDS
+        value: "20"
+      - key: RATE_LIMIT
+        value: 30/minute
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: DEFAULT_LANGUAGE
+        value: en
+      - key: SUPPORTED_LANGUAGES
+        value: en,ta

@@ -1,0 +1,941 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_desc,route_color,route_text_color
+setc-104-vellore-trichy,SETC,104,Vellore – Trichy,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-123-chennai-kilambakkam-srirangam,SETC,123,Chennai Kilambakkam – Srirangam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-123-chennai-kilambakkam-trichy,SETC,123,Chennai Kilambakkam – Trichy,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-123-chennai-kilambakkam-uranipuram,SETC,123,Chennai Kilambakkam – Uranipuram,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-123-trichy-chennai-kilambakkam,SETC,123,Trichy – Chennai Kilambakkam,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-125-kanyakumari-neyveli,SETC,125,Kanyakumari – Neyveli,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-125-nagercoil-trichy,SETC,125,Nagercoil – Trichy,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-125-neyveli-kanyakumari,SETC,125,Neyveli – Kanyakumari,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-125-trichy-nagercoil,SETC,125,Trichy – Nagercoil,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-126-chennai-kilambakkam-pudukkottai,SETC,126,Chennai Kilambakkam – Pudukkottai,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-126-pudukkottai-chennai-kilambakkam,SETC,126,Pudukkottai – Chennai Kilambakkam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-131-chennai-kilambakkam-aranthangi,SETC,131,Chennai Kilambakkam – Aranthangi,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-132-chennai-kilambakkam-dindigul,SETC,132,Chennai Kilambakkam – Dindigul,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-132-dindigul-chennai-kilambakkam,SETC,132,Dindigul – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-133-chennai-kilambakkam-karaikudi,SETC,133,Chennai Kilambakkam – Karaikudi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-133-karaikudi-chennai-kilambakkam,SETC,133,Karaikudi – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-136-chennai-kilambakkam-devakottai,SETC,136,Chennai Kilambakkam – Devakottai,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-136-devakottai-chennai-kilambakkam,SETC,136,Devakottai – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-137-chennai-kilambakkam-madurai,SETC,137,Chennai Kilambakkam – Madurai,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-137-madurai-chennai-kilambakkam,SETC,137,Madurai – Chennai Kilambakkam,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-138-chennai-kilambakkam-tiruppattur-sivaganga,SETC,138,Chennai Kilambakkam – Tiruppattur (Sivaganga),3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-143-tirunelveli-chennai-tiruvanmiyur,SETC,143,Tirunelveli – Chennai Tiruvanmiyur,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-144-chennai-kilambakkam-keeramangalam,SETC,144,Chennai Kilambakkam – Keeramangalam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-144-keeramangalam-chennai-kilambakkam,SETC,144,Keeramangalam – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-160-chennai-kilambakkam-theni,SETC,160,Chennai Kilambakkam – Theni,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-160-theni-chennai-kilambakkam,SETC,160,Theni – Chennai Kilambakkam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-162-chennai-kilambakkam-sivaganga,SETC,162,Chennai Kilambakkam – Sivaganga,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-162-sivaganga-chennai-kilambakkam,SETC,162,Sivaganga – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-163-bodi-chennai-kilambakkam,SETC,163,Bodi – Chennai Kilambakkam,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-163-chennai-kilambakkam-bodi,SETC,163,Chennai Kilambakkam – Bodi,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-164-chennai-kilambakkam-cumbum,SETC,164,Chennai Kilambakkam – Cumbum,3,"Class: Non-AC Lower Berth Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-164-cumbum-chennai-kilambakkam,SETC,164,Cumbum – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-165-chennai-kilambakkam-ramnad,SETC,165,Chennai Kilambakkam – Ramnad,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-165-ramnad-chennai-kilambakkam,SETC,165,Ramnad – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-166-chennai-kilambakkam-rameswaram,SETC,166,Chennai Kilambakkam – Rameswaram,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-166-chennai-koyambedu-tuticorin,SETC,166,Chennai Koyambedu – Tuticorin,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-166-rameswaram-chennai-kilambakkam,SETC,166,Rameswaram – Chennai Kilambakkam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-166-tuticorin-chennai-koyambedu,SETC,166,Tuticorin – Chennai Koyambedu,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-169-chennai-kilambakkam-eruvadi,SETC,169,Chennai Kilambakkam – Eruvadi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-169-eruvadi-chennai-kilambakkam,SETC,169,Eruvadi – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-170-chennai-kilambakkam-tuticorin,SETC,170,Chennai Kilambakkam – Tuticorin,3,"Class: AC Lower Berth Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-170-tuticorin-chennai-kilambakkam,SETC,170,Tuticorin – Chennai Kilambakkam,3,"Class: AC Lower Berth Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-172-chennai-kilambakkam-kumili,SETC,172,Chennai Kilambakkam – Kumili,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-172-kumili-chennai-kilambakkam,SETC,172,Kumili – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-180-chennai-kilambakkam-tirunelveli,SETC,180,Chennai Kilambakkam – Tirunelveli,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-180-tirunelveli-chennai-kilambakkam,SETC,180,Tirunelveli – Chennai Kilambakkam,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-180-tiruvallur-tirunelveli,SETC,180,Tiruvallur – Tirunelveli,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-184-chennai-kilambakkam-shencottai,SETC,184,Chennai Kilambakkam – Shencottai,3,"Class: Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-184-shencottai-chennai-avadi,SETC,184,Shencottai – Chennai Avadi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-184-shencottai-chennai-kilambakkam,SETC,184,Shencottai – Chennai Kilambakkam,3,"Class: AC Sleeper Seater, Air Conditioned",C2185B,FFFFFF
+setc-185-chennai-kilambakkam-sivakasi,SETC,185,Chennai Kilambakkam – Sivakasi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-185-sivakasi-chennai-kilambakkam,SETC,185,Sivakasi – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-189-chennai-kilambakkam-kuttam,SETC,189,Chennai Kilambakkam – Kuttam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-189-kuttam-chennai-kilambakkam,SETC,189,Kuttam – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-190-chennai-kilambakkam-papanasam-tirunelveli,SETC,190,Chennai Kilambakkam – Papanasam (Tirunelveli),3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-190-papanasam-tirunelveli-chennai-kilambakkam,SETC,190,Papanasam (Tirunelveli) – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-191-chennai-kilambakkam-tiruchendur,SETC,191,Chennai Kilambakkam – Tiruchendur,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-191-kumbakonam-tiruchendur,SETC,191,Kumbakonam – Tiruchendur,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-191-thanjavur-tiruchendur,SETC,191,Thanjavur – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-191-tiruchendur-chennai-kilambakkam,SETC,191,Tiruchendur – Chennai Kilambakkam,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-191-tiruchendur-chennai-tiruvotriyur,SETC,191,Tiruchendur – Chennai Tiruvotriyur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-191-tiruchendur-kancheepuram,SETC,191,Tiruchendur – Kancheepuram,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-191-tiruchendur-kumbakonam,SETC,191,Tiruchendur – Kumbakonam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-191-tiruchendur-thanjavur,SETC,191,Tiruchendur – Thanjavur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-191-tiruchendur-trichy,SETC,191,Tiruchendur – Trichy,3,"Class: AC Sleeper Seater, Air Conditioned",C2185B,FFFFFF
+setc-191-trichy-tiruchendur,SETC,191,Trichy – Tiruchendur,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-193-chennai-kilambakkam-tiruchendur,SETC,193,Chennai Kilambakkam – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-198-chennai-kilambakkam-nagercoil,SETC,198,Chennai Kilambakkam – Nagercoil,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-198-nagercoil-chennai-kilambakkam,SETC,198,Nagercoil – Chennai Kilambakkam,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-282-chennai-kilambakkam-kanyakumari,SETC,282,Chennai Kilambakkam – Kanyakumari,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-282-kanyakumari-chennai-kilambakkam,SETC,282,Kanyakumari – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-283-kanyakumari-vellore,SETC,283,Kanyakumari – Vellore,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-283-vellore-kanyakumari,SETC,283,Vellore – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-284-chennai-kilambakkam-marthandam,SETC,284,Chennai Kilambakkam – Marthandam,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-284-marthandam-chennai-kilambakkam,SETC,284,Marthandam – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-287-kulasekaram-chennai-kilambakkam,SETC,287,Kulasekaram – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-297-marthandam-vellore,SETC,297,Marthandam – Vellore,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-297-vellore-marthandam,SETC,297,Vellore – Marthandam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-300-chennai-koyambedu-chidambaram,SETC,300,Chennai Koyambedu – Chidambaram,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-300-chidambaram-chennai-koyambedu,SETC,300,Chidambaram – Chennai Koyambedu,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-303-chennai-kilambakkam-kumbakonam,SETC,303,Chennai Kilambakkam – Kumbakonam,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-303-kumbakonam-chennai-kilambakkam,SETC,303,Kumbakonam – Chennai Kilambakkam,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-304-chennai-koyambedu-mayiladuthurai,SETC,304,Chennai Koyambedu – Mayiladuthurai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-304-mayiladuthurai-chennai-koyambedu,SETC,304,Mayiladuthurai – Chennai Koyambedu,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-307-chennai-koyambedu-kumbakonam,SETC,307,Chennai Koyambedu – Kumbakonam,3,"Class: AC Sleeper Seater, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-307-chennai-koyambedu-mayiladuthurai,SETC,307,Chennai Koyambedu – Mayiladuthurai,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-307-kumbakonam-chennai-koyambedu,SETC,307,Kumbakonam – Chennai Koyambedu,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-323-chennai-kilambakkam-kumbakonam,SETC,323,Chennai Kilambakkam – Kumbakonam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-323-chennai-kilambakkam-thanjavur,SETC,323,Chennai Kilambakkam – Thanjavur,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-323-thanjavur-chennai-kilambakkam,SETC,323,Thanjavur – Chennai Kilambakkam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-324-chennai-koyambedu-nagapattinam,SETC,324,Chennai Koyambedu – Nagapattinam,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-324-chennai-koyambedu-velankanni,SETC,324,Chennai Koyambedu – Velankanni,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-324-nagapattinam-chennai-koyambedu,SETC,324,Nagapattinam – Chennai Koyambedu,3,"Class: Air Conditioned, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-324-velankanni-chennai-koyambedu,SETC,324,Velankanni – Chennai Koyambedu,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-325-chennai-koyambedu-tiruvarur,SETC,325,Chennai Koyambedu – Tiruvarur,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-325-tiruvarur-chennai-koyambedu,SETC,325,Tiruvarur – Chennai Koyambedu,3,"Class: Air Conditioned, Ultra Deluxe",C2185B,FFFFFF
+setc-332-chennai-kilambakkam-pattukottai,SETC,332,Chennai Kilambakkam – Pattukottai,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-333-chennai-kilambakkam-kumbakonam,SETC,333,Chennai Kilambakkam – Kumbakonam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-335-chennai-kilambakkam-vedaranyam,SETC,335,Chennai Kilambakkam – Vedaranyam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-335-chennai-koyambedu-vedaranyam,SETC,335,Chennai Koyambedu – Vedaranyam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-335-vedaranyam-chennai-kilambakkam,SETC,335,Vedaranyam – Chennai Kilambakkam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-335-vedaranyam-chennai-koyambedu,SETC,335,Vedaranyam – Chennai Koyambedu,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-336-chennai-kilambakkam-peravurani,SETC,336,Chennai Kilambakkam – Peravurani,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-336-chennai-koyambedu-peravurani,SETC,336,Chennai Koyambedu – Peravurani,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-340-chennai-kilambakkam-thiruthuraipoondi,SETC,340,Chennai Kilambakkam – Thiruthuraipoondi,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-340-chennai-koyambedu-thiruthuraipoondi,SETC,340,Chennai Koyambedu – Thiruthuraipoondi,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-340-thiruthuraipoondi-chennai-kilambakkam,SETC,340,Thiruthuraipoondi – Chennai Kilambakkam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-340-thiruthuraipoondi-chennai-koyambedu,SETC,340,Thiruthuraipoondi – Chennai Koyambedu,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-420-chennai-koyambedu-dharmapuri,SETC,420,Chennai Koyambedu – Dharmapuri,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-420-dharmapuri-chennai-koyambedu,SETC,420,Dharmapuri – Chennai Koyambedu,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-421-chennai-koyambedu-hosur,SETC,421,Chennai Koyambedu – Hosur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-421-hosur-chennai-koyambedu,SETC,421,Hosur – Chennai Koyambedu,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-422-chennai-kilambakkam-salem,SETC,422,Chennai Kilambakkam – Salem,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-422-salem-chennai-kilambakkam,SETC,422,Salem – Chennai Kilambakkam,3,Class: AC Lower Berth Seater,C2185B,FFFFFF
+setc-425-chennai-kilambakkam-namakkal,SETC,425,Chennai Kilambakkam – Namakkal,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-425-namakkal-chennai-kilambakkam,SETC,425,Namakkal – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-427-chennai-koyambedu-mettur,SETC,427,Chennai Koyambedu – Mettur,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-427-mettur-chennai-koyambedu,SETC,427,Mettur – Chennai Koyambedu,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-429-chennai-kilambakkam-karur,SETC,429,Chennai Kilambakkam – Karur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-429-coimbatore-karur,SETC,429,Coimbatore – Karur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-429-karur-chennai-kilambakkam,SETC,429,Karur – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-429-karur-coimbatore,SETC,429,Karur – Coimbatore,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-430-chennai-kilambakkam-erode,SETC,430,Chennai Kilambakkam – Erode,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-430-erode-chennai-kilambakkam,SETC,430,Erode – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-432-chennai-kilambakkam-sathyamangalam,SETC,432,Chennai Kilambakkam – Sathyamangalam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-432-sathyamangalam-chennai-kilambakkam,SETC,432,Sathyamangalam – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-433-chennai-kilambakkam-pallapatti,SETC,433,Chennai Kilambakkam – Pallapatti,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-433-pallapatti-chennai-kilambakkam,SETC,433,Pallapatti – Chennai Kilambakkam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-460-chennai-kilambakkam-coimbatore,SETC,460,Chennai Kilambakkam – Coimbatore,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-460-chennai-tiruvanmiyur-coimbatore,SETC,460,Chennai Tiruvanmiyur – Coimbatore,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-460-coimbatore-chennai-kilambakkam,SETC,460,Coimbatore – Chennai Kilambakkam,3,"Class: AC Lower Berth Seater, AC Sleeper Seater, Air Conditioned, Non-AC Lower Berth Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-460-coimbatore-chennai-tiruvanmiyur,SETC,460,Coimbatore – Chennai Tiruvanmiyur,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-460-coimbatore-thiruvannamalai,SETC,460,Coimbatore – Thiruvannamalai,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-460-coimbatore-villupuram,SETC,460,Coimbatore – Villupuram,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-460-thiruvannamalai-coimbatore,SETC,460,Thiruvannamalai – Coimbatore,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-460-villupuram-coimbatore,SETC,460,Villupuram – Coimbatore,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-461-chennai-kilambakkam-kodaikanal,SETC,461,Chennai Kilambakkam – Kodaikanal,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-461-kodaikanal-chennai-kilambakkam,SETC,461,Kodaikanal – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-464-chennai-kilambakkam-pollachi,SETC,464,Chennai Kilambakkam – Pollachi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-464-pollachi-chennai-kilambakkam,SETC,464,Pollachi – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-465-chennai-kilambakkam-gudalur,SETC,465,Chennai Kilambakkam – Gudalur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-465-gudalur-chennai-kilambakkam,SETC,465,Gudalur – Chennai Kilambakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-466-chennai-kilambakkam-palani,SETC,466,Chennai Kilambakkam – Palani,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-466-palani-chennai-kilambakkam,SETC,466,Palani – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-468-chennai-kilambakkam-ooty,SETC,468,Chennai Kilambakkam – Ooty,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-468-ooty-chennai-kilambakkam,SETC,468,Ooty – Chennai Kilambakkam,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-520-kanyakumari-rameswaram,SETC,520,Kanyakumari – Rameswaram,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-520-rameswaram-kanyakumari,SETC,520,Rameswaram – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-531-marthandam-puducherry,SETC,531,Marthandam – Puducherry,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-531-nagercoil-nagapattinam,SETC,531,Nagercoil – Nagapattinam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-531-nagercoil-puducherry,SETC,531,Nagercoil – Puducherry,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-531-puducherry-marthandam,SETC,531,Puducherry – Marthandam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-531-puducherry-nagercoil,SETC,531,Puducherry – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-531-velankanni-nagercoil,SETC,531,Velankanni – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-560-marthandam-velankanni,SETC,560,Marthandam – Velankanni,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-560-nagapattinam-marthandam,SETC,560,Nagapattinam – Marthandam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-560-velankanni-marthandam,SETC,560,Velankanni – Marthandam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-561-kanyakumari-velankanni,SETC,561,Kanyakumari – Velankanni,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-561-velankanni-kanyakumari,SETC,561,Velankanni – Kanyakumari,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-561-velankanni-nagercoil,SETC,561,Velankanni – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-564-nagapattinam-nagercoil,SETC,564,Nagapattinam – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-564-nagercoil-nagapattinam,SETC,564,Nagercoil – Nagapattinam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-564-velankanni-nagercoil,SETC,564,Velankanni – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-622-bengaluru-puducherry,SETC,622,Bengaluru – Puducherry,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-622-puducherry-bengaluru,SETC,622,Puducherry – Bengaluru,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-629-gudalur-shencottai,SETC,629,Gudalur – Shencottai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-629-ooty-shencottai,SETC,629,Ooty – Shencottai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-629-shencottai-gudalur,SETC,629,Shencottai – Gudalur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-629-shencottai-ooty,SETC,629,Shencottai – Ooty,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-631-anthiyur-tiruchendur,SETC,631,Anthiyur – Tiruchendur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-631-coimbatore-tiruchendur,SETC,631,Coimbatore – Tiruchendur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-631-tiruchendur-anthiyur,SETC,631,Tiruchendur – Anthiyur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-632-ooty-tiruchendur,SETC,632,Ooty – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-632-tiruchendur-coimbatore,SETC,632,Tiruchendur – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-632-tiruchendur-ooty,SETC,632,Tiruchendur – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-633-salem-tiruchendur,SETC,633,Salem – Tiruchendur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-633-tiruchendur-salem,SETC,633,Tiruchendur – Salem,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-636-coimbatore-rameswaram,SETC,636,Coimbatore – Rameswaram,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-636-rameswaram-coimbatore,SETC,636,Rameswaram – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-637-rameswaram-salem,SETC,637,Rameswaram – Salem,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-637-salem-rameswaram,SETC,637,Salem – Rameswaram,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-638-kanyakumari-kodaikanal,SETC,638,Kanyakumari – Kodaikanal,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-638-kodaikanal-kanyakumari,SETC,638,Kodaikanal – Kanyakumari,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-662-kuttam-ooty,SETC,662,Kuttam – Ooty,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-662-ooty-kuttam,SETC,662,Ooty – Kuttam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-663-kanyakumari-ooty,SETC,663,Kanyakumari – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-coimbatore-nagercoil,SETC,664,Coimbatore – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-664-gudalur-kanyakumari,SETC,664,Gudalur – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-kanyakumari-gudalur,SETC,664,Kanyakumari – Gudalur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-kanyakumari-ooty,SETC,664,Kanyakumari – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-marthandam-ooty,SETC,664,Marthandam – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-nagercoil-coimbatore,SETC,664,Nagercoil – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-664-nagercoil-ooty,SETC,664,Nagercoil – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-ooty-kanyakumari,SETC,664,Ooty – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-ooty-marthandam,SETC,664,Ooty – Marthandam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-664-ooty-nagercoil,SETC,664,Ooty – Nagercoil,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-666-ooty-papanasam-tirunelveli,SETC,666,Ooty – Papanasam (Tirunelveli),3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-666-papanasam-tirunelveli-ooty,SETC,666,Papanasam (Tirunelveli) – Ooty,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-668-erode-marthandam,SETC,668,Erode – Marthandam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-668-marthandam-erode,SETC,668,Marthandam – Erode,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-669-marthandam-ooty,SETC,669,Marthandam – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-669-tiruppur-marthandam,SETC,669,Tiruppur – Marthandam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-687-bengaluru-trivandrum,SETC,687,Bengaluru – Trivandrum,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-687-trivandrum-bengaluru,SETC,687,Trivandrum – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-722-coimbatore-mayiladuthurai,SETC,722,Coimbatore – Mayiladuthurai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-722-mayiladuthurai-coimbatore,SETC,722,Mayiladuthurai – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-722-salem-coimbatore,SETC,722,Salem – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-724-coimbatore-velankanni,SETC,724,Coimbatore – Velankanni,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-724-velankanni-coimbatore,SETC,724,Velankanni – Coimbatore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-725-ooty-trichy,SETC,725,Ooty – Trichy,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-725-trichy-ooty,SETC,725,Trichy – Ooty,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-726-ernakulam-madurai,SETC,726,Ernakulam – Madurai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-726-madurai-ernakulam,SETC,726,Madurai – Ernakulam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-729-bengaluru-ernakulam,SETC,729,Bengaluru – Ernakulam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-729-ernakulam-salem,SETC,729,Ernakulam – Salem,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-729-salem-ernakulam,SETC,729,Salem – Ernakulam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-736-ernakulam-tuticorin,SETC,736,Ernakulam – Tuticorin,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-739-tiruchendur-guruvayur,SETC,739,Tiruchendur – Guruvayur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-757-chennai-kilambakkam-munnar,SETC,757,Chennai Kilambakkam – Munnar,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-757-munnar-chennai-kilambakkam,SETC,757,Munnar – Chennai Kilambakkam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-770-ernakulam-nagapattinam,SETC,770,Ernakulam – Nagapattinam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-770-velankanni-ernakulam,SETC,770,Velankanni – Ernakulam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-771-nagapattinam-trivandrum,SETC,771,Nagapattinam – Trivandrum,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-771-trivandrum-nagapattinam,SETC,771,Trivandrum – Nagapattinam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-772-hosur-kollam,SETC,772,Hosur – Kollam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-772-kollam-hosur,SETC,772,Kollam – Hosur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-777-kollam-velankanni,SETC,777,Kollam – Velankanni,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-777-velankanni-kollam,SETC,777,Velankanni – Kollam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-778-vaikom-velankanni,SETC,778,Vaikom – Velankanni,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-778-velankanni-vaikom,SETC,778,Velankanni – Vaikom,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-783-ooty-trivandrum,SETC,783,Ooty – Trivandrum,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-783-trivandrum-ooty,SETC,783,Trivandrum – Ooty,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-785-chennai-kilambakkam-guruvayur,SETC,785,Chennai Kilambakkam – Guruvayur,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-785-guruvayur-chennai-kilambakkam,SETC,785,Guruvayur – Chennai Kilambakkam,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-785-guruvayur-tiruchendur,SETC,785,Guruvayur – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-787-vellore-chennai-koyambedu,SETC,787,Vellore – Chennai Koyambedu,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-790-ernakulam-puducherry,SETC,790,Ernakulam – Puducherry,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-790-puducherry-ernakulam,SETC,790,Puducherry – Ernakulam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-791-chennai-kilambakkam-ernakulam,SETC,791,Chennai Kilambakkam – Ernakulam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-791-ernakulam-chennai-kilambakkam,SETC,791,Ernakulam – Chennai Kilambakkam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-794-chennai-kilambakkam-trivandrum,SETC,794,Chennai Kilambakkam – Trivandrum,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-794-trivandrum-chennai-kilambakkam,SETC,794,Trivandrum – Chennai Kilambakkam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-795-trivandrum-vellore,SETC,795,Trivandrum – Vellore,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-795-vellore-trivandrum,SETC,795,Vellore – Trivandrum,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-796-salem-trivandrum,SETC,796,Salem – Trivandrum,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-796-trivandrum-salem,SETC,796,Trivandrum – Salem,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-803-chennai-koyambedu-puducherry,SETC,803,Chennai Koyambedu – Puducherry,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-803-puducherry-chennai-kilambakkam,SETC,803,Puducherry – Chennai Kilambakkam,3,"Class: Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-803-puducherry-chennai-koyambedu,SETC,803,Puducherry – Chennai Koyambedu,3,"Class: Air Conditioned, Non-AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-827-bengaluru-trichy,SETC,827,Bengaluru – Trichy,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-827-trichy-bengaluru,SETC,827,Trichy – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-831-bengaluru-chennai-kilambakkam,SETC,831,Bengaluru – Chennai Kilambakkam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-831-bengaluru-chennai-koyambedu,SETC,831,Bengaluru – Chennai Koyambedu,3,"Class: AC Sleeper Seater, Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-831-bengaluru-chennai-madhavaram,SETC,831,Bengaluru – Chennai Madhavaram,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-831-chennai-kilambakkam-bengaluru,SETC,831,Chennai Kilambakkam – Bengaluru,3,"Class: Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-831-chennai-koyambedu-bengaluru,SETC,831,Chennai Koyambedu – Bengaluru,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-831-hosur-chennai-koyambedu,SETC,831,Hosur – Chennai Koyambedu,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-834-bengaluru-kalpakkam,SETC,834,Bengaluru – Kalpakkam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-838-bengaluru-coimbatore,SETC,838,Bengaluru – Coimbatore,3,"Class: AC Sleeper Seater, Air Conditioned",C2185B,FFFFFF
+setc-838-coimbatore-bengaluru,SETC,838,Coimbatore – Bengaluru,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-839-coimbatore-puducherry,SETC,839,Coimbatore – Puducherry,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-839-ooty-puducherry,SETC,839,Ooty – Puducherry,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-839-puducherry-coimbatore,SETC,839,Puducherry – Coimbatore,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-839-puducherry-ooty,SETC,839,Puducherry – Ooty,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-840-bengaluru-karur,SETC,840,Bengaluru – Karur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-840-karur-bengaluru,SETC,840,Karur – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-840-salem-bengaluru,SETC,840,Salem – Bengaluru,3,"Class: Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-841-coimbatore-puducherry,SETC,841,Coimbatore – Puducherry,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-841-puducherry-coimbatore,SETC,841,Puducherry – Coimbatore,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-842-coimbatore-puducherry,SETC,842,Coimbatore – Puducherry,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-842-puducherry-coimbatore,SETC,842,Puducherry – Coimbatore,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-843-bengaluru-chidambaram,SETC,843,Bengaluru – Chidambaram,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-843-bengaluru-mayiladuthurai,SETC,843,Bengaluru – Mayiladuthurai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-843-chidambaram-bengaluru,SETC,843,Chidambaram – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-843-mayiladuthurai-bengaluru,SETC,843,Mayiladuthurai – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-844-bengaluru-kumbakonam,SETC,844,Bengaluru – Kumbakonam,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-844-kumbakonam-bengaluru,SETC,844,Kumbakonam – Bengaluru,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-846-bengaluru-dindigul,SETC,846,Bengaluru – Dindigul,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-846-bengaluru-madurai,SETC,846,Bengaluru – Madurai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-846-dindigul-bengaluru,SETC,846,Dindigul – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-846-madurai-bengaluru,SETC,846,Madurai – Bengaluru,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-847-madurai-puducherry,SETC,847,Madurai – Puducherry,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-847-puducherry-madurai,SETC,847,Puducherry – Madurai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-847-puducherry-tiruchendur,SETC,847,Puducherry – Tiruchendur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-847-tiruchendur-cuddalore,SETC,847,Tiruchendur – Cuddalore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-847-tiruchendur-puducherry,SETC,847,Tiruchendur – Puducherry,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-849-salem-tirupathi,SETC,849,Salem – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-849-tirupathi-salem,SETC,849,Tirupathi – Salem,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-850-tirupathi-trichy,SETC,850,Tirupathi – Trichy,3,"Class: Air Conditioned, Ultra Deluxe",C2185B,FFFFFF
+setc-850-trichy-tirupathi,SETC,850,Trichy – Tirupathi,3,"Class: Air Conditioned, Ultra Deluxe",C2185B,FFFFFF
+setc-851-nagapattinam-tirupathi,SETC,851,Nagapattinam – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-851-thanjavur-tirupathi,SETC,851,Thanjavur – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-851-tirupathi-nagapattinam,SETC,851,Tirupathi – Nagapattinam,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-851-tirupathi-thanjavur,SETC,851,Tirupathi – Thanjavur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-853-peravurani-tirupathi,SETC,853,Peravurani – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-853-tirupathi-peravurani,SETC,853,Tirupathi – Peravurani,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-854-bengaluru-pollachi,SETC,854,Bengaluru – Pollachi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-854-pollachi-bengaluru,SETC,854,Pollachi – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-856-cumbum-tirupathi,SETC,856,Cumbum – Tirupathi,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-856-dindigul-tirupathi,SETC,856,Dindigul – Tirupathi,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-856-tirupathi-cumbum,SETC,856,Tirupathi – Cumbum,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-856-tirupathi-dindigul,SETC,856,Tirupathi – Dindigul,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-857-bengaluru-devakottai,SETC,857,Bengaluru – Devakottai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-857-devakottai-hosur,SETC,857,Devakottai – Hosur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-864-bengaluru-velankanni,SETC,864,Bengaluru – Velankanni,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-864-velankanni-bengaluru,SETC,864,Velankanni – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-870-bengaluru-tirunelveli,SETC,870,Bengaluru – Tirunelveli,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-871-bengaluru-tiruchendur,SETC,871,Bengaluru – Tiruchendur,3,"Class: AC Sleeper Seater, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-871-tiruchendur-bengaluru,SETC,871,Tiruchendur – Bengaluru,3,"Class: AC Sleeper Seater, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-872-bengaluru-tuticorin,SETC,872,Bengaluru – Tuticorin,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-872-tuticorin-bengaluru,SETC,872,Tuticorin – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-874-hosur-papanasam-tirunelveli,SETC,874,Hosur – Papanasam (Tirunelveli),3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-874-tirunelveli-bengaluru,SETC,874,Tirunelveli – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-874-tirunelveli-hosur,SETC,874,Tirunelveli – Hosur,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-875-bengaluru-bodi,SETC,875,Bengaluru – Bodi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-875-bengaluru-kumili,SETC,875,Bengaluru – Kumili,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-875-bodi-bengaluru,SETC,875,Bodi – Bengaluru,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-875-kumili-bengaluru,SETC,875,Kumili – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-876-bengaluru-kodaikanal,SETC,876,Bengaluru – Kodaikanal,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-876-kodaikanal-bengaluru,SETC,876,Kodaikanal – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-879-bengaluru-palani,SETC,879,Bengaluru – Palani,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-879-palani-bengaluru,SETC,879,Palani – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-881-bengaluru-shencottai,SETC,881,Bengaluru – Shencottai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-881-shencottai-bengaluru,SETC,881,Shencottai – Bengaluru,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-885-bengaluru-rameswaram,SETC,885,Bengaluru – Rameswaram,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-885-rameswaram-bengaluru,SETC,885,Rameswaram – Bengaluru,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-887-bengaluru-nagercoil,SETC,887,Bengaluru – Nagercoil,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-887-nagercoil-bengaluru,SETC,887,Nagercoil – Bengaluru,3,"Class: AC Sleeper Seater, Non-AC Lower Berth Seater",C2185B,FFFFFF
+setc-888-bengaluru-kanyakumari,SETC,888,Bengaluru – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-888-kanyakumari-bengaluru,SETC,888,Kanyakumari – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-892-bengaluru-marthandam,SETC,892,Bengaluru – Marthandam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-892-marthandam-bengaluru,SETC,892,Marthandam – Bengaluru,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-897-madikeri-madurai,SETC,897,Madikeri – Madurai,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-897-madurai-madikeri,SETC,897,Madurai – Madikeri,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-911-chennai-koyambedu-tirupathi,SETC,911,Chennai Koyambedu – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-911-tirupathi-chennai-koyambedu,SETC,911,Tirupathi – Chennai Koyambedu,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-962-coimbatore-tirupathi,SETC,962,Coimbatore – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-962-tirupathi-coimbatore,SETC,962,Tirupathi – Coimbatore,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-966-madurai-tirupathi,SETC,966,Madurai – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-966-tirupathi-madurai,SETC,966,Tirupathi – Madurai,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-969-karaikudi-tirupathi,SETC,969,Karaikudi – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-969-tirupathi-karaikudi,SETC,969,Tirupathi – Karaikudi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-981-tiruchendur-tirupathi,SETC,981,Tiruchendur – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-981-tirupathi-tiruchendur,SETC,981,Tirupathi – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-982-puducherry-shencottai,SETC,982,Puducherry – Shencottai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-982-shencottai-puducherry,SETC,982,Shencottai – Puducherry,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-983-papanasam-tirunelveli-tirupathi,SETC,983,Papanasam (Tirunelveli) – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-983-tirupathi-tirunelveli,SETC,983,Tirupathi – Tirunelveli,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-984-tirunelveli-tirupathi,SETC,984,Tirunelveli – Tirupathi,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-984-tirupathi-tirunelveli,SETC,984,Tirupathi – Tirunelveli,3,Class: Non-AC Lower Berth Seater,C2185B,FFFFFF
+setc-985-tirupathi-tuticorin,SETC,985,Tirupathi – Tuticorin,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-985-tuticorin-tirupathi,SETC,985,Tuticorin – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-990-shencottai-tirupathi,SETC,990,Shencottai – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-990-shencottai-vellore,SETC,990,Shencottai – Vellore,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-990-thiruvannamalai-shencottai,SETC,990,Thiruvannamalai – Shencottai,3,"Class: Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-990-tirupathi-shencottai,SETC,990,Tirupathi – Shencottai,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-990-vellore-shencottai,SETC,990,Vellore – Shencottai,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-995-nagercoil-tirupathi,SETC,995,Nagercoil – Tirupathi,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-995-tirupathi-nagercoil,SETC,995,Tirupathi – Nagercoil,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-996-kanyakumari-tirupathi,SETC,996,Kanyakumari – Tirupathi,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-996-tirupathi-kanyakumari,SETC,996,Tirupathi – Kanyakumari,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-h191ns-chennai-tiruvotriyur-tiruchendur,SETC,H191NS,Chennai Tiruvotriyur – Tiruchendur,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-h198ns-chennai-kilambakkam-nagercoil,SETC,H198NS,Chennai Kilambakkam – Nagercoil,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-h287ud-chennai-kilambakkam-kulasekaram,SETC,H287UD,Chennai Kilambakkam – Kulasekaram,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-spl-thiruvannamalai-kanyakumari,SETC,SPL,Thiruvannamalai – Kanyakumari,3,Class: Ultra Deluxe,C2185B,FFFFFF
+setc-spl-thiruvannamalai-karaikudi,SETC,SPL,Thiruvannamalai – Karaikudi,3,Class: Air Conditioned,C2185B,FFFFFF
+setc-spl-thiruvannamalai-madurai,SETC,SPL,Thiruvannamalai – Madurai,3,"Class: AC Lower Berth Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-spl-thiruvannamalai-marthandam,SETC,SPL,Thiruvannamalai – Marthandam,3,Class: Non-AC Sleeper Seater,C2185B,FFFFFF
+setc-spl-thiruvannamalai-nagercoil,SETC,SPL,Thiruvannamalai – Nagercoil,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater, Ultra Deluxe",C2185B,FFFFFF
+setc-spl-thiruvannamalai-tirunelveli,SETC,SPL,Thiruvannamalai – Tirunelveli,3,"Class: AC Sleeper Seater, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-spl-thiruvannamalai-tuticorin,SETC,SPL,Thiruvannamalai – Tuticorin,3,"Class: Air Conditioned, Non-AC Sleeper Seater",C2185B,FFFFFF
+setc-t470ab-chennai-kilambakkam-pollachi,SETC,T470AB,Chennai Kilambakkam – Pollachi,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-t470ab-pollachi-chennai-kilambakkam,SETC,T470AB,Pollachi – Chennai Kilambakkam,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-v995ab-nagercoil-tirupathi,SETC,V995AB,Nagercoil – Tirupathi,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+setc-v995ab-tirupathi-nagercoil,SETC,V995AB,Tirupathi – Nagercoil,3,Class: AC Sleeper Seater,C2185B,FFFFFF
+tnstc-coi-100-chennai-kilambakkam-dharapuram,TNSTC-COI,100,Chennai Kilambakkam – Dharapuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-100-dharapuram-chennai-kilambakkam,TNSTC-COI,100,Dharapuram – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1037-coimbatore-kodaikanal,TNSTC-COI,1037,Coimbatore – Kodaikanal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1045-salem-ooty,TNSTC-COI,1045,Salem – Ooty,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1079-ooty-trichy,TNSTC-COI,1079,Ooty – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1090-bengaluru-ooty,TNSTC-COI,1090,Bengaluru – Ooty,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-coi-1090-ooty-bengaluru,TNSTC-COI,1090,Ooty – Bengaluru,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-coi-1093-ooty-mysore,TNSTC-COI,1093,Ooty – Mysore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1546-gudalur-trichy,TNSTC-COI,1546,Gudalur – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1707-ooty-salem,TNSTC-COI,1707,Ooty – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1713-madurai-ooty,TNSTC-COI,1713,Madurai – Ooty,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1713-ooty-madurai,TNSTC-COI,1713,Ooty – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1714-thanjavur-ooty,TNSTC-COI,1714,Thanjavur – Ooty,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-1714-trichy-gudalur,TNSTC-COI,1714,Trichy – Gudalur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-20012-coimbatore-trichy,TNSTC-COI,20012,Coimbatore – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-22602-tiruppur-pudukkottai,TNSTC-COI,22602,Tiruppur – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-22701-thiruvannamalai-erode,TNSTC-COI,22701,Thiruvannamalai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-22703-tiruppur-thiruvannamalai,TNSTC-COI,22703,Tiruppur – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-22704-erode-thiruvannamalai,TNSTC-COI,22704,Erode – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-23101-tiruppur-karaikudi,TNSTC-COI,23101,Tiruppur – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-24801-erode-karaikudi,TNSTC-COI,24801,Erode – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-24801-karaikudi-erode,TNSTC-COI,24801,Karaikudi – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-24901-sivakasi-tiruppur,TNSTC-COI,24901,Sivakasi – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-24901-tiruppur-sivakasi,TNSTC-COI,24901,Tiruppur – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-27101-karaikudi-tiruppur,TNSTC-COI,27101,Karaikudi – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-27902-erode-vellore,TNSTC-COI,27902,Erode – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-27903-vellore-erode,TNSTC-COI,27903,Vellore – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-29301-tiruppur-velankanni,TNSTC-COI,29301,Tiruppur – Velankanni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-29302-velankanni-tiruppur,TNSTC-COI,29302,Velankanni – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-31401-erode-sivakasi,TNSTC-COI,31401,Erode – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-31401-sivakasi-erode,TNSTC-COI,31401,Sivakasi – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-33101-cuddalore-tiruppur,TNSTC-COI,33101,Cuddalore – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-33101-tiruppur-cuddalore,TNSTC-COI,33101,Tiruppur – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-37301-tiruppur-tiruchendur,TNSTC-COI,37301,Tiruppur – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-37302-tiruchendur-tiruppur,TNSTC-COI,37302,Tiruchendur – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39101-erode-rameswaram,TNSTC-COI,39101,Erode – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39102-rameswaram-erode,TNSTC-COI,39102,Rameswaram – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39201-anthiyur-nagercoil,TNSTC-COI,39201,Anthiyur – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39202-nagercoil-anthiyur,TNSTC-COI,39202,Nagercoil – Anthiyur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39302-erode-tiruchendur,TNSTC-COI,39302,Erode – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-39302-tiruchendur-erode,TNSTC-COI,39302,Tiruchendur – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-40722-anthiyur-chennai-kilambakkam,TNSTC-COI,40722,Anthiyur – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-40723-chennai-kilambakkam-anthiyur,TNSTC-COI,40723,Chennai Kilambakkam – Anthiyur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-40753-thiruvannamalai-tiruppur,TNSTC-COI,40753,Thiruvannamalai – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-41901-gobichettipalayam-tiruchendur,TNSTC-COI,41901,Gobichettipalayam – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-41902-tiruchendur-gobichettipalayam,TNSTC-COI,41902,Tiruchendur – Gobichettipalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-42901-nagercoil-tiruppur,TNSTC-COI,42901,Nagercoil – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-42902-tiruppur-nagercoil,TNSTC-COI,42902,Tiruppur – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-50101-erode-mysore,TNSTC-COI,50101,Erode – Mysore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-50202-mysore-coimbatore,TNSTC-COI,50202,Mysore – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-50207-erode-mysore,TNSTC-COI,50207,Erode – Mysore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-50211-coimbatore-mysore,TNSTC-COI,50211,Coimbatore – Mysore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-50501-palani-mysore,TNSTC-COI,50501,Palani – Mysore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-58801-erode-puducherry,TNSTC-COI,58801,Erode – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-58802-puducherry-erode,TNSTC-COI,58802,Puducherry – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-754-trichy-ooty,TNSTC-COI,754,Trichy – Ooty,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-798-ooty-thanjavur,TNSTC-COI,798,Ooty – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-829-coimbatore-kumbakonam,TNSTC-COI,829,Coimbatore – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-829-kumbakonam-coimbatore,TNSTC-COI,829,Kumbakonam – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-831-coimbatore-sivakasi,TNSTC-COI,831,Coimbatore – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-831-sivakasi-coimbatore,TNSTC-COI,831,Sivakasi – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-835-coimbatore-pudukkottai,TNSTC-COI,835,Coimbatore – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-835-pudukkottai-coimbatore,TNSTC-COI,835,Pudukkottai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-854-rameswaram-tiruppur,TNSTC-COI,854,Rameswaram – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-854-tiruppur-rameswaram,TNSTC-COI,854,Tiruppur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-857-kumbakonam-tiruppur,TNSTC-COI,857,Kumbakonam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-857-tiruppur-kumbakonam,TNSTC-COI,857,Tiruppur – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-860-coimbatore-thiruvannamalai,TNSTC-COI,860,Coimbatore – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-860-thiruvannamalai-coimbatore,TNSTC-COI,860,Thiruvannamalai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-863-coimbatore-thanjavur,TNSTC-COI,863,Coimbatore – Thanjavur,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-coi-863-thanjavur-coimbatore,TNSTC-COI,863,Thanjavur – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-coi-864-coimbatore-rajapalayam,TNSTC-COI,864,Coimbatore – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-865-coimbatore-rameswaram,TNSTC-COI,865,Coimbatore – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-865-rameswaram-coimbatore,TNSTC-COI,865,Rameswaram – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-868-coimbatore-tiruchendur,TNSTC-COI,868,Coimbatore – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-868-coimbatore-tuticorin,TNSTC-COI,868,Coimbatore – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-868-tiruchendur-coimbatore,TNSTC-COI,868,Tiruchendur – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-868-tuticorin-coimbatore,TNSTC-COI,868,Tuticorin – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-874-coimbatore-tirunelveli,TNSTC-COI,874,Coimbatore – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-874-tirunelveli-coimbatore,TNSTC-COI,874,Tirunelveli – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-876-tiruppur-pattukottai,TNSTC-COI,876,Tiruppur – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-877-tiruppur-aranthangi,TNSTC-COI,877,Tiruppur – Aranthangi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-881-rajapalayam-tiruppur,TNSTC-COI,881,Rajapalayam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-881-tiruppur-rajapalayam,TNSTC-COI,881,Tiruppur – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-900-coimbatore-pudukkottai,TNSTC-COI,900,Coimbatore – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-anthiyur-kumbakonam,TNSTC-COI,SPL,Anthiyur – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-anthiyur-rameswaram,TNSTC-COI,SPL,Anthiyur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-erode-rajapalayam,TNSTC-COI,SPL,Erode – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-kumbakonam-anthiyur,TNSTC-COI,SPL,Kumbakonam – Anthiyur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-rajapalayam-erode,TNSTC-COI,SPL,Rajapalayam – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-coi-spl-rameswaram-anthiyur,TNSTC-COI,SPL,Rameswaram – Anthiyur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-101-rameswaram-trichy,TNSTC-KUM,101,Rameswaram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-101-ramnad-trichy,TNSTC-KUM,101,Ramnad – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-101-trichy-rameswaram,TNSTC-KUM,101,Trichy – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-102-karaikudi-trichy,TNSTC-KUM,102,Karaikudi – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-1034-karur-rameswaram,TNSTC-KUM,1034,Karur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-1034-rameswaram-karur,TNSTC-KUM,1034,Rameswaram – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-1054-erode-madurai,TNSTC-KUM,1054,Erode – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-1054-madurai-erode,TNSTC-KUM,1054,Madurai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-111-rameswaram-trichy,TNSTC-KUM,111,Rameswaram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-111-trichy-rameswaram,TNSTC-KUM,111,Trichy – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-122-chidambaram-palani,TNSTC-KUM,122,Chidambaram – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-122-mayiladuthurai-palani,TNSTC-KUM,122,Mayiladuthurai – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-122-palani-chidambaram,TNSTC-KUM,122,Palani – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-122-palani-kumbakonam,TNSTC-KUM,122,Palani – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-123-palani-velankanni,TNSTC-KUM,123,Palani – Velankanni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-123-velankanni-palani,TNSTC-KUM,123,Velankanni – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-134-palani-pattukottai,TNSTC-KUM,134,Palani – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-135-chidambaram-tiruppur,TNSTC-KUM,135,Chidambaram – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-135-tiruppur-chidambaram,TNSTC-KUM,135,Tiruppur – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-136-coimbatore-kumbakonam,TNSTC-KUM,136,Coimbatore – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-136-kumbakonam-coimbatore,TNSTC-KUM,136,Kumbakonam – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-136-thanjavur-ramnad,TNSTC-KUM,136,Thanjavur – Ramnad,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-137-nagapattinam-tiruppur,TNSTC-KUM,137,Nagapattinam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-137-tiruppur-nagapattinam,TNSTC-KUM,137,Tiruppur – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-139-erode-nagapattinam,TNSTC-KUM,139,Erode – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-139-nagapattinam-erode,TNSTC-KUM,139,Nagapattinam – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-139-velankanni-erode,TNSTC-KUM,139,Velankanni – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-142-coimbatore-pattukottai,TNSTC-KUM,142,Coimbatore – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-143-erode-kumbakonam,TNSTC-KUM,143,Erode – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-143-mayiladuthurai-erode,TNSTC-KUM,143,Mayiladuthurai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-146-nagapattinam-tiruppur,TNSTC-KUM,146,Nagapattinam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-147-mayiladuthurai-salem,TNSTC-KUM,147,Mayiladuthurai – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-147-salem-mayiladuthurai,TNSTC-KUM,147,Salem – Mayiladuthurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-147-salem-nagapattinam,TNSTC-KUM,147,Salem – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-149-coimbatore-nagapattinam,TNSTC-KUM,149,Coimbatore – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-149-nagapattinam-coimbatore,TNSTC-KUM,149,Nagapattinam – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-150-kumbakonam-tiruppur,TNSTC-KUM,150,Kumbakonam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-150-tiruppur-kumbakonam,TNSTC-KUM,150,Tiruppur – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-151-thanjavur-tiruppur,TNSTC-KUM,151,Thanjavur – Tiruppur,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-151-tiruppur-thanjavur,TNSTC-KUM,151,Tiruppur – Thanjavur,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-152-tiruppur-pattukottai,TNSTC-KUM,152,Tiruppur – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-162-tirunelveli-karaikudi,TNSTC-KUM,162,Tirunelveli – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-183-tiruchendur-trichy,TNSTC-KUM,183,Tiruchendur – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-187-coimbatore-pudukkottai,TNSTC-KUM,187,Coimbatore – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-187-pudukkottai-coimbatore,TNSTC-KUM,187,Pudukkottai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-201-chennai-kilambakkam-kumbakonam,TNSTC-KUM,201,Chennai Kilambakkam – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-201-chennai-madhavaram-kumbakonam,TNSTC-KUM,201,Chennai Madhavaram – Kumbakonam,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-201-kumbakonam-chennai-kilambakkam,TNSTC-KUM,201,Kumbakonam – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-201-kumbakonam-chennai-madhavaram,TNSTC-KUM,201,Kumbakonam – Chennai Madhavaram,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-205-chennai-kilambakkam-kumbakonam,TNSTC-KUM,205,Chennai Kilambakkam – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-205-kumbakonam-chennai-kilambakkam,TNSTC-KUM,205,Kumbakonam – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-206-madurai-rameswaram,TNSTC-KUM,206,Madurai – Rameswaram,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-206-rameswaram-madurai,TNSTC-KUM,206,Rameswaram – Madurai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-211-pudukkottai-rameswaram,TNSTC-KUM,211,Pudukkottai – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-211-rameswaram-pudukkottai,TNSTC-KUM,211,Rameswaram – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-212-nagapattinam-vellore,TNSTC-KUM,212,Nagapattinam – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-212-vellore-nagapattinam,TNSTC-KUM,212,Vellore – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-213-madurai-velankanni,TNSTC-KUM,213,Madurai – Velankanni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-213-velankanni-madurai,TNSTC-KUM,213,Velankanni – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-222-nagapattinam-kancheepuram,TNSTC-KUM,222,Nagapattinam – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-225-chennai-madhavaram-trichy,TNSTC-KUM,225,Chennai Madhavaram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-225-pudukkottai-chennai-madhavaram,TNSTC-KUM,225,Pudukkottai – Chennai Madhavaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-226-chennai-madhavaram-pudukkottai,TNSTC-KUM,226,Chennai Madhavaram – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-228-mayiladuthurai-vellore,TNSTC-KUM,228,Mayiladuthurai – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-228-vellore-mayiladuthurai,TNSTC-KUM,228,Vellore – Mayiladuthurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-231-kumbakonam-vellore,TNSTC-KUM,231,Kumbakonam – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-231-thanjavur-vellore,TNSTC-KUM,231,Thanjavur – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-231-vellore-kumbakonam,TNSTC-KUM,231,Vellore – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-231-vellore-thanjavur,TNSTC-KUM,231,Vellore – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-232-pollachi-pudukkottai,TNSTC-KUM,232,Pollachi – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-232-pudukkottai-pollachi,TNSTC-KUM,232,Pudukkottai – Pollachi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-232-thanjavur-vellore,TNSTC-KUM,232,Thanjavur – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-232-vellore-thanjavur,TNSTC-KUM,232,Vellore – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-233-kodaikanal-pudukkottai,TNSTC-KUM,233,Kodaikanal – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-233-pudukkottai-kodaikanal,TNSTC-KUM,233,Pudukkottai – Kodaikanal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-234-rameswaram-thanjavur,TNSTC-KUM,234,Rameswaram – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-234-thanjavur-kancheepuram,TNSTC-KUM,234,Thanjavur – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-234-thanjavur-rameswaram,TNSTC-KUM,234,Thanjavur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-235-ramnad-kumbakonam,TNSTC-KUM,235,Ramnad – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-240-rameswaram-tiruchendur,TNSTC-KUM,240,Rameswaram – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-240-tiruchendur-rameswaram,TNSTC-KUM,240,Tiruchendur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-241-chennai-kilambakkam-thanjavur,TNSTC-KUM,241,Chennai Kilambakkam – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-241-rameswaram-palani,TNSTC-KUM,241,Rameswaram – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-241-thanjavur-chennai-kilambakkam,TNSTC-KUM,241,Thanjavur – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-242-chennai-kilambakkam-pattukottai,TNSTC-KUM,242,Chennai Kilambakkam – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-243-chennai-kilambakkam-mayiladuthurai,TNSTC-KUM,243,Chennai Kilambakkam – Mayiladuthurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-243-chennai-koyambedu-mayiladuthurai,TNSTC-KUM,243,Chennai Koyambedu – Mayiladuthurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-243-mayiladuthurai-chennai-kilambakkam,TNSTC-KUM,243,Mayiladuthurai – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-243-mayiladuthurai-chennai-koyambedu,TNSTC-KUM,243,Mayiladuthurai – Chennai Koyambedu,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-244-chennai-koyambedu-nagapattinam,TNSTC-KUM,244,Chennai Koyambedu – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-244-nagapattinam-chennai-koyambedu,TNSTC-KUM,244,Nagapattinam – Chennai Koyambedu,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-286-karaikudi-tiruppur,TNSTC-KUM,286,Karaikudi – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-3-coimbatore-trichy,TNSTC-KUM,3,Coimbatore – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-302-chidambaram-ramnad,TNSTC-KUM,302,Chidambaram – Ramnad,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-302-nagapattinam-rameswaram,TNSTC-KUM,302,Nagapattinam – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-302-rameswaram-nagapattinam,TNSTC-KUM,302,Rameswaram – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-302-rameswaram-trichy,TNSTC-KUM,302,Rameswaram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-302-ramnad-chidambaram,TNSTC-KUM,302,Ramnad – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-302-trichy-rameswaram,TNSTC-KUM,302,Trichy – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-305-nagapattinam-tuticorin,TNSTC-KUM,305,Nagapattinam – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-305-tuticorin-nagapattinam,TNSTC-KUM,305,Tuticorin – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-306-rameswaram-thanjavur,TNSTC-KUM,306,Rameswaram – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-306-thanjavur-rameswaram,TNSTC-KUM,306,Thanjavur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-chidambaram-madurai,TNSTC-KUM,312,Chidambaram – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-coimbatore-rameswaram,TNSTC-KUM,312,Coimbatore – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-coimbatore-ramnad,TNSTC-KUM,312,Coimbatore – Ramnad,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-madurai-chidambaram,TNSTC-KUM,312,Madurai – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-madurai-mayiladuthurai,TNSTC-KUM,312,Madurai – Mayiladuthurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-mayiladuthurai-madurai,TNSTC-KUM,312,Mayiladuthurai – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-rameswaram-coimbatore,TNSTC-KUM,312,Rameswaram – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-312-ramnad-coimbatore,TNSTC-KUM,312,Ramnad – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-313-rameswaram-thanjavur,TNSTC-KUM,313,Rameswaram – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-317-kumbakonam-rameswaram,TNSTC-KUM,317,Kumbakonam – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-317-rameswaram-kumbakonam,TNSTC-KUM,317,Rameswaram – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-317-rameswaram-thanjavur,TNSTC-KUM,317,Rameswaram – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-320-madurai-nagapattinam,TNSTC-KUM,320,Madurai – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-320-nagapattinam-madurai,TNSTC-KUM,320,Nagapattinam – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-325-villupuram-trichy,TNSTC-KUM,325,Villupuram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-347-rameswaram-tiruppur,TNSTC-KUM,347,Rameswaram – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-347-tiruppur-rameswaram,TNSTC-KUM,347,Tiruppur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-348-coimbatore-karaikudi,TNSTC-KUM,348,Coimbatore – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-348-karaikudi-coimbatore,TNSTC-KUM,348,Karaikudi – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-350-coimbatore-karaikudi,TNSTC-KUM,350,Coimbatore – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-350-karaikudi-coimbatore,TNSTC-KUM,350,Karaikudi – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-352-chidambaram-madurai,TNSTC-KUM,352,Chidambaram – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-352-madurai-chidambaram,TNSTC-KUM,352,Madurai – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-353-salem-ramnad,TNSTC-KUM,353,Salem – Ramnad,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-360-karaikudi-thiruvannamalai,TNSTC-KUM,360,Karaikudi – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-360-thiruvannamalai-karaikudi,TNSTC-KUM,360,Thiruvannamalai – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-363-palani-pattukottai,TNSTC-KUM,363,Palani – Pattukottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-365-erode-karaikudi,TNSTC-KUM,365,Erode – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-365-karaikudi-erode,TNSTC-KUM,365,Karaikudi – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-373-madurai-nagapattinam,TNSTC-KUM,373,Madurai – Nagapattinam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-373-nagapattinam-madurai,TNSTC-KUM,373,Nagapattinam – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-374-chidambaram-rameswaram,TNSTC-KUM,374,Chidambaram – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-374-chidambaram-ramnad,TNSTC-KUM,374,Chidambaram – Ramnad,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-374-ramnad-chidambaram,TNSTC-KUM,374,Ramnad – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-413-tiruchendur-aranthangi,TNSTC-KUM,413,Tiruchendur – Aranthangi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-423-erode-aranthangi,TNSTC-KUM,423,Erode – Aranthangi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-497-coimbatore-pudukkottai,TNSTC-KUM,497,Coimbatore – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-498-tiruppur-aranthangi,TNSTC-KUM,498,Tiruppur – Aranthangi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-501-chennai-kilambakkam-trichy,TNSTC-KUM,501,Chennai Kilambakkam – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-501-chennai-madhavaram-trichy,TNSTC-KUM,501,Chennai Madhavaram – Trichy,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-501-trichy-chennai-kilambakkam,TNSTC-KUM,501,Trichy – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-501-trichy-chennai-madhavaram,TNSTC-KUM,501,Trichy – Chennai Madhavaram,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-503-chennai-madhavaram-trichy,TNSTC-KUM,503,Chennai Madhavaram – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-511-trichy-rameswaram,TNSTC-KUM,511,Trichy – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-528-karur-thiruvannamalai,TNSTC-KUM,528,Karur – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-528-thiruvannamalai-karur,TNSTC-KUM,528,Thiruvannamalai – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-529-puducherry-trichy,TNSTC-KUM,529,Puducherry – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-529-trichy-puducherry,TNSTC-KUM,529,Trichy – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-531-chidambaram-madurai,TNSTC-KUM,531,Chidambaram – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-531-madurai-chidambaram,TNSTC-KUM,531,Madurai – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-533-coimbatore-trichy,TNSTC-KUM,533,Coimbatore – Trichy,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-533-trichy-coimbatore,TNSTC-KUM,533,Trichy – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-541-tiruppur-kumbakonam,TNSTC-KUM,541,Tiruppur – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-552-trichy-salem,TNSTC-KUM,552,Trichy – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-556-kumbakonam-salem,TNSTC-KUM,556,Kumbakonam – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-556-salem-kumbakonam,TNSTC-KUM,556,Salem – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-559-tiruchendur-trichy,TNSTC-KUM,559,Tiruchendur – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-559-trichy-tiruchendur,TNSTC-KUM,559,Trichy – Tiruchendur,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-564-pollachi-trichy,TNSTC-KUM,564,Pollachi – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-564-trichy-pollachi,TNSTC-KUM,564,Trichy – Pollachi,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-569-pudukkottai-coimbatore,TNSTC-KUM,569,Pudukkottai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-574-kodaikanal-trichy,TNSTC-KUM,574,Kodaikanal – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-574-trichy-kodaikanal,TNSTC-KUM,574,Trichy – Kodaikanal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-575-trichy-dindigul,TNSTC-KUM,575,Trichy – Dindigul,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-664-erode-pudukkottai,TNSTC-KUM,664,Erode – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-664-pudukkottai-erode,TNSTC-KUM,664,Pudukkottai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-736-tiruppur-aranthangi,TNSTC-KUM,736,Tiruppur – Aranthangi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-737-pudukkottai-tiruppur,TNSTC-KUM,737,Pudukkottai – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-737-tiruppur-karaikudi,TNSTC-KUM,737,Tiruppur – Karaikudi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-738-pudukkottai-salem,TNSTC-KUM,738,Pudukkottai – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-738-salem-pudukkottai,TNSTC-KUM,738,Salem – Pudukkottai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-807-trichy-erode,TNSTC-KUM,807,Trichy – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-909-coimbatore-trichy,TNSTC-KUM,909,Coimbatore – Trichy,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-909-trichy-coimbatore,TNSTC-KUM,909,Trichy – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-kum-910-karur-kodaikanal,TNSTC-KUM,910,Karur – Kodaikanal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-910-kodaikanal-erode,TNSTC-KUM,910,Kodaikanal – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-913-karur-ooty,TNSTC-KUM,913,Karur – Ooty,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-913-ooty-karur,TNSTC-KUM,913,Ooty – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-918-kanyakumari-rameswaram,TNSTC-KUM,918,Kanyakumari – Rameswaram,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-918-rameswaram-kanyakumari,TNSTC-KUM,918,Rameswaram – Kanyakumari,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-kum-991-karur-puducherry,TNSTC-KUM,991,Karur – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-991-puducherry-karur,TNSTC-KUM,991,Puducherry – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-993-thanjavur-coimbatore,TNSTC-KUM,993,Thanjavur – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-kum-995-erode-kumbakonam,TNSTC-KUM,995,Erode – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-1-theni-tiruchendur,TNSTC-MAD,1,Theni – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-1-tiruchendur-theni,TNSTC-MAD,1,Tiruchendur – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-104-madurai-salem,TNSTC-MAD,104,Madurai – Salem,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-104-salem-madurai,TNSTC-MAD,104,Salem – Madurai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-106-theni-velankanni,TNSTC-MAD,106,Theni – Velankanni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-106-velankanni-theni,TNSTC-MAD,106,Velankanni – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-131-madurai-kodaikanal,TNSTC-MAD,131,Madurai – Kodaikanal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-142-madurai-rameswaram,TNSTC-MAD,142,Madurai – Rameswaram,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-143-coimbatore-madurai,TNSTC-MAD,143,Coimbatore – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-143-madurai-coimbatore,TNSTC-MAD,143,Madurai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-144-coimbatore-madurai,TNSTC-MAD,144,Coimbatore – Madurai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-144-madurai-coimbatore,TNSTC-MAD,144,Madurai – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-146-madurai-tiruppur,TNSTC-MAD,146,Madurai – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-146-nagercoil-madurai,TNSTC-MAD,146,Nagercoil – Madurai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-153-madurai-nagercoil,TNSTC-MAD,153,Madurai – Nagercoil,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-mad-153-madurai-tiruchendur,TNSTC-MAD,153,Madurai – Tiruchendur,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-mad-153-tiruchendur-madurai,TNSTC-MAD,153,Tiruchendur – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-161-erode-madurai,TNSTC-MAD,161,Erode – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-161-madurai-erode,TNSTC-MAD,161,Madurai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-176-nagercoil-palani,TNSTC-MAD,176,Nagercoil – Palani,3,Class: Ordinary,1565C0,FFFFFF
+tnstc-mad-176-palani-kanyakumari,TNSTC-MAD,176,Palani – Kanyakumari,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-176-palani-nagercoil,TNSTC-MAD,176,Palani – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-201-tiruchendur-madurai,TNSTC-MAD,201,Tiruchendur – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-234-nagapattinam-madurai,TNSTC-MAD,234,Nagapattinam – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-235-kumbakonam-madurai,TNSTC-MAD,235,Kumbakonam – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-235-madurai-kumbakonam,TNSTC-MAD,235,Madurai – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-236-madurai-thiruvannamalai,TNSTC-MAD,236,Madurai – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-236-thiruvannamalai-madurai,TNSTC-MAD,236,Thiruvannamalai – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-237-madurai-kancheepuram,TNSTC-MAD,237,Madurai – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-238-cuddalore-madurai,TNSTC-MAD,238,Cuddalore – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-238-madurai-cuddalore,TNSTC-MAD,238,Madurai – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-239-madurai-villupuram,TNSTC-MAD,239,Madurai – Villupuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-239-villupuram-madurai,TNSTC-MAD,239,Villupuram – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-26-coimbatore-madurai,TNSTC-MAD,26,Coimbatore – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-26-madurai-coimbatore,TNSTC-MAD,26,Madurai – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-27-karur-rameswaram,TNSTC-MAD,27,Karur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-27-palani-rameswaram,TNSTC-MAD,27,Palani – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-27-rameswaram-palani,TNSTC-MAD,27,Rameswaram – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-28-palani-tiruchendur,TNSTC-MAD,28,Palani – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-28-tiruchendur-palani,TNSTC-MAD,28,Tiruchendur – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-31-palani-trichy,TNSTC-MAD,31,Palani – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-31-theni-villupuram,TNSTC-MAD,31,Theni – Villupuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-31-trichy-palani,TNSTC-MAD,31,Trichy – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-31-villupuram-theni,TNSTC-MAD,31,Villupuram – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-33-cuddalore-palani,TNSTC-MAD,33,Cuddalore – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-33-palani-cuddalore,TNSTC-MAD,33,Palani – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-35-kumbakonam-palani,TNSTC-MAD,35,Kumbakonam – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-35-palani-kumbakonam,TNSTC-MAD,35,Palani – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-39-theni-tiruppur,TNSTC-MAD,39,Theni – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-39-tiruppur-theni,TNSTC-MAD,39,Tiruppur – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-444-coimbatore-rajapalayam,TNSTC-MAD,444,Coimbatore – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-444-rajapalayam-coimbatore,TNSTC-MAD,444,Rajapalayam – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-446-rajapalayam-tiruppur,TNSTC-MAD,446,Rajapalayam – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-446-tiruppur-rajapalayam,TNSTC-MAD,446,Tiruppur – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-49-cuddalore-theni,TNSTC-MAD,49,Cuddalore – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-49-theni-cuddalore,TNSTC-MAD,49,Theni – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-504-madurai-tirunelveli,TNSTC-MAD,504,Madurai – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-505-madurai-nagercoil,TNSTC-MAD,505,Madurai – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-505-nagercoil-madurai,TNSTC-MAD,505,Nagercoil – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-555-rajapalayam-erode,TNSTC-MAD,555,Rajapalayam – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-556-sivakasi-tiruppur,TNSTC-MAD,556,Sivakasi – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-556-tiruppur-sivakasi,TNSTC-MAD,556,Tiruppur – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-560-salem-sivakasi,TNSTC-MAD,560,Salem – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-560-sivakasi-salem,TNSTC-MAD,560,Sivakasi – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-675-sivakasi-trichy,TNSTC-MAD,675,Sivakasi – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-mad-7-madurai-salem,TNSTC-MAD,7,Madurai – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-8-erode-madurai,TNSTC-MAD,8,Erode – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-8-madurai-erode,TNSTC-MAD,8,Madurai – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-913-pollachi-sivakasi,TNSTC-MAD,913,Pollachi – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-915-erode-rajapalayam,TNSTC-MAD,915,Erode – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-915-erode-sivakasi,TNSTC-MAD,915,Erode – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-915-sivakasi-erode,TNSTC-MAD,915,Sivakasi – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-984-pollachi-rajapalayam,TNSTC-MAD,984,Pollachi – Rajapalayam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-998-coimbatore-sivakasi,TNSTC-MAD,998,Coimbatore – Sivakasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-mad-998-sivakasi-coimbatore,TNSTC-MAD,998,Sivakasi – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-100-bengaluru-karur,TNSTC-SAL,100,Bengaluru – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-100-bengaluru-salem,TNSTC-SAL,100,Bengaluru – Salem,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-100-karur-bengaluru,TNSTC-SAL,100,Karur – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-100-salem-bengaluru,TNSTC-SAL,100,Salem – Bengaluru,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-111-bengaluru-karur,TNSTC-SAL,111,Bengaluru – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-111-hosur-salem,TNSTC-SAL,111,Hosur – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-111-karur-bengaluru,TNSTC-SAL,111,Karur – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-111-salem-hosur,TNSTC-SAL,111,Salem – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-157-coimbatore-salem,TNSTC-SAL,157,Coimbatore – Salem,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-157-salem-coimbatore,TNSTC-SAL,157,Salem – Coimbatore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-167-salem-chidambaram,TNSTC-SAL,167,Salem – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-175-chennai-kilambakkam-salem,TNSTC-SAL,175,Chennai Kilambakkam – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-175-chennai-madhavaram-salem,TNSTC-SAL,175,Chennai Madhavaram – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-175-salem-chennai-kilambakkam,TNSTC-SAL,175,Salem – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-175-salem-chennai-madhavaram,TNSTC-SAL,175,Salem – Chennai Madhavaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-180-salem-madurai,TNSTC-SAL,180,Salem – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-185-salem-thiruvannamalai,TNSTC-SAL,185,Salem – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-213-chidambaram-dharmapuri,TNSTC-SAL,213,Chidambaram – Dharmapuri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-213-dharmapuri-chidambaram,TNSTC-SAL,213,Dharmapuri – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-213-hosur-tiruppur,TNSTC-SAL,213,Hosur – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-258-hosur-palani,TNSTC-SAL,258,Hosur – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-258-palani-krishnagiri,TNSTC-SAL,258,Palani – Krishnagiri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-275-chennai-koyambedu-dharmapuri,TNSTC-SAL,275,Chennai Koyambedu – Dharmapuri,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-275-dharmapuri-chennai-koyambedu,TNSTC-SAL,275,Dharmapuri – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-286-salem-theni,TNSTC-SAL,286,Salem – Theni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-286-theni-salem,TNSTC-SAL,286,Theni – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-299-dharmapuri-tirupathi,TNSTC-SAL,299,Dharmapuri – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-299-hosur-tirupathi,TNSTC-SAL,299,Hosur – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-299-tirupathi-dharmapuri,TNSTC-SAL,299,Tirupathi – Dharmapuri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-299-tirupathi-hosur,TNSTC-SAL,299,Tirupathi – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-302-bengaluru-erode,TNSTC-SAL,302,Bengaluru – Erode,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-302-erode-bengaluru,TNSTC-SAL,302,Erode – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-350-coimbatore-hosur,TNSTC-SAL,350,Coimbatore – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-350-hosur-coimbatore,TNSTC-SAL,350,Hosur – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-353-hosur-karur,TNSTC-SAL,353,Hosur – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-353-karur-hosur,TNSTC-SAL,353,Karur – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-375-chennai-koyambedu-krishnagiri,TNSTC-SAL,375,Chennai Koyambedu – Krishnagiri,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-375-krishnagiri-chennai-koyambedu,TNSTC-SAL,375,Krishnagiri – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-399-krishnagiri-tirupathi,TNSTC-SAL,399,Krishnagiri – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-399-salem-tirupathi,TNSTC-SAL,399,Salem – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-399-tirupathi-salem,TNSTC-SAL,399,Tirupathi – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-457-coimbatore-hosur,TNSTC-SAL,457,Coimbatore – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-457-coimbatore-krishnagiri,TNSTC-SAL,457,Coimbatore – Krishnagiri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-457-hosur-coimbatore,TNSTC-SAL,457,Hosur – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-457-krishnagiri-coimbatore,TNSTC-SAL,457,Krishnagiri – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-460-hosur-trichy,TNSTC-SAL,460,Hosur – Trichy,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-460-krishnagiri-trichy,TNSTC-SAL,460,Krishnagiri – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-460-trichy-hosur,TNSTC-SAL,460,Trichy – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-475-chennai-koyambedu-hosur,TNSTC-SAL,475,Chennai Koyambedu – Hosur,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-475-hosur-chennai-koyambedu,TNSTC-SAL,475,Hosur – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-sal-480-hosur-madurai,TNSTC-SAL,480,Hosur – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-480-madurai-hosur,TNSTC-SAL,480,Madurai – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-485-bengaluru-thiruvannamalai,TNSTC-SAL,485,Bengaluru – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-550-hosur-tiruppur,TNSTC-SAL,550,Hosur – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-550-tiruppur-hosur,TNSTC-SAL,550,Tiruppur – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-675-chennai-kilambakkam-namakkal,TNSTC-SAL,675,Chennai Kilambakkam – Namakkal,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-675-chennai-koyambedu-dharmapuri,TNSTC-SAL,675,Chennai Koyambedu – Dharmapuri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-675-namakkal-chennai-kilambakkam,TNSTC-SAL,675,Namakkal – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-920-bengaluru-kancheepuram,TNSTC-SAL,920,Bengaluru – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-sal-950-erode-bengaluru,TNSTC-SAL,950,Erode – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-coimbatore-nagercoil,TNSTC-TIR,505,Coimbatore – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-dindigul-nagercoil,TNSTC-TIR,505,Dindigul – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-madurai-nagercoil,TNSTC-TIR,505,Madurai – Nagercoil,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-tir-505-nagercoil-coimbatore,TNSTC-TIR,505,Nagercoil – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-nagercoil-dindigul,TNSTC-TIR,505,Nagercoil – Dindigul,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-nagercoil-madurai,TNSTC-TIR,505,Nagercoil – Madurai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-tir-505-nagercoil-thanjavur,TNSTC-TIR,505,Nagercoil – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-nagercoil-tiruppur,TNSTC-TIR,505,Nagercoil – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-nagercoil-trichy,TNSTC-TIR,505,Nagercoil – Trichy,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-tir-505-thanjavur-nagercoil,TNSTC-TIR,505,Thanjavur – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-tiruppur-nagercoil,TNSTC-TIR,505,Tiruppur – Nagercoil,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-505-trichy-nagercoil,TNSTC-TIR,505,Trichy – Nagercoil,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-tir-579-kanyakumari-rameswaram,TNSTC-TIR,579,Kanyakumari – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-579-rameswaram-kanyakumari,TNSTC-TIR,579,Rameswaram – Kanyakumari,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-601-coimbatore-tirunelveli,TNSTC-TIR,601,Coimbatore – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-601-tirunelveli-coimbatore,TNSTC-TIR,601,Tirunelveli – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-602-coimbatore-tenkasi,TNSTC-TIR,602,Coimbatore – Tenkasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-602-tenkasi-coimbatore,TNSTC-TIR,602,Tenkasi – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-603-coimbatore-tiruchendur,TNSTC-TIR,603,Coimbatore – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-603-tiruchendur-coimbatore,TNSTC-TIR,603,Tiruchendur – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-603-tuticorin-coimbatore,TNSTC-TIR,603,Tuticorin – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-604-coimbatore-tuticorin,TNSTC-TIR,604,Coimbatore – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-604-tuticorin-coimbatore,TNSTC-TIR,604,Tuticorin – Coimbatore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-606-dindigul-tiruchendur,TNSTC-TIR,606,Dindigul – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-606-tiruchendur-dindigul,TNSTC-TIR,606,Tiruchendur – Dindigul,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-607-dindigul-tirunelveli,TNSTC-TIR,607,Dindigul – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-607-tirunelveli-dindigul,TNSTC-TIR,607,Tirunelveli – Dindigul,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-608-karur-tiruchendur,TNSTC-TIR,608,Karur – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-608-tiruchendur-karur,TNSTC-TIR,608,Tiruchendur – Karur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-611-palani-tiruchendur,TNSTC-TIR,611,Palani – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-611-tiruchendur-palani,TNSTC-TIR,611,Tiruchendur – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-612-palani-tiruchendur,TNSTC-TIR,612,Palani – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-614-salem-tuticorin,TNSTC-TIR,614,Salem – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-614-tuticorin-salem,TNSTC-TIR,614,Tuticorin – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-616-thanjavur-tiruchendur,TNSTC-TIR,616,Thanjavur – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-616-tiruchendur-thanjavur,TNSTC-TIR,616,Tiruchendur – Thanjavur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-618-tiruppur-tuticorin,TNSTC-TIR,618,Tiruppur – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-618-tuticorin-tiruppur,TNSTC-TIR,618,Tuticorin – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-619-tiruchendur-tiruppur,TNSTC-TIR,619,Tiruchendur – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-619-tiruppur-tiruchendur,TNSTC-TIR,619,Tiruppur – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-620-tirunelveli-tiruppur,TNSTC-TIR,620,Tirunelveli – Tiruppur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-620-tiruppur-tirunelveli,TNSTC-TIR,620,Tiruppur – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-622-tenkasi-trichy,TNSTC-TIR,622,Tenkasi – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-623-tiruchendur-trichy,TNSTC-TIR,623,Tiruchendur – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-623-trichy-tiruchendur,TNSTC-TIR,623,Trichy – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-626-tuticorin-velankanni,TNSTC-TIR,626,Tuticorin – Velankanni,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-626-velankanni-tuticorin,TNSTC-TIR,626,Velankanni – Tuticorin,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-rameswaram-tenkasi,TNSTC-TIR,675,Rameswaram – Tenkasi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-rameswaram-tiruchendur,TNSTC-TIR,675,Rameswaram – Tiruchendur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-rameswaram-tirunelveli,TNSTC-TIR,675,Rameswaram – Tirunelveli,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-tenkasi-rameswaram,TNSTC-TIR,675,Tenkasi – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-tiruchendur-rameswaram,TNSTC-TIR,675,Tiruchendur – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-675-tirunelveli-rameswaram,TNSTC-TIR,675,Tirunelveli – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-tir-676-tirunelveli-rameswaram,TNSTC-TIR,676,Tirunelveli – Rameswaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-102-chennai-koyambedu-krishnagiri,TNSTC-VIL,102,Chennai Koyambedu – Krishnagiri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-102-chennai-koyambedu-vellore,TNSTC-VIL,102,Chennai Koyambedu – Vellore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-102-vellore-chennai-koyambedu,TNSTC-VIL,102,Vellore – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-122-chennai-kilambakkam-thiruvannamalai,TNSTC-VIL,122,Chennai Kilambakkam – Thiruvannamalai,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-122-chennai-koyambedu-thiruvannamalai,TNSTC-VIL,122,Chennai Koyambedu – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-122-chennai-madhavaram-thiruvannamalai,TNSTC-VIL,122,Chennai Madhavaram – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-124-thiruvannamalai-chennai-madhavaram,TNSTC-VIL,124,Thiruvannamalai – Chennai Madhavaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-152-chennai-kilambakkam-cuddalore,TNSTC-VIL,152,Chennai Kilambakkam – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-152-cuddalore-chennai-kilambakkam,TNSTC-VIL,152,Cuddalore – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-157-chennai-kilambakkam-chidambaram,TNSTC-VIL,157,Chennai Kilambakkam – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-157-chennai-madhavaram-chidambaram,TNSTC-VIL,157,Chennai Madhavaram – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-157-chidambaram-chennai-kilambakkam,TNSTC-VIL,157,Chidambaram – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-157-chidambaram-chennai-madhavaram,TNSTC-VIL,157,Chidambaram – Chennai Madhavaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-177-chennai-kilambakkam-kallakurichi,TNSTC-VIL,177,Chennai Kilambakkam – Kallakurichi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-177-chennai-madhavaram-kallakurichi,TNSTC-VIL,177,Chennai Madhavaram – Kallakurichi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-188-chennai-koyambedu-cuddalore,TNSTC-VIL,188,Chennai Koyambedu – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-188-chennai-koyambedu-puducherry,TNSTC-VIL,188,Chennai Koyambedu – Puducherry,3,"Class: AC 3x2, Deluxe 3x2, Ultra Deluxe",1565C0,FFFFFF
+tnstc-vil-188-cuddalore-chennai-koyambedu,TNSTC-VIL,188,Cuddalore – Chennai Koyambedu,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-188-puducherry-chennai-koyambedu,TNSTC-VIL,188,Puducherry – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2, Ultra Deluxe",1565C0,FFFFFF
+tnstc-vil-188-tirupathi-thiruvannamalai,TNSTC-VIL,188,Tirupathi – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-192-cuddalore-salem,TNSTC-VIL,192,Cuddalore – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-192-salem-cuddalore,TNSTC-VIL,192,Salem – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-196-chidambaram-salem,TNSTC-VIL,196,Chidambaram – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-196-salem-chidambaram,TNSTC-VIL,196,Salem – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-200-chennai-madhavaram-tirupathi,TNSTC-VIL,200,Chennai Madhavaram – Tirupathi,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-vil-200-tirupathi-chennai-madhavaram,TNSTC-VIL,200,Tirupathi – Chennai Madhavaram,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-vil-201-chennai-koyambedu-tirupathi,TNSTC-VIL,201,Chennai Koyambedu – Tirupathi,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-201-tirupathi-chennai-koyambedu,TNSTC-VIL,201,Tirupathi – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-202-trichy-kancheepuram,TNSTC-VIL,202,Trichy – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-204-chidambaram-vellore,TNSTC-VIL,204,Chidambaram – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-204-vellore-chidambaram,TNSTC-VIL,204,Vellore – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-212-puducherry-tirupathi,TNSTC-VIL,212,Puducherry – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-212-tirupathi-kancheepuram,TNSTC-VIL,212,Tirupathi – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-212-tirupathi-puducherry,TNSTC-VIL,212,Tirupathi – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-222-kumbakonam-vellore,TNSTC-VIL,222,Kumbakonam – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-222-vellore-kumbakonam,TNSTC-VIL,222,Vellore – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-241-puducherry-trichy,TNSTC-VIL,241,Puducherry – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-277-tirupathi-villupuram,TNSTC-VIL,277,Tirupathi – Villupuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-277-villupuram-tirupathi,TNSTC-VIL,277,Villupuram – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-281-chennai-kilambakkam-salem,TNSTC-VIL,281,Chennai Kilambakkam – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-281-chennai-madhavaram-salem,TNSTC-VIL,281,Chennai Madhavaram – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-281-puducherry-salem,TNSTC-VIL,281,Puducherry – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-281-salem-chennai-kilambakkam,TNSTC-VIL,281,Salem – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-281-salem-puducherry,TNSTC-VIL,281,Salem – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-288-chennai-koyambedu-chidambaram,TNSTC-VIL,288,Chennai Koyambedu – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-288-chidambaram-chennai-koyambedu,TNSTC-VIL,288,Chidambaram – Chennai Koyambedu,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-300-hosur-kancheepuram,TNSTC-VIL,300,Hosur – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-303-chennai-koyambedu-hosur,TNSTC-VIL,303,Chennai Koyambedu – Hosur,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-303-hosur-chennai-koyambedu,TNSTC-VIL,303,Hosur – Chennai Koyambedu,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-3030-chennai-koyambedu-hosur,TNSTC-VIL,3030,Chennai Koyambedu – Hosur,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-304-trichy-vellore,TNSTC-VIL,304,Trichy – Vellore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-304-vellore-trichy,TNSTC-VIL,304,Vellore – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-305-trichy-thiruvannamalai,TNSTC-VIL,305,Trichy – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-306-madurai-thiruvannamalai,TNSTC-VIL,306,Madurai – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-308-chennai-kilambakkam-trichy,TNSTC-VIL,308,Chennai Kilambakkam – Trichy,3,"Class: Deluxe 3x2, Ultra Deluxe",1565C0,FFFFFF
+tnstc-vil-308-chennai-madhavaram-trichy,TNSTC-VIL,308,Chennai Madhavaram – Trichy,3,Class: AC 3x2,1565C0,FFFFFF
+tnstc-vil-308-trichy-chennai-kilambakkam,TNSTC-VIL,308,Trichy – Chennai Kilambakkam,3,"Class: Deluxe 3x2, Ultra Deluxe",1565C0,FFFFFF
+tnstc-vil-318-vellore-kumbakonam,TNSTC-VIL,318,Vellore – Kumbakonam,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-322-salem-vellore,TNSTC-VIL,322,Salem – Vellore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-322-vellore-salem,TNSTC-VIL,322,Vellore – Salem,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-325-puducherry-trichy,TNSTC-VIL,325,Puducherry – Trichy,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-325-trichy-puducherry,TNSTC-VIL,325,Trichy – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-360-madurai-villupuram,TNSTC-VIL,360,Madurai – Villupuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-360-villupuram-madurai,TNSTC-VIL,360,Villupuram – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-370-cuddalore-tirupathi,TNSTC-VIL,370,Cuddalore – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-370-tirupathi-cuddalore,TNSTC-VIL,370,Tirupathi – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-371-chidambaram-tirupathi,TNSTC-VIL,371,Chidambaram – Tirupathi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-371-tirupathi-chidambaram,TNSTC-VIL,371,Tirupathi – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-377-tirupathi-kallakurichi,TNSTC-VIL,377,Tirupathi – Kallakurichi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-399-chennai-kilambakkam-chidambaram,TNSTC-VIL,399,Chennai Kilambakkam – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-399-chennai-madhavaram-chidambaram,TNSTC-VIL,399,Chennai Madhavaram – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-399-chidambaram-chennai-kilambakkam,TNSTC-VIL,399,Chidambaram – Chennai Kilambakkam,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-434-coimbatore-thiruvannamalai,TNSTC-VIL,434,Coimbatore – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-435-tiruppur-thiruvannamalai,TNSTC-VIL,435,Tiruppur – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-437-salem-kancheepuram,TNSTC-VIL,437,Salem – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-438-salem-kancheepuram,TNSTC-VIL,438,Salem – Kancheepuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-444-bengaluru-kancheepuram,TNSTC-VIL,444,Bengaluru – Kancheepuram,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-444-bengaluru-vellore,TNSTC-VIL,444,Bengaluru – Vellore,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-444-vellore-bengaluru,TNSTC-VIL,444,Vellore – Bengaluru,3,"Class: AC 3x2, Deluxe 3x2",1565C0,FFFFFF
+tnstc-vil-451-bengaluru-kallakurichi,TNSTC-VIL,451,Bengaluru – Kallakurichi,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-451-bengaluru-puducherry,TNSTC-VIL,451,Bengaluru – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-451-bengaluru-villupuram,TNSTC-VIL,451,Bengaluru – Villupuram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-451-puducherry-bengaluru,TNSTC-VIL,451,Puducherry – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-451-villupuram-bengaluru,TNSTC-VIL,451,Villupuram – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-458-bengaluru-cuddalore,TNSTC-VIL,458,Bengaluru – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-458-cuddalore-bengaluru,TNSTC-VIL,458,Cuddalore – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-460-bengaluru-chidambaram,TNSTC-VIL,460,Bengaluru – Chidambaram,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-460-chidambaram-bengaluru,TNSTC-VIL,460,Chidambaram – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-477-bengaluru-thiruvannamalai,TNSTC-VIL,477,Bengaluru – Thiruvannamalai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-477-thiruvannamalai-bengaluru,TNSTC-VIL,477,Thiruvannamalai – Bengaluru,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-488-cuddalore-palani,TNSTC-VIL,488,Cuddalore – Palani,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-488-palani-cuddalore,TNSTC-VIL,488,Palani – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-499-cuddalore-madurai,TNSTC-VIL,499,Cuddalore – Madurai,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-528-chennai-koyambedu-dharmapuri,TNSTC-VIL,528,Chennai Koyambedu – Dharmapuri,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-528-dharmapuri-chennai-koyambedu,TNSTC-VIL,528,Dharmapuri – Chennai Koyambedu,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-567-madurai-cuddalore,TNSTC-VIL,567,Madurai – Cuddalore,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-87-chennai-kilambakkam-puducherry,TNSTC-VIL,87,Chennai Kilambakkam – Puducherry,3,Class: Deluxe 3x2,1565C0,FFFFFF
+tnstc-vil-87-puducherry-chennai-kilambakkam,TNSTC-VIL,87,Puducherry – Chennai Kilambakkam,3,Class: Deluxe 3x2,1565C0,FFFFFF

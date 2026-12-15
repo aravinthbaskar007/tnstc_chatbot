@@ -1,0 +1,321 @@
+{
+  "_metadata": {
+    "notice": "DEMONSTRATION DATA ONLY. These bus stops and aliases are sample records created for a college project prototype and are NOT verified official TNSTC data.",
+    "default_source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+    "is_verified": 0,
+    "last_updated": "2026-12-01"
+  },
+  "stops": [
+    {
+      "code": "CHN-KCBT",
+      "name_en": "Chennai Kilambakkam (KCBT)",
+      "name_ta": "சென்னை கிளாம்பாக்கம் (KCBT)",
+      "district_en": "Chengalpattu / Chennai Metropolitan",
+      "district_ta": "செங்கல்பட்டு / சென்னை பெருநகரம்",
+      "stop_type": "Intercity Terminus",
+      "facilities_en": "Ticket counters, passenger waiting halls, restrooms, food court, feeder MTC buses, suburban rail link nearby (Urapakkam / Vandalur).",
+      "facilities_ta": "டிக்கெட் கவுண்டர்கள், பயணிகள் காத்திருப்பு கூடம், கழிப்பறைகள், உணவகம், MTC இணைப்பு பேருந்துகள், அருகில் புறநகர் ரயில் நிலையம் (ஊரப்பாக்கம் / வண்டலூர்).",
+      "travel_info_en": "Primary southern-bound intercity bus terminus along GST Road (NH-32) for buses toward Trichy, Madurai, Coimbatore, Salem, and Tirunelveli.",
+      "travel_info_ta": "திருச்சி, மதுரை, கோயம்புத்தூர், சேலம் மற்றும் திருநெல்வேலி செல்லும் தென்மாவட்டப் பேருந்துகளுக்கான GST சாலை (NH-32) முதன்மை முனையம்.",
+      "aliases": [
+        {"alias": "Chennai", "language": "en"},
+        {"alias": "Chennai Kilambakkam", "language": "en"},
+        {"alias": "Kilambakkam", "language": "en"},
+        {"alias": "KCBT", "language": "en"},
+        {"alias": "Madras", "language": "en"},
+        {"alias": "சென்னை", "language": "ta"},
+        {"alias": "கிளாம்பாக்கம்", "language": "ta"},
+        {"alias": "சென்னை கிளாம்பாக்கம்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "CHN-CMBT",
+      "name_en": "Chennai Koyambedu (CMBT)",
+      "name_ta": "சென்னை கோயம்பேடு (CMBT)",
+      "district_en": "Chennai",
+      "district_ta": "சென்னை",
+      "stop_type": "Major Bus Terminus",
+      "facilities_en": "Chennai Metro (CMBT station), MTC city bus bay, cloak room, refreshment stalls, waiting lounges.",
+      "facilities_ta": "சென்னை மெட்ரோ (CMBT நிலையம்), MTC நகரப் பேருந்து நிலையம், பொருட்கள் பாதுகாப்பு அறை, சிற்றுண்டி கடைகள்.",
+      "travel_info_en": "Well-connected via Chennai Metro Green Line; handles select northern/western routes such as Vellore and Tirupati corridors in this demo dataset.",
+      "travel_info_ta": "சென்னை மெட்ரோ பசுமை வழித்தடத்துடன் இணைக்கப்பட்டுள்ளது; இந்த மாதிரி தரவில் வேலூர் போன்ற வடமேற்கு வழித்தடங்களுக்கு பயன்படுத்தப்படுகிறது.",
+      "aliases": [
+        {"alias": "Koyambedu", "language": "en"},
+        {"alias": "CMBT", "language": "en"},
+        {"alias": "Chennai CMBT", "language": "en"},
+        {"alias": "Chennai Koyambedu", "language": "en"},
+        {"alias": "கோயம்பேடு", "language": "ta"},
+        {"alias": "சென்னை கோயம்பேடு", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "MDU-MGR",
+      "name_en": "Madurai Mattuthavani (MGR Bus Stand)",
+      "name_ta": "மதுரை மாட்டுத்தாவணி (எம்.ஜி.ஆர் பேருந்து நிலையம்)",
+      "district_en": "Madurai",
+      "district_ta": "மதுரை",
+      "stop_type": "Integrated Bus Terminus",
+      "facilities_en": "Multiple boarding platforms, reservation counter, waiting hall, restrooms, city bus & auto stands.",
+      "facilities_ta": "பல நடைமேடைகள், முன்பதிவு கவுண்டர், காத்திருப்பு கூடம், கழிப்பறைகள், நகரப் பேருந்து மற்றும் ஆட்டோ வசதிகள்.",
+      "travel_info_en": "Main intercity hub in Madurai for Chennai, Coimbatore, Tirunelveli, Kanyakumari, and Rameswaram services.",
+      "travel_info_ta": "சென்னை, கோயம்புத்தூர், திருநெல்வேலி, கன்னியாகுமரி மற்றும் இராமேஸ்வரம் பேருந்துகளுக்கான மதுரையின் முக்கிய முனையம்.",
+      "aliases": [
+        {"alias": "Madurai", "language": "en"},
+        {"alias": "Mattuthavani", "language": "en"},
+        {"alias": "Madurai Mattuthavani", "language": "en"},
+        {"alias": "MGR Bus Stand Madurai", "language": "en"},
+        {"alias": "மதுரை", "language": "ta"},
+        {"alias": "மாட்டுத்தாவணி", "language": "ta"},
+        {"alias": "மதுரை மாட்டுத்தாவணி", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "CBE-GP",
+      "name_en": "Coimbatore Gandhipuram Central Bus Stand",
+      "name_ta": "கோயம்புத்தூர் காந்திபுரம் மத்திய பேருந்து நிலையம்",
+      "district_en": "Coimbatore",
+      "district_ta": "கோயம்புத்தூர்",
+      "stop_type": "Central Bus Stand",
+      "facilities_en": "SETC/TNSTC reservation desk, sheltered bays, drinking water, eateries, city bus hub adjacent.",
+      "facilities_ta": "SETC/TNSTC முன்பதிவு மையம், நிழற்கூரை நடைமேடைகள், குடிநீர், உணவகங்கள், அருகில் நகரப் பேருந்து நிலையம்.",
+      "travel_info_en": "Central hub for express buses connecting Coimbatore with Chennai, Salem, Erode, and Madurai.",
+      "travel_info_ta": "சென்னை, சேலம், ஈரோடு மற்றும் மதுரை நகரங்களை இணைக்கும் விரைவுப் பேருந்துகளின் மைய நிலையம்.",
+      "aliases": [
+        {"alias": "Coimbatore", "language": "en"},
+        {"alias": "Kovai", "language": "en"},
+        {"alias": "Gandhipuram", "language": "en"},
+        {"alias": "Coimbatore Gandhipuram", "language": "en"},
+        {"alias": "கோயம்புத்தூர்", "language": "ta"},
+        {"alias": "கோவை", "language": "ta"},
+        {"alias": "காந்திபுரம்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "CBE-UKD",
+      "name_en": "Coimbatore Ukkadam Bus Stand",
+      "name_ta": "கோயம்புத்தூர் உக்கடம் பேருந்து நிலையம்",
+      "district_en": "Coimbatore",
+      "district_ta": "கோயம்புத்தூர்",
+      "stop_type": "Regional Bus Stand",
+      "facilities_en": "Covered boarding bays, ticket kiosks, local taxi/auto access, basic refreshment shops.",
+      "facilities_ta": "நடைமேடைகள், டிக்கெட் மையம், ஆட்டோ/டாக்ஸி வசதி, சிற்றுண்டி கடைகள்.",
+      "travel_info_en": "Key southern gateway bus stand in Coimbatore for services toward Pollachi, Palani, and hill-route connections toward Mettupalayam/Ooty.",
+      "travel_info_ta": "பொள்ளாச்சி, பழனி மற்றும் மேட்டுப்பாளையம்/ஊட்டி மலைப்பாதை இணைப்பு பேருந்துகளுக்கான கோவையின் முக்கிய நிலையம்.",
+      "aliases": [
+        {"alias": "Ukkadam", "language": "en"},
+        {"alias": "Coimbatore Ukkadam", "language": "en"},
+        {"alias": "உக்கடம்", "language": "ta"},
+        {"alias": "கோவை உக்கடம்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "TRY-CTR",
+      "name_en": "Trichy Central Bus Stand",
+      "name_ta": "திருச்சி மத்திய பேருந்து நிலையம்",
+      "district_en": "Tiruchirappalli",
+      "district_ta": "திருச்சிராப்பள்ளி",
+      "stop_type": "Central Bus Stand",
+      "facilities_en": "Close to Tiruchirappalli Junction railway station, waiting area, reservation counter, luggage storage.",
+      "facilities_ta": "திருச்சிராப்பள்ளி ஜங்ஷன் ரயில் நிலையத்திற்கு அருகில், காத்திருப்பு கூடம், முன்பதிவு மையம், பொருட்கள் பாதுகாப்பு.",
+      "travel_info_en": "Geographic transit hub connecting Chennai, Thanjavur, Madurai, and central Tamil Nadu districts.",
+      "travel_info_ta": "சென்னை, தஞ்சாவூர், மதுரை மற்றும் மத்திய தமிழக மாவட்டங்களை இணைக்கும் முக்கிய போக்குவரத்து மையம்.",
+      "aliases": [
+        {"alias": "Trichy", "language": "en"},
+        {"alias": "Tiruchirappalli", "language": "en"},
+        {"alias": "Thiruchirappalli", "language": "en"},
+        {"alias": "Trichy Central", "language": "en"},
+        {"alias": "திருச்சி", "language": "ta"},
+        {"alias": "திருச்சிராப்பள்ளி", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "SLM-NEW",
+      "name_en": "Salem New Bus Stand",
+      "name_ta": "சேலம் புதிய பேருந்து நிலையம்",
+      "district_en": "Salem",
+      "district_ta": "சேலம்",
+      "stop_type": "Regional Hub",
+      "facilities_en": "Multiple bays, reservation counter, food stalls, restrooms, local town bus connectivity.",
+      "facilities_ta": "பல நடைமேடைகள், முன்பதிவு மையம், உணவகங்கள், கழிப்பறைகள், நகரப் பேருந்து இணைப்பு.",
+      "travel_info_en": "Major western corridor junction on NH-44/NH-544 between Chennai, Erode, and Coimbatore.",
+      "travel_info_ta": "சென்னை, ஈரோடு மற்றும் கோயம்புத்தூர் இடையேயான மேற்கு வழித்தடத்தின் முக்கிய சந்திப்பு.",
+      "aliases": [
+        {"alias": "Salem", "language": "en"},
+        {"alias": "Salem New Bus Stand", "language": "en"},
+        {"alias": "சேலம்", "language": "ta"},
+        {"alias": "சேலம் புதிய பேருந்து நிலையம்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "TVL-NEW",
+      "name_en": "Tirunelveli New Bus Stand",
+      "name_ta": "திருநெல்வேலி புதிய பேருந்து நிலையம்",
+      "district_en": "Tirunelveli",
+      "district_ta": "திருநெல்வேலி",
+      "stop_type": "Regional Terminus",
+      "facilities_en": "Dedicated SETC/TNSTC platforms, passenger seating, snack kiosks, town bus feeder bay.",
+      "facilities_ta": "SETC/TNSTC தனி நடைமேடைகள், பயணிகள் இருக்கை வசதி, சிற்றுண்டி கடைகள், நகரப் பேருந்து இணைப்பு.",
+      "travel_info_en": "Southern hub serving Tirunelveli, Tuticorin, Nagercoil, Kanyakumari, Madurai, and Chennai express buses.",
+      "travel_info_ta": "திருநெல்வேலி, தூத்துக்குடி, நாகர்கோவில், கன்னியாகுமரி, மதுரை மற்றும் சென்னை விரைவுப் பேருந்துகளுக்கான தென் தமிழக மையம்.",
+      "aliases": [
+        {"alias": "Tirunelveli", "language": "en"},
+        {"alias": "Nellai", "language": "en"},
+        {"alias": "Tirunelveli New Bus Stand", "language": "en"},
+        {"alias": "திருநெல்வேலி", "language": "ta"},
+        {"alias": "நெல்லை", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "ERD-CTR",
+      "name_en": "Erode Central Bus Stand",
+      "name_ta": "ஈரோடு மத்திய பேருந்து நிலையம்",
+      "district_en": "Erode",
+      "district_ta": "ஈரோடு",
+      "stop_type": "Central Bus Stand",
+      "facilities_en": "Waiting shelters, ticket booking window, restrooms, auto stand.",
+      "facilities_ta": "காத்திருப்பு கூடம், டிக்கெட் முன்பதிவு, கழிப்பறைகள், ஆட்டோ நிலையம்.",
+      "travel_info_en": "Key intermediate hub between Salem and Coimbatore supporting textile-belt commuters.",
+      "travel_info_ta": "சேலம் மற்றும் கோயம்புத்தூர் இடையேயான முக்கிய இடைநிலை பேருந்து நிலையம்.",
+      "aliases": [
+        {"alias": "Erode", "language": "en"},
+        {"alias": "Erode Central", "language": "en"},
+        {"alias": "ஈரோடு", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "TNJ-NEW",
+      "name_en": "Thanjavur New Bus Stand",
+      "name_ta": "தஞ்சாவூர் புதிய பேருந்து நிலையம்",
+      "district_en": "Thanjavur",
+      "district_ta": "தஞ்சாவூர்",
+      "stop_type": "Regional Bus Stand",
+      "facilities_en": "Covered platforms, drinking water, reservation counter, town bus links to Big Temple and railway junction.",
+      "facilities_ta": "நிழற்கூரை நடைமேடைகள், குடிநீர், முன்பதிவு மையம், பெரிய கோவில் மற்றும் ரயில் நிலையத்திற்கான நகரப் பேருந்து இணைப்பு.",
+      "travel_info_en": "Delta region hub with frequent shuttle and express buses to Trichy, Kumbakonam, and Chennai.",
+      "travel_info_ta": "திருச்சி, கும்பகோணம் மற்றும் சென்னைக்கு அடிக்கடி பேருந்துகள் இயக்கப்படும் டெல்டா பகுதி முக்கிய நிலையம்.",
+      "aliases": [
+        {"alias": "Thanjavur", "language": "en"},
+        {"alias": "Tanjore", "language": "en"},
+        {"alias": "Thanjavur New Bus Stand", "language": "en"},
+        {"alias": "தஞ்சாவூர்", "language": "ta"},
+        {"alias": "தஞ்சை", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "KKM-STD",
+      "name_en": "Kanyakumari Bus Stand",
+      "name_ta": "கன்னியாகுமரி பேருந்து நிலையம்",
+      "district_en": "Kanniyakumari",
+      "district_ta": "கன்னியாகுமரி",
+      "stop_type": "Tourist & Terminus Stand",
+      "facilities_en": "Passenger shelter, basic restrooms, tourist information access, local transport to Triveni Sangam.",
+      "facilities_ta": "பயணிகள் கூடம், கழிப்பறைகள், சுற்றுலாத் தகவல் அணுகல், திரிவேணி சங்கமத்திற்கு உள்ளூர் போக்குவரத்து.",
+      "travel_info_en": "Southernmost terminus for long-distance SETC buses via Nagercoil, Tirunelveli, and Madurai.",
+      "travel_info_ta": "நாகர்கோவில், திருநெல்வேலி மற்றும் மதுரை வழியாக நீண்ட தூர SETC பேருந்துகள் இயக்கப்படும் தென்கோடி முனையம்.",
+      "aliases": [
+        {"alias": "Kanyakumari", "language": "en"},
+        {"alias": "Kanniyakumari", "language": "en"},
+        {"alias": "Cape Comorin", "language": "en"},
+        {"alias": "கன்னியாகுமரி", "language": "ta"},
+        {"alias": "குமரி", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "OTY-STD",
+      "name_en": "Ooty (Udhagamandalam) Central Bus Stand",
+      "name_ta": "ஊட்டி (உதகமண்டலம்) மத்திய பேருந்து நிலையம்",
+      "district_en": "The Nilgiris",
+      "district_ta": "நீலகிரி",
+      "stop_type": "Hill Station Terminus",
+      "facilities_en": "Adjacent to Udhagamandalam railway station, waiting area, hill-route ticket counters, local taxis.",
+      "facilities_ta": "உதகமண்டலம் ரயில் நிலையம் அருகே, காத்திருப்பு கூடம், மலைப்பாதை டிக்கெட் கவுண்டர்கள், உள்ளூர் டாக்ஸி.",
+      "travel_info_en": "Nilgiri hill terminus connected to Coimbatore and Mettupalayam via Coonoor ghat road.",
+      "travel_info_ta": "குன்னூர் மலைப்பாதை வழியாக கோயம்புத்தூர் மற்றும் மேட்டுப்பாளையத்துடன் இணைக்கப்படும் நீலகிரி மலை முனையம்.",
+      "aliases": [
+        {"alias": "Ooty", "language": "en"},
+        {"alias": "Udhagamandalam", "language": "en"},
+        {"alias": "Ootacamund", "language": "en"},
+        {"alias": "ஊட்டி", "language": "ta"},
+        {"alias": "உதகமண்டலம்", "language": "ta"},
+        {"alias": "உதகை", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "RMD-STD",
+      "name_en": "Rameswaram Bus Stand",
+      "name_ta": "இராமேஸ்வரம் பேருந்து நிலையம்",
+      "district_en": "Ramanathapuram",
+      "district_ta": "இராமநாதபுரம்",
+      "stop_type": "Pilgrim & Coastal Terminus",
+      "facilities_en": "Passenger waiting bay, restrooms, auto/shuttle connectivity to Ramanathaswamy Temple.",
+      "facilities_ta": "பயணிகள் காத்திருப்பு பகுதி, கழிப்பறைகள், இராமநாதசுவாமி கோவிலுக்கு ஆட்டோ/சிற்றுந்து வசதி.",
+      "travel_info_en": "Coastal island terminus connected via Pamban corridor to Ramanathapuram and Madurai.",
+      "travel_info_ta": "பாம்பன் வழித்தடம் வழியாக இராமநாதபுரம் மற்றும் மதுரையுடன் இணைக்கப்படும் கடற்கரை தீவு முனையம்.",
+      "aliases": [
+        {"alias": "Rameswaram", "language": "en"},
+        {"alias": "Rameshwaram", "language": "en"},
+        {"alias": "இராமேஸ்வரம்", "language": "ta"},
+        {"alias": "ராமேஸ்வரம்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    },
+    {
+      "code": "VLR-NEW",
+      "name_en": "Vellore New Bus Stand",
+      "name_ta": "வேலூர் புதிய பேருந்து நிலையம்",
+      "district_en": "Vellore",
+      "district_ta": "வேலூர்",
+      "stop_type": "Regional Bus Stand",
+      "facilities_en": "Covered platforms, booking counter, refreshment stalls, town bus access to CMC & Katpadi.",
+      "facilities_ta": "நிழற்கூரை நடைமேடைகள், முன்பதிவு கவுண்டர், உணவகங்கள், CMC மற்றும் காட்பாடிக்கு நகரப் பேருந்து வசதி.",
+      "travel_info_en": "Northern NH-48 corridor bus stand serving Chennai, Bengaluru-bound transit, and Tiruvannamalai routes.",
+      "travel_info_ta": "சென்னை, திருவண்ணாமலை மற்றும் வடக்கு NH-48 வழித்தடப் பேருந்துகளுக்கான வேலூர் நிலையம்.",
+      "aliases": [
+        {"alias": "Vellore", "language": "en"},
+        {"alias": "Vellore New Bus Stand", "language": "en"},
+        {"alias": "வேலூர்", "language": "ta"}
+      ],
+      "source": "DEMONSTRATION DATA - Sample College Project Dataset (Not Official TNSTC Data)",
+      "is_verified": 0,
+      "last_updated": "2026-12-01"
+    }
+  ]
+}

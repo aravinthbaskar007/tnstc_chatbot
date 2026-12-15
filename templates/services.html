@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <h1 data-i18n="services_page.heading">{{ t('services_page.heading') }}</h1>
+    <p class="page-subtitle" data-i18n="services_page.subtitle">{{ t('services_page.subtitle') }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div id="servicesCardsGrid" class="cards-grid"></div>
+    <div class="center-actions">
+      <a href="{{ url_for('web.index') }}#bus-info" class="btn btn-primary" data-i18n="services_page.cta_try">{{ t('services_page.cta_try') }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

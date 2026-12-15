@@ -1,0 +1,221 @@
+{
+  "_metadata": {
+    "description": "Tamil names and English/Tamil spelling aliases mapped to GTFS stop_name values (no hardcoding in Python)."
+  },
+  "Chennai Kilambakkam": {
+    "name_ta": "சென்னை கிளாம்பாக்கம்",
+    "aliases": ["Chennai", "Kilambakkam", "KCBT", "Madras", "சென்னை", "கிளாம்பாக்கம்", "சென்னை கிளாம்பாக்கம்"]
+  },
+  "Chennai Koyambedu": {
+    "name_ta": "சென்னை கோயம்பேடு",
+    "aliases": ["Chennai", "Koyambedu", "CMBT", "Madras", "சென்னை", "கோயம்பேடு", "சென்னை கோயம்பேடு"]
+  },
+  "Chennai Madhavaram": {
+    "name_ta": "சென்னை மாதவரம்",
+    "aliases": ["Chennai", "Madhavaram", "சென்னை", "மாதவரம்"]
+  },
+  "Chennai Avadi": {
+    "name_ta": "சென்னை ஆவடி",
+    "aliases": ["Chennai", "Avadi", "சென்னை", "ஆவடி"]
+  },
+  "Chennai Tiruvanmiyur": {
+    "name_ta": "சென்னை திருவான்மியூர்",
+    "aliases": ["Chennai", "Tiruvanmiyur", "Thiruvanmiyur", "சென்னை", "திருவான்மியூர்"]
+  },
+  "Chennai Tiruvotriyur": {
+    "name_ta": "சென்னை திருவொற்றியூர்",
+    "aliases": ["Chennai", "Tiruvotriyur", "Thiruvottiyur", "சென்னை", "திருவொற்றியூர்"]
+  },
+  "Madurai": {
+    "name_ta": "மதுரை",
+    "aliases": ["Madurai", "Mattuthavani", "மதுரை", "மாட்டுத்தாவணி"]
+  },
+  "Coimbatore": {
+    "name_ta": "கோயம்புத்தூர்",
+    "aliases": ["Coimbatore", "Kovai", "Gandhipuram", "கோயம்புத்தூர்", "கோவை"]
+  },
+  "Trichy": {
+    "name_ta": "திருச்சி",
+    "aliases": ["Trichy", "Tiruchirappalli", "Thiruchirappalli", "திருச்சி", "திருச்சிராப்பள்ளி"]
+  },
+  "Salem": {
+    "name_ta": "சேலம்",
+    "aliases": ["Salem", "சேலம்"]
+  },
+  "Tirunelveli": {
+    "name_ta": "திருநெல்வேலி",
+    "aliases": ["Tirunelveli", "Nellai", "திருநெல்வேலி", "நெல்லை"]
+  },
+  "Erode": {
+    "name_ta": "ஈரோடு",
+    "aliases": ["Erode", "ஈரோடு"]
+  },
+  "Thanjavur": {
+    "name_ta": "தஞ்சாவூர்",
+    "aliases": ["Thanjavur", "Tanjore", "தஞ்சாவூர்", "தஞ்சை"]
+  },
+  "Tanjore": {
+    "name_ta": "தஞ்சாவூர்",
+    "aliases": ["Tanjore", "Thanjavur", "தஞ்சாவூர்", "தஞ்சை"]
+  },
+  "Kanyakumari": {
+    "name_ta": "கன்னியாகுமரி",
+    "aliases": ["Kanyakumari", "Kanniyakumari", "Cape Comorin", "கன்னியாகுமரி", "குமரி"]
+  },
+  "Ooty": {
+    "name_ta": "ஊட்டி (உதகமண்டலம்)",
+    "aliases": ["Ooty", "Udhagamandalam", "Ootacamund", "ஊட்டி", "உதகமண்டலம்", "உதகை"]
+  },
+  "Rameswaram": {
+    "name_ta": "இராமேஸ்வரம்",
+    "aliases": ["Rameswaram", "Rameshwaram", "இராமேஸ்வரம்", "ராமேஸ்வரம்"]
+  },
+  "Vellore": {
+    "name_ta": "வேலூர்",
+    "aliases": ["Vellore", "வேலூர்"]
+  },
+  "Kumbakonam": {
+    "name_ta": "கும்பகோணம்",
+    "aliases": ["Kumbakonam", "கும்பகோணம்"]
+  },
+  "Nagercoil": {
+    "name_ta": "நாகர்கோவில்",
+    "aliases": ["Nagercoil", "நாகர்கோவில்"]
+  },
+  "Tiruppur": {
+    "name_ta": "திருப்பூர்",
+    "aliases": ["Tiruppur", "Tirupur", "திருப்பூர்"]
+  },
+  "Dindigul": {
+    "name_ta": "திண்டுக்கல்",
+    "aliases": ["Dindigul", "திண்டுக்கல்"]
+  },
+  "Karur": {
+    "name_ta": "கரூர்",
+    "aliases": ["Karur", "கரூர்"]
+  },
+  "Hosur": {
+    "name_ta": "ஓசூர்",
+    "aliases": ["Hosur", "ஓசூர்"]
+  },
+  "Pollachi": {
+    "name_ta": "பொள்ளாச்சி",
+    "aliases": ["Pollachi", "பொள்ளாச்சி"]
+  },
+  "Thoothukudi": {
+    "name_ta": "தூத்துக்குடி",
+    "aliases": ["Thoothukudi", "Tuticorin", "தூத்துக்குடி"]
+  },
+  "Tuticorin": {
+    "name_ta": "தூத்துக்குடி",
+    "aliases": ["Tuticorin", "Thoothukudi", "தூத்துக்குடி"]
+  },
+  "Villupuram": {
+    "name_ta": "விழுப்புரம்",
+    "aliases": ["Villupuram", "Viluppuram", "விழுப்புரம்"]
+  },
+  "Viluppuram": {
+    "name_ta": "விழுப்புரம்",
+    "aliases": ["Viluppuram", "Villupuram", "விழுப்புரம்"]
+  },
+  "Pudukkottai": {
+    "name_ta": "புதுக்கோட்டை",
+    "aliases": ["Pudukkottai", "Pudukottai", "Puthukottai", "புதுக்கோட்டை"]
+  },
+  "Kanchipuram": {
+    "name_ta": "காஞ்சிபுரம்",
+    "aliases": ["Kanchipuram", "Kancheepuram", "காஞ்சிபுரம்"]
+  },
+  "Kancheepuram": {
+    "name_ta": "காஞ்சிபுரம்",
+    "aliases": ["Kancheepuram", "Kanchipuram", "காஞ்சிபுரம்"]
+  },
+  "Nagapattinam": {
+    "name_ta": "நாகப்பட்டினம்",
+    "aliases": ["Nagapattinam", "நாகப்பட்டினம்"]
+  },
+  "Tenkasi": {
+    "name_ta": "தென்காசி",
+    "aliases": ["Tenkasi", "தென்காசி"]
+  },
+  "Theni": {
+    "name_ta": "தேனி",
+    "aliases": ["Theni", "தேனி"]
+  },
+  "Cuddalore": {
+    "name_ta": "கடலூர்",
+    "aliases": ["Cuddalore", "கடலூர்"]
+  },
+  "Tiruvannamalai": {
+    "name_ta": "திருவண்ணாமலை",
+    "aliases": ["Tiruvannamalai", "Thiruvannamalai", "திருவண்ணாமலை"]
+  },
+  "Thiruvannamalai": {
+    "name_ta": "திருவண்ணாமலை",
+    "aliases": ["Thiruvannamalai", "Tiruvannamalai", "திருவண்ணாமலை"]
+  },
+  "Mayiladuthurai": {
+    "name_ta": "மயிலாடுதுறை",
+    "aliases": ["Mayiladuthurai", "மயிலாடுதுறை"]
+  },
+  "Sivakasi": {
+    "name_ta": "சிவகாசி",
+    "aliases": ["Sivakasi", "சிவகாசி"]
+  },
+  "Ramanathapuram": {
+    "name_ta": "இராமநாதபுரம்",
+    "aliases": ["Ramanathapuram", "Ramnad", "இராமநாதபுரம்"]
+  },
+  "Ramnad": {
+    "name_ta": "இராமநாதபுரம்",
+    "aliases": ["Ramnad", "Ramanathapuram", "இராமநாதபுரம்"]
+  },
+  "Krishnagiri": {
+    "name_ta": "கிருஷ்ணகிரி",
+    "aliases": ["Krishnagiri", "கிருஷ்ணகிரி"]
+  },
+  "Dharmapuri": {
+    "name_ta": "தருமபுரி",
+    "aliases": ["Dharmapuri", "தருமபுரி"]
+  },
+  "Namakkal": {
+    "name_ta": "நாமக்கல்",
+    "aliases": ["Namakkal", "நாமக்கல்"]
+  },
+  "Bengaluru": {
+    "name_ta": "பெங்களூரு",
+    "aliases": ["Bengaluru", "Bangalore", "பெங்களூரு"]
+  },
+  "Puducherry": {
+    "name_ta": "புதுச்சேரி",
+    "aliases": ["Puducherry", "Pondicherry", "Pondy", "புதுச்சேரி", "பாண்டிச்சேரி"]
+  },
+  "Trivandrum": {
+    "name_ta": "திருவனந்தபுரம்",
+    "aliases": ["Trivandrum", "Thiruvananthapuram", "திருவனந்தபுரம்"]
+  },
+  "Tiruchendur": {
+    "name_ta": "திருச்செந்தூர்",
+    "aliases": ["Tiruchendur", "Thiruchendur", "திருச்செந்தூர்"]
+  },
+  "Thiruchendur": {
+    "name_ta": "திருச்செந்தூர்",
+    "aliases": ["Thiruchendur", "Tiruchendur", "திருச்செந்தூர்"]
+  },
+  "Kodaikanal": {
+    "name_ta": "கொடைக்கானல்",
+    "aliases": ["Kodaikanal", "கொடைக்கானல்"]
+  },
+  "Palani": {
+    "name_ta": "பழனி",
+    "aliases": ["Palani", "பழனி"]
+  },
+  "Velankanni": {
+    "name_ta": "வேளாங்கண்ணி",
+    "aliases": ["Velankanni", "வேளாங்கண்ணி"]
+  },
+  "Chidambaram": {
+    "name_ta": "சிதம்பரம்",
+    "aliases": ["Chidambaram", "சிதம்பரம்"]
+  }
+}
