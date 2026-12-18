@@ -190,10 +190,24 @@ def get_fares() -> tuple[Any, int]:
 
 @api_bp.get("/stops")
 def get_stops() -> tuple[Any, int]:
-    """Search bus stops by English/Tamil name, district, or alias (or list all)."""
+    """Search bus stops by English/Tamil name, district, or alias (supports kind=intercity|mtc|all)."""
     q = request.args.get("q", "").strip() or None
-    stops = bus_service.search_stops(query=q)
-    return jsonify({"count": len(stops), "query": {"q": q or ""}, "stops": stops}), 200
+    kind = request.args.get("kind", "all").strip().lower() or "all"
+    if kind not in {"all", "intercity", "mtc"}:
+        return error_response("INVALID_KIND", "kind must be 'all', 'intercity', or 'mtc'.", 422)
+    raw_limit = request.args.get("limit", "80").strip()
+    try:
+        limit = max(1, min(250, int(raw_limit)))
+    except ValueError:
+        return error_response("INVALID_LIMIT", "limit must be an integer.", 422)
+    stops = bus_service.search_stops(query=q, kind=kind, limit=limit)
+    return jsonify({"count": len(stops), "query": {"q": q or "", "kind": kind}, "stops": stops}), 200
+
+
+@api_bp.get("/corporations")
+def get_corporations() -> tuple[Any, int]:
+    """Return TNSTC/SETC corporations, bus class metadata, and agency websites."""
+    return jsonify(bus_service.get_corporations_metadata()), 200
 
 
 @api_bp.get("/faqs")

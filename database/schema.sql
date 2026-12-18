@@ -135,10 +135,43 @@ CREATE TABLE IF NOT EXISTS contact_messages (
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+CREATE TABLE IF NOT EXISTS bus_divisions (
+    corporation_id TEXT PRIMARY KEY,
+    corporation_name TEXT NOT NULL,
+    corporation_group TEXT NOT NULL DEFAULT '',
+    website TEXT NOT NULL DEFAULT '',
+    routes_in_feed INTEGER NOT NULL DEFAULT 0,
+    source TEXT NOT NULL,
+    is_verified INTEGER NOT NULL DEFAULT 0 CHECK (is_verified IN (0, 1)),
+    last_updated TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS bus_types_info (
+    type_id TEXT PRIMARY KEY,
+    bus_type TEXT NOT NULL,
+    ac_category TEXT NOT NULL DEFAULT '',
+    routes_in_feed INTEGER NOT NULL DEFAULT 0,
+    corporations TEXT NOT NULL DEFAULT '',
+    source TEXT NOT NULL,
+    is_verified INTEGER NOT NULL DEFAULT 0 CHECK (is_verified IN (0, 1)),
+    last_updated TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS agency_contacts (
+    contact_id TEXT PRIMARY KEY,
+    organisation TEXT NOT NULL,
+    contact_type TEXT NOT NULL,
+    value TEXT NOT NULL,
+    source TEXT NOT NULL,
+    is_verified INTEGER NOT NULL DEFAULT 0 CHECK (is_verified IN (0, 1)),
+    last_updated TEXT NOT NULL
+);
+
 -- Indexes for fast lookups
 CREATE INDEX IF NOT EXISTS idx_bus_stops_name_en ON bus_stops(name_en);
 CREATE INDEX IF NOT EXISTS idx_bus_stops_name_ta ON bus_stops(name_ta);
 CREATE INDEX IF NOT EXISTS idx_bus_stops_district_en ON bus_stops(district_en);
+CREATE INDEX IF NOT EXISTS idx_bus_stops_type ON bus_stops(stop_type);
 CREATE INDEX IF NOT EXISTS idx_place_aliases_norm ON place_aliases(alias_normalized);
 CREATE INDEX IF NOT EXISTS idx_place_aliases_stop ON place_aliases(stop_id);
 CREATE INDEX IF NOT EXISTS idx_routes_origin_dest ON routes(origin_stop_id, destination_stop_id);

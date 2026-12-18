@@ -1,14 +1,13 @@
 """Idempotent database initializer and seed loader for TNSTC AI.
 
-Loads the GTFS feed in `database/seed/gtfs/` (stops, routes, trips, stop_times,
-agency, calendar, feed_info) when present, enriched with bilingual Tamil aliases
-(`database/seed/tamil_aliases.json`) and bilingual FAQs (`database/seed/faqs.json`).
-Falls back to the lightweight JSON demo files if the GTFS directory is absent.
+Combines:
+1. Uploaded `bus.zip` GTFS dataset in `database/seed/gtfs/` (171 TNSTC/SETC hubs, 940 routes, 3,424 trips)
+2. Uploaded `TNSTC_COMPLETE_DATASET` enrichments in `database/seed/complete/` (shape-derived distances,
+   intermediate stop timings, 3,831 Chennai MTC stops, 7 corporations, 9 bus classes, agency contacts)
+3. Bilingual Tamil aliases (`tamil_aliases.json`), rich terminal metadata (`stops.json`), and 18 FAQs (`faqs.json`).
 
 Run directly from project root:
     python -m database.seed_data
-or:
-    python database/seed_data.py
 """
 
 from __future__ import annotations
@@ -45,7 +44,9 @@ def _load_seed_json(seed_dir: Path, filename: str) -> dict[str, Any]:
 
 
 def _read_csv_rows(path: Path) -> list[dict[str, str]]:
-    """Read a UTF-8 CSV/TXT GTFS file into a list of dictionaries."""
+    """Read a UTF-8 CSV/TXT file into a list of dictionaries."""
+    if not path.exists():
+        return []
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         return list(csv.DictReader(fh))
 
@@ -129,6 +130,17 @@ def _format_feed_date(yyyymmdd: str) -> str:
     return cleaned or "2026-11-21"
 
 
+def _parse_int_or_none(value: str | None) -> int | None:
+    """Parse float/int string into rounded integer, or return None."""
+    raw = (value or "").strip()
+    if not raw:
+        return None
+    try:
+        return round(float(raw))
+    except ValueError:
+        return None
+
+
 def _seed_faqs(conn: Any, seed_dir: Path) -> int:
     """Upsert bilingual FAQs from database/seed/faqs.json."""
     faqs_payload = _load_seed_json(seed_dir, "faqs.json")
@@ -170,8 +182,95 @@ def _seed_faqs(conn: Any, seed_dir: Path) -> int:
     return count
 
 
-def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]:
-    """Load the GTFS dataset cleanly in a single transaction (preserving user tables)."""
+def _seed_complete_metadata(conn: Any, complete_dir: Path) -> dict[str, int]:
+    """Load bus divisions, bus types, and agency contact records from TNSTC_COMPLETE_DATASET."""
+    conn.execute("DELETE FROM bus_divisions;")
+    conn.execute("DELETE FROM bus_types_info;")
+    conn.execute("DELETE FROM agency_contacts;")
+
+    div_rows = _read_csv_rows(complete_dir / "bus_divisions.csv")
+    type_rows = _read_csv_rows(complete_dir / "bus_types.csv")
+    contact_rows = _read_csv_rows(complete_dir / "contact_information.csv")
+
+    if div_rows:
+        conn.executemany(
+            """
+            INSERT INTO bus_divisions (
+                corporation_id, corporation_name, corporation_group,
+                website, routes_in_feed, source, is_verified, last_updated
+            )
+            VALUES (?, ?, ?, ?, ?, ?, 0, ?);
+            """,
+            [
+                (
+                    r["corporation_id"].strip(),
+                    r["corporation_name"].strip(),
+                    r.get("corporation_group", "").strip(),
+                    r.get("website", "").strip(),
+                    _parse_int_or_none(r.get("routes_in_feed")) or 0,
+                    r.get("source_name", "reclaim.city TNSTC/SETC GTFS").strip(),
+                    r.get("last_verified_date", "2026-12-17").strip(),
+                )
+                for r in div_rows
+            ],
+        )
+
+    if type_rows:
+        conn.executemany(
+            """
+            INSERT INTO bus_types_info (
+                type_id, bus_type, ac_category, routes_in_feed,
+                corporations, source, is_verified, last_updated
+            )
+            VALUES (?, ?, ?, ?, ?, ?, 0, ?);
+            """,
+            [
+                (
+                    r["type_id"].strip(),
+                    r["bus_type"].strip(),
+                    r.get("ac", "").strip(),
+                    _parse_int_or_none(r.get("routes_in_feed")) or 0,
+                    r.get("corporations", "").strip(),
+                    r.get("source_name", "reclaim.city TNSTC/SETC GTFS").strip(),
+                    r.get("last_verified_date", "2026-12-17").strip(),
+                )
+                for r in type_rows
+            ],
+        )
+
+    if contact_rows:
+        conn.executemany(
+            """
+            INSERT INTO agency_contacts (
+                contact_id, organisation, contact_type, value,
+                source, is_verified, last_updated
+            )
+            VALUES (?, ?, ?, ?, ?, 0, ?);
+            """,
+            [
+                (
+                    r["contact_id"].strip(),
+                    r["organisation"].strip(),
+                    r.get("contact_type", "Website").strip(),
+                    r.get("value", "").strip(),
+                    r.get("source_name", "GTFS agency.txt").strip(),
+                    r.get("last_verified_date", "2026-12-17").strip(),
+                )
+                for r in contact_rows
+            ],
+        )
+
+    return {
+        "bus_divisions": len(div_rows),
+        "bus_types_info": len(type_rows),
+        "agency_contacts": len(contact_rows),
+    }
+
+
+def _seed_from_gtfs_and_complete(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]:
+    """Load combined GTFS + TNSTC_COMPLETE_DATASET + legacy stops.json/tamil_aliases/faqs."""
+    complete_dir = seed_dir / "complete"
+
     agencies = {r["agency_id"]: r for r in _read_csv_rows(gtfs_dir / "agency.txt")}
     calendars = {r["service_id"]: r for r in _read_csv_rows(gtfs_dir / "calendar.txt")}
     feed_rows = _read_csv_rows(gtfs_dir / "feed_info.txt")
@@ -184,10 +283,28 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
     feed_version = _format_feed_date(feed_meta.get("feed_version", "20261121"))
     source_label = f"{feed_pub} [GTFS v{feed_version}]"
 
+    # Enrichments from TNSTC_COMPLETE_DATASET/master_data
+    complete_routes = {
+        r["route_id"].strip(): r for r in _read_csv_rows(complete_dir / "all_routes.csv")
+    }
+    complete_schedules = {
+        r["schedule_id"].strip(): r for r in _read_csv_rows(complete_dir / "bus_schedules.csv")
+    }
+    mtc_stops = _read_csv_rows(complete_dir / "chennai_mtc_stops.csv")
+
+    # Enrichments from old seed files (tamil_aliases.json + stops.json rich terminal notes)
     tamil_map_path = seed_dir / "tamil_aliases.json"
     tamil_map: dict[str, Any] = {}
     if tamil_map_path.exists():
         tamil_map = json.loads(tamil_map_path.read_text(encoding="utf-8"))
+
+    rich_stop_notes: dict[str, dict[str, str]] = {}
+    stops_json_path = seed_dir / "stops.json"
+    if stops_json_path.exists():
+        for st_item in json.loads(stops_json_path.read_text(encoding="utf-8")).get("stops", []):
+            rich_stop_notes[normalize_place_text(st_item["name_en"])] = st_item
+            for al in st_item.get("aliases", []):
+                rich_stop_notes.setdefault(normalize_place_text(al["alias"]), st_item)
 
     gtfs_stops = _read_csv_rows(gtfs_dir / "stops.txt")
     gtfs_routes = _read_csv_rows(gtfs_dir / "routes.txt")
@@ -204,8 +321,7 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
     for trip in gtfs_trips:
         trips_by_route.setdefault(trip["route_id"], []).append(trip)
 
-    # Clear transport reference tables so switching from sample JSON to GTFS leaves no stale rows.
-    # chat_messages and contact_messages are preserved untouched.
+    # Clear transport tables cleanly; preserve chat_messages and contact_messages
     conn.execute("DELETE FROM bus_fares;")
     conn.execute("DELETE FROM bus_schedules;")
     conn.execute("DELETE FROM route_stops;")
@@ -223,8 +339,9 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
         "faqs": 0,
     }
 
-    # 1. Insert GTFS stops & Tamil/English aliases
-    stop_id_by_code: dict[str, int] = {}
+    # 1. Batch-insert 171 GTFS intercity stops + 3,831 Chennai MTC city stops
+    stop_rows_to_insert: list[tuple[Any, ...]] = []
+    alias_specs: list[tuple[str, str, str, str, str]] = []  # (code, alias, lang, source, updated)
     stop_name_by_code: dict[str, dict[str, str]] = {}
 
     for st in gtfs_stops:
@@ -235,27 +352,35 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
         ta_entry = tamil_map.get(name_en, {}) if isinstance(tamil_map.get(name_en), dict) else {}
         name_ta = ta_entry.get("name_ta") or name_en
 
-        facilities_en = f"GTFS Stop ID: {code}" + (f" • Coordinates: {lat}, {lon}" if lat and lon else "")
-        facilities_ta = f"GTFS நிறுத்த எண்: {code}" + (f" • ஆயத்தொலைவு: {lat}, {lon}" if lat and lon else "")
-        travel_en = "Loaded from uploaded GTFS timetable feed. Verify exact boarding bay on official TNSTC portal."
-        travel_ta = "பதிவேற்றப்பட்ட GTFS கால அட்டவணை தரவிலிருந்து எடுக்கப்பட்டது. சரியான நடைமேடையை அதிகாரப்பூர்வ தளத்தில் சரிபார்க்கவும்."
+        rich = rich_stop_notes.get(normalize_place_text(name_en))
+        district_en = rich["district_en"] if rich else name_en
+        district_ta = rich["district_ta"] if rich else name_ta
 
-        cursor = conn.execute(
-            """
-            INSERT INTO bus_stops (
-                code, name_en, name_ta, district_en, district_ta,
-                stop_type, facilities_en, facilities_ta,
-                travel_info_en, travel_info_ta,
-                source, is_verified, last_updated
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?);
-            """,
+        facilities_en = f"GTFS Stop ID: {code}" + (f" • Coordinates: {lat}, {lon}" if lat and lon else "")
+        if rich and rich.get("facilities_en"):
+            facilities_en = f"{facilities_en} • {rich['facilities_en']}"
+        facilities_ta = f"GTFS நிறுத்த எண்: {code}" + (f" • ஆயத்தொலைவு: {lat}, {lon}" if lat and lon else "")
+        if rich and rich.get("facilities_ta"):
+            facilities_ta = f"{facilities_ta} • {rich['facilities_ta']}"
+
+        travel_en = (
+            rich["travel_info_en"]
+            if rich and rich.get("travel_info_en")
+            else "Intercity TNSTC/SETC hub from GTFS timetable feed. Verify boarding bay on official portal."
+        )
+        travel_ta = (
+            rich["travel_info_ta"]
+            if rich and rich.get("travel_info_ta")
+            else "GTFS கால அட்டவணை தரவில் உள்ள TNSTC/SETC பேருந்து நிலையம்."
+        )
+
+        stop_rows_to_insert.append(
             (
                 code,
                 name_en,
                 name_ta,
-                name_en,
-                name_ta,
+                district_en,
+                district_ta,
                 "GTFS Bus Stop",
                 facilities_en,
                 facilities_ta,
@@ -263,37 +388,95 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
                 travel_ta,
                 source_label,
                 feed_version,
-            ),
+            )
         )
-        db_stop_id = int(cursor.lastrowid)
-        stop_id_by_code[code] = db_stop_id
         stop_name_by_code[code] = {"en": name_en, "ta": name_ta}
-        counts["bus_stops"] += 1
 
         alias_candidates: list[tuple[str, str]] = [(name_en, "en"), (name_ta, "ta")]
         for extra in ta_entry.get("aliases", []):
             lang_hint = "ta" if any("\u0B80" <= ch <= "\u0BFF" for ch in extra) else "en"
             alias_candidates.append((extra, lang_hint))
-
-        seen_norms: set[str] = set()
         for alias_text, alias_lang in alias_candidates:
-            norm = normalize_place_text(alias_text)
-            if not norm or norm in seen_norms:
-                continue
-            seen_norms.add(norm)
-            conn.execute(
-                """
-                INSERT INTO place_aliases (
-                    stop_id, alias, alias_normalized, language,
-                    source, is_verified, last_updated
-                )
-                VALUES (?, ?, ?, ?, ?, 0, ?);
-                """,
-                (db_stop_id, alias_text.strip(), norm, alias_lang, source_label, feed_version),
-            )
-            counts["place_aliases"] += 1
+            alias_specs.append((code, alias_text, alias_lang, source_label, feed_version))
 
-    # 2. Insert GTFS routes, representative intermediate stops, and all trip schedules
+    # Add Chennai MTC stops (prefixed code MTC-<stop_id> to guarantee uniqueness)
+    for mtc in mtc_stops:
+        raw_id = mtc["stop_id"].strip()
+        code = f"MTC-{raw_id}"
+        name_en = mtc["stop_name"].strip()
+        if not name_en:
+            continue
+        lat = mtc.get("stop_lat", "").strip()
+        lon = mtc.get("stop_lon", "").strip()
+        mtc_src = mtc.get("source_name", "reclaim.city Chennai MTC GTFS (third-party)").strip()
+        mtc_date = mtc.get("download_date", "2026-12-17").strip() or "2026-12-17"
+
+        stop_rows_to_insert.append(
+            (
+                code,
+                name_en,
+                name_en,
+                "Chennai Metropolitan (MTC Local Stop)",
+                "சென்னை பெருநகரம் (MTC நகர நிறுத்தம்)",
+                "Chennai MTC Bus Stop",
+                f"MTC Stop ID: {raw_id}" + (f" • Coordinates: {lat}, {lon}" if lat and lon else ""),
+                f"MTC நிறுத்த எண்: {raw_id}" + (f" • ஆயத்தொலைவு: {lat}, {lon}" if lat and lon else ""),
+                "Local Chennai MTC city stop from TNSTC_COMPLETE_DATASET (not an intercity TNSTC/SETC terminus).",
+                "சென்னை மாநகரப் போக்குவரத்துக் கழக (MTC) உள்ளூர் பேருந்து நிறுத்தம்.",
+                mtc_src,
+                mtc_date,
+            )
+        )
+        alias_specs.append((code, name_en, "en", mtc_src, mtc_date))
+
+    conn.executemany(
+        """
+        INSERT INTO bus_stops (
+            code, name_en, name_ta, district_en, district_ta,
+            stop_type, facilities_en, facilities_ta,
+            travel_info_en, travel_info_ta,
+            source, is_verified, last_updated
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?);
+        """,
+        stop_rows_to_insert,
+    )
+    counts["bus_stops"] = len(stop_rows_to_insert)
+
+    stop_id_by_code = {
+        row["code"]: int(row["id"])
+        for row in conn.execute("SELECT id, code FROM bus_stops;").fetchall()
+    }
+
+    alias_rows_to_insert: list[tuple[Any, ...]] = []
+    seen_alias_keys: set[tuple[int, str]] = set()
+    for code, alias_text, alias_lang, al_src, al_date in alias_specs:
+        sid = stop_id_by_code.get(code)
+        if sid is None:
+            continue
+        cleaned = alias_text.strip()
+        norm = normalize_place_text(cleaned)
+        if not norm or (sid, norm) in seen_alias_keys:
+            continue
+        seen_alias_keys.add((sid, norm))
+        alias_rows_to_insert.append((sid, cleaned, norm, alias_lang, al_src, al_date))
+
+    conn.executemany(
+        """
+        INSERT INTO place_aliases (
+            stop_id, alias, alias_normalized, language,
+            source, is_verified, last_updated
+        )
+        VALUES (?, ?, ?, ?, ?, 0, ?);
+        """,
+        alias_rows_to_insert,
+    )
+    counts["place_aliases"] = len(alias_rows_to_insert)
+
+    # 2. Insert GTFS routes enriched with shape-derived distances from all_routes.csv
+    route_stops_to_insert: list[tuple[Any, ...]] = []
+    schedules_to_insert: list[tuple[Any, ...]] = []
+
     for r in gtfs_routes:
         route_code = r["route_id"].strip()
         agency_id = r.get("agency_id", "TNSTC").strip()
@@ -307,7 +490,6 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
         if not route_trips:
             continue
 
-        # Pick representative trip with the most intermediate stops
         rep_trip = max(route_trips, key=lambda t: len(stop_times_by_trip.get(t["trip_id"], [])))
         rep_sts = stop_times_by_trip.get(rep_trip["trip_id"], [])
         if len(rep_sts) < 2:
@@ -324,12 +506,17 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
         via_en = ", ".join(stop_name_by_code[c]["en"] for c in via_codes)
         via_ta = ", ".join(stop_name_by_code[c]["ta"] for c in via_codes)
 
+        comp_route = complete_routes.get(route_code, {})
+        distance_km = _parse_int_or_none(comp_route.get("distance_km_shape_derived"))
         dur_en, dur_ta = _compute_duration_label(rep_sts[0]["departure_time"], rep_sts[-1]["arrival_time"])
 
         route_name_en = f"{long_name} ({agency_id} {short_name})".strip()
         route_name_ta = f"{origin_names['ta']} – {dest_names['ta']} ({agency_id} {short_name})".strip()
-        freq_en = f"{len(route_trips)} scheduled trip(s) in GTFS feed • Operator: {agency_name} • Classes: {bus_classes}"
-        freq_ta = f"GTFS அட்டவணையில் {len(route_trips)} சேவை(கள்) • இயக்கம்: {agency_id} • வகைகள்: {bus_classes}"
+        dist_note = " • Shape-derived approx distance" if distance_km is not None else ""
+        freq_en = (
+            f"{len(route_trips)} scheduled trip(s) • Operator: {agency_name} • Classes: {bus_classes}{dist_note}"
+        )
+        freq_ta = f"{len(route_trips)} சேவை(கள்) • இயக்கம்: {agency_id} • வகைகள்: {bus_classes}"
 
         r_cursor = conn.execute(
             """
@@ -340,7 +527,7 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
                 frequency_note_en, frequency_note_ta,
                 source, is_verified, last_updated
             )
-            VALUES (?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, 0, ?);
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?);
             """,
             (
                 route_code,
@@ -350,6 +537,7 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
                 route_name_ta,
                 via_en,
                 via_ta,
+                distance_km,
                 dur_en,
                 dur_ta,
                 freq_en,
@@ -361,7 +549,6 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
         db_route_id = int(r_cursor.lastrowid)
         counts["routes"] += 1
 
-        # Route intermediate stops
         first_sec = _gtfs_seconds(rep_sts[0]["departure_time"]) or 0
         for st_row in rep_sts:
             st_code = st_row["stop_id"].strip()
@@ -371,14 +558,7 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
             offset_mins = ((cur_sec - first_sec) // 60) if cur_sec is not None else None
             if offset_mins is not None and offset_mins < 0:
                 offset_mins += 1440
-            conn.execute(
-                """
-                INSERT INTO route_stops (
-                    route_id, stop_id, stop_order, approx_offset_minutes,
-                    source, is_verified, last_updated
-                )
-                VALUES (?, ?, ?, ?, ?, 0, ?);
-                """,
+            route_stops_to_insert.append(
                 (
                     db_route_id,
                     stop_id_by_code[st_code],
@@ -386,11 +566,9 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
                     offset_mins,
                     source_label,
                     feed_version,
-                ),
+                )
             )
-            counts["route_stops"] += 1
 
-        # Trip schedules
         seen_sched_keys: set[tuple[str, str]] = set()
         for trip in route_trips:
             t_sts = stop_times_by_trip.get(trip["trip_id"], [])
@@ -408,16 +586,12 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
             svc_name_en = f"{agency_id} {short_name} toward {headsign}".strip()
             svc_name_ta = f"{agency_id} {short_name} → {dest_names['ta']}".strip()
 
-            conn.execute(
-                """
-                INSERT INTO bus_schedules (
-                    route_id, service_number, service_name_en, service_name_ta,
-                    bus_type, departure_time, arrival_time, operating_days,
-                    platform_info_en, platform_info_ta,
-                    source, is_verified, last_updated
-                )
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?);
-                """,
+            comp_sched = complete_schedules.get(trip["trip_id"], {})
+            inter_timings = comp_sched.get("intermediate_stop_timings", "").strip()
+            platform_en = agency_name + (f" • Stops: {inter_timings}" if inter_timings else "")
+            platform_ta = agency_id + (f" • நிறுத்த நேரங்கள்: {inter_timings}" if inter_timings else "")
+
+            schedules_to_insert.append(
                 (
                     db_route_id,
                     svc_num,
@@ -427,13 +601,41 @@ def _seed_from_gtfs(conn: Any, seed_dir: Path, gtfs_dir: Path) -> dict[str, int]
                     dep_hm,
                     arr_hm,
                     op_days,
-                    agency_name,
-                    agency_id,
+                    platform_en,
+                    platform_ta,
                     source_label,
                     feed_version,
-                ),
+                )
             )
-            counts["bus_schedules"] += 1
+
+    conn.executemany(
+        """
+        INSERT INTO route_stops (
+            route_id, stop_id, stop_order, approx_offset_minutes,
+            source, is_verified, last_updated
+        )
+        VALUES (?, ?, ?, ?, ?, 0, ?);
+        """,
+        route_stops_to_insert,
+    )
+    counts["route_stops"] = len(route_stops_to_insert)
+
+    conn.executemany(
+        """
+        INSERT INTO bus_schedules (
+            route_id, service_number, service_name_en, service_name_ta,
+            bus_type, departure_time, arrival_time, operating_days,
+            platform_info_en, platform_info_ta,
+            source, is_verified, last_updated
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?);
+        """,
+        schedules_to_insert,
+    )
+    counts["bus_schedules"] = len(schedules_to_insert)
+
+    if complete_dir.exists():
+        counts.update(_seed_complete_metadata(conn, complete_dir))
 
     counts["faqs"] = _seed_faqs(conn, seed_dir)
     return counts
@@ -496,158 +698,12 @@ def _seed_from_json_fallback(conn: Any, seed_dir: Path) -> dict[str, int]:
         stop_id_by_code[stop["code"]] = stop_id
         counts["bus_stops"] += 1
 
-        aliases = list(stop.get("aliases", [])) + [
-            {"alias": stop["name_en"], "language": "en"},
-            {"alias": stop["name_ta"], "language": "ta"},
-        ]
-        seen_norms: set[str] = set()
-        for alias_item in aliases:
-            alias_text = str(alias_item["alias"]).strip()
-            norm = normalize_place_text(alias_text)
-            if not norm or norm in seen_norms:
-                continue
-            seen_norms.add(norm)
-            conn.execute(
-                """
-                INSERT INTO place_aliases (
-                    stop_id, alias, alias_normalized, language,
-                    source, is_verified, last_updated
-                )
-                VALUES (?, ?, ?, ?, ?, ?, ?)
-                ON CONFLICT(stop_id, alias_normalized) DO UPDATE SET
-                    alias = excluded.alias, language = excluded.language,
-                    source = excluded.source, is_verified = excluded.is_verified,
-                    last_updated = excluded.last_updated;
-                """,
-                (
-                    stop_id,
-                    alias_text,
-                    norm,
-                    alias_item.get("language", "en"),
-                    stop["source"],
-                    int(stop.get("is_verified", 0)),
-                    stop["last_updated"],
-                ),
-            )
-            counts["place_aliases"] += 1
-
-    route_id_by_code: dict[str, int] = {}
-    for route in routes_payload.get("routes", []):
-        conn.execute(
-            """
-            INSERT INTO routes (
-                route_code, origin_stop_id, destination_stop_id,
-                route_name_en, route_name_ta, via_en, via_ta,
-                distance_km, estimated_duration_en, estimated_duration_ta,
-                frequency_note_en, frequency_note_ta,
-                source, is_verified, last_updated
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(route_code) DO UPDATE SET
-                origin_stop_id = excluded.origin_stop_id,
-                destination_stop_id = excluded.destination_stop_id,
-                route_name_en = excluded.route_name_en, route_name_ta = excluded.route_name_ta,
-                via_en = excluded.via_en, via_ta = excluded.via_ta,
-                distance_km = excluded.distance_km,
-                estimated_duration_en = excluded.estimated_duration_en,
-                estimated_duration_ta = excluded.estimated_duration_ta,
-                frequency_note_en = excluded.frequency_note_en,
-                frequency_note_ta = excluded.frequency_note_ta,
-                source = excluded.source, is_verified = excluded.is_verified,
-                last_updated = excluded.last_updated;
-            """,
-            (
-                route["route_code"],
-                stop_id_by_code[route["origin_code"]],
-                stop_id_by_code[route["destination_code"]],
-                route["route_name_en"],
-                route["route_name_ta"],
-                route.get("via_en", ""),
-                route.get("via_ta", ""),
-                route.get("distance_km"),
-                route.get("estimated_duration_en", ""),
-                route.get("estimated_duration_ta", ""),
-                route.get("frequency_note_en", ""),
-                route.get("frequency_note_ta", ""),
-                route["source"],
-                int(route.get("is_verified", 0)),
-                route["last_updated"],
-            ),
-        )
-        r_row = conn.execute(
-            "SELECT id FROM routes WHERE route_code = ?;", (route["route_code"],)
-        ).fetchone()
-        route_id = int(r_row["id"])
-        route_id_by_code[route["route_code"]] = route_id
-        counts["routes"] += 1
-
-    for sched in schedules_payload.get("schedules", []):
-        route_id = route_id_by_code[sched["route_code"]]
-        conn.execute(
-            """
-            INSERT INTO bus_schedules (
-                route_id, service_number, service_name_en, service_name_ta,
-                bus_type, departure_time, arrival_time, operating_days,
-                platform_info_en, platform_info_ta,
-                source, is_verified, last_updated
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(route_id, service_number, departure_time) DO UPDATE SET
-                service_name_en = excluded.service_name_en, service_name_ta = excluded.service_name_ta,
-                bus_type = excluded.bus_type, arrival_time = excluded.arrival_time,
-                operating_days = excluded.operating_days, source = excluded.source,
-                is_verified = excluded.is_verified, last_updated = excluded.last_updated;
-            """,
-            (
-                route_id,
-                sched["service_number"],
-                sched["service_name_en"],
-                sched["service_name_ta"],
-                sched["bus_type"],
-                sched["departure_time"],
-                sched.get("arrival_time", ""),
-                sched.get("operating_days", "Daily"),
-                sched.get("platform_info_en", ""),
-                sched.get("platform_info_ta", ""),
-                sched["source"],
-                int(sched.get("is_verified", 0)),
-                sched["last_updated"],
-            ),
-        )
-        counts["bus_schedules"] += 1
-
-    for fare in fares_payload.get("fares", []):
-        route_id = route_id_by_code[fare["route_code"]]
-        conn.execute(
-            """
-            INSERT INTO bus_fares (
-                route_id, bus_type, fare_inr, concession_note_en, concession_note_ta,
-                source, is_verified, last_updated
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(route_id, bus_type) DO UPDATE SET
-                fare_inr = excluded.fare_inr, source = excluded.source,
-                is_verified = excluded.is_verified, last_updated = excluded.last_updated;
-            """,
-            (
-                route_id,
-                fare["bus_type"],
-                fare.get("fare_inr"),
-                fare.get("concession_note_en", ""),
-                fare.get("concession_note_ta", ""),
-                fare["source"],
-                int(fare.get("is_verified", 0)),
-                fare["last_updated"],
-            ),
-        )
-        counts["bus_fares"] += 1
-
     counts["faqs"] = _seed_faqs(conn, seed_dir)
     return counts
 
 
 def seed_database(db_path: str | None = None, seed_dir: Path | None = None) -> dict[str, int]:
-    """Initialize schema and idempotently seed SQLite from GTFS (preferred) or JSON."""
+    """Initialize schema and idempotently seed SQLite from combined GTFS + complete dataset."""
     resolved_db = get_database_path(db_path)
     resolved_seed_dir = seed_dir or Config.SEED_DIR
     gtfs_dir = resolved_seed_dir / "gtfs"
@@ -656,7 +712,7 @@ def seed_database(db_path: str | None = None, seed_dir: Path | None = None) -> d
 
     with db_session(resolved_db) as conn:
         if (gtfs_dir / "stops.txt").exists() and (gtfs_dir / "routes.txt").exists():
-            counts = _seed_from_gtfs(conn, resolved_seed_dir, gtfs_dir)
+            counts = _seed_from_gtfs_and_complete(conn, resolved_seed_dir, gtfs_dir)
         else:
             counts = _seed_from_json_fallback(conn, resolved_seed_dir)
 

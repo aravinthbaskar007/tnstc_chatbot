@@ -143,8 +143,9 @@ class TnstcAiTestCase(unittest.TestCase):
         self.assertEqual(health_data["status"], "ok")
         self.assertTrue(health_data["database"]["connected"])
         self.assertEqual(health_data["database"]["counts"]["routes"], 940)
-        self.assertEqual(health_data["database"]["counts"]["bus_stops"], 171)
+        self.assertEqual(health_data["database"]["counts"]["bus_stops"], 4002)
         self.assertEqual(health_data["database"]["counts"]["bus_schedules"], 3424)
+        self.assertEqual(health_data["database"]["counts"]["bus_divisions"], 7)
         self.assertGreaterEqual(health_data["database"]["counts"]["faqs"], 15)
         self.assertTrue(health_data["gemini"]["configured"])
         self.assertNotIn("test-fake-key-for-unit-tests-only", health_res.get_data(as_text=True))
@@ -240,14 +241,27 @@ class TnstcAiTestCase(unittest.TestCase):
         self.assertFalse(fares[0]["fare_available"])
         self.assertFalse(fares[0]["fare_verified"])
 
-    def test_stops_search_tamil_and_all(self) -> None:
-        res_all = self.client.get("/api/stops")
-        self.assertEqual(res_all.status_code, 200)
-        self.assertEqual(res_all.get_json()["count"], 171)
+    def test_stops_search_tamil_mtc_and_corporations(self) -> None:
+        res_intercity = self.client.get("/api/stops?kind=intercity&limit=200")
+        self.assertEqual(res_intercity.status_code, 200)
+        self.assertEqual(res_intercity.get_json()["count"], 171)
 
         res_ta = self.client.get("/api/stops?q=திருச்சி")
         self.assertEqual(res_ta.status_code, 200)
         self.assertEqual(res_ta.get_json()["stops"][0]["code"], "tnictrichy")
+
+        res_mtc = self.client.get("/api/stops?q=Siruseri")
+        self.assertEqual(res_mtc.status_code, 200)
+        mtc_stops = res_mtc.get_json()["stops"]
+        self.assertGreaterEqual(len(mtc_stops), 1)
+        self.assertEqual(mtc_stops[0]["stop_type"], "Chennai MTC Bus Stop")
+
+        res_corp = self.client.get("/api/corporations")
+        self.assertEqual(res_corp.status_code, 200)
+        corp_data = res_corp.get_json()
+        self.assertEqual(len(corp_data["divisions"]), 7)
+        self.assertEqual(len(corp_data["bus_types"]), 9)
+        self.assertEqual(len(corp_data["contacts"]), 7)
 
     # ------------------------------------------------------------------
     # Chatbot Grounding, Bilingual Flow, History & Error Handling
@@ -414,8 +428,9 @@ class TnstcAiTestCase(unittest.TestCase):
             res = cold_client.get("/api/health")
             self.assertEqual(res.status_code, 200)
             counts = res.get_json()["database"]["counts"]
-            self.assertEqual(counts["bus_stops"], 171)
+            self.assertEqual(counts["bus_stops"], 4002)
             self.assertEqual(counts["routes"], 940)
+            self.assertEqual(counts["bus_divisions"], 7)
 
 
 if __name__ == "__main__":

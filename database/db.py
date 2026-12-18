@@ -81,7 +81,14 @@ def check_db_health(db_path: str | None = None) -> dict[str, Any]:
         with db_session(db_path) as conn:
             conn.execute("SELECT 1;").fetchone()
             counts = {}
-            for table in ("bus_stops", "routes", "bus_schedules", "bus_fares", "faqs"):
+            for table in (
+                "bus_stops",
+                "routes",
+                "bus_schedules",
+                "bus_fares",
+                "faqs",
+                "bus_divisions",
+            ):
                 row = conn.execute(f"SELECT COUNT(*) AS total FROM {table};").fetchone()
                 counts[table] = int(row["total"]) if row else 0
         return {"connected": True, "counts": counts}

@@ -89,11 +89,13 @@ def fallback_extract_intent(
     reply_lang = detect_message_language(message, preferred_language)
     lowered = message.lower()
 
-    # Load known aliases from DB (longest first to match 'Chennai Kilambakkam' before 'Chennai')
+    # Load known intercity aliases from DB (longest first to match 'Chennai Kilambakkam' before 'Chennai')
     alias_rows = conn.execute(
         """
         SELECT DISTINCT pa.alias_normalized, pa.alias
         FROM place_aliases pa
+        JOIN bus_stops bs ON bs.id = pa.stop_id
+        WHERE bs.stop_type != 'Chennai MTC Bus Stop'
         ORDER BY LENGTH(pa.alias_normalized) DESC;
         """
     ).fetchall()
@@ -212,7 +214,7 @@ def _retrieve_db_context(
 
     for candidate in (stop_query, origin, destination):
         if candidate:
-            found_stops = bus_service.search_stops(str(candidate), conn=conn)
+            found_stops = bus_service.search_stops(str(candidate), limit=6, conn=conn)
             for st in found_stops:
                 if all(existing["code"] != st["code"] for existing in stops):
                     stops.append(st)
@@ -226,7 +228,22 @@ def _retrieve_db_context(
     if extracted.get("intent") == "booking_guidance" and not faqs:
         faqs = bus_service.search_faqs(category="booking", limit=4, conn=conn)
 
-    total_records = len(routes) + len(schedules) + len(fares) + len(stops) + len(faqs)
+    lowered_msg = raw_message.lower()
+    corporations_ctx: dict[str, Any] = {}
+    if any(
+        w in lowered_msg
+        for w in ("corporation", "division", "setc", "tnstc", "website", "contact", "bus type", "class", "கழகம்")
+    ):
+        corporations_ctx = bus_service.get_corporations_metadata(conn=conn)
+
+    total_records = (
+        len(routes)
+        + len(schedules)
+        + len(fares)
+        + len(stops)
+        + len(faqs)
+        + len(corporations_ctx.get("divisions", []))
+    )
     has_verified = any(
         item.get("is_verified") == 1
         for group in (routes, schedules, fares, stops, faqs)
@@ -240,6 +257,7 @@ def _retrieve_db_context(
         "fares": fares[:12],
         "stops": stops[:6],
         "faqs": faqs[:5],
+        "corporations": corporations_ctx,
         "matched_record_count": total_records,
         "has_verified_records": has_verified,
     }

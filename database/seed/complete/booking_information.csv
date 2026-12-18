@@ -1,0 +1,2 @@
+﻿booking_id,topic,detail,source_name,source_url,last_verified_date,verification_status,note
+B01,Official online booking website,https://www.tnstc.in/OTRSOnline/,URL supplied by the project owner,https://www.tnstc.in/OTRSOnline/,,UNVERIFIED,"Not reachable from the build environment. Booking procedure, advance-booking window, PNR, modification rules: copy from the live site manually."

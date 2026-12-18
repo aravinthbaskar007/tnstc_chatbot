@@ -211,7 +211,7 @@
     }
 
     try {
-      const stopsPayload = await apiGet("/api/stops");
+      const stopsPayload = await apiGet("/api/stops?kind=intercity&limit=200");
       populateStopDatalist(stopsPayload.stops || []);
     } catch (_err) {
       // Non-fatal

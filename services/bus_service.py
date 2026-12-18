@@ -44,22 +44,29 @@ def _schedule_operates_on_date(operating_days: str, date_str: str | None) -> boo
     return day_abbr in tokens
 
 
-def resolve_stop_ids(query_text: str, conn: sqlite3.Connection | None = None) -> list[int]:
+def resolve_stop_ids(
+    query_text: str,
+    conn: sqlite3.Connection | None = None,
+    intercity_only: bool = False,
+) -> list[int]:
     """Resolve an English or Tamil place name / alias into matching bus_stop IDs."""
     norm = normalize_place_text(query_text)
     if not norm:
         return []
     db = conn or get_db()
+    type_filter = " AND bs.stop_type != 'Chennai MTC Bus Stop'" if intercity_only else ""
 
     exact_rows = db.execute(
-        """
+        f"""
         SELECT DISTINCT bs.id
         FROM bus_stops bs
         LEFT JOIN place_aliases pa ON pa.stop_id = bs.id
-        WHERE LOWER(bs.code) = ?
-           OR pa.alias_normalized = ?
-           OR LOWER(bs.name_en) = ?
-           OR bs.name_ta = ?;
+        WHERE (
+            LOWER(bs.code) = ?
+            OR pa.alias_normalized = ?
+            OR LOWER(bs.name_en) = ?
+            OR bs.name_ta = ?
+        ){type_filter};
         """,
         (norm, norm, norm, query_text.strip()),
     ).fetchall()
@@ -69,15 +76,17 @@ def resolve_stop_ids(query_text: str, conn: sqlite3.Connection | None = None) ->
     like_pattern = f"%{norm}%"
     raw_like = f"%{query_text.strip()}%"
     fuzzy_rows = db.execute(
-        """
+        f"""
         SELECT DISTINCT bs.id
         FROM bus_stops bs
         LEFT JOIN place_aliases pa ON pa.stop_id = bs.id
-        WHERE pa.alias_normalized LIKE ?
-           OR LOWER(bs.name_en) LIKE ?
-           OR bs.name_ta LIKE ?
-           OR LOWER(bs.district_en) LIKE ?
-           OR bs.district_ta LIKE ?;
+        WHERE (
+            pa.alias_normalized LIKE ?
+            OR LOWER(bs.name_en) LIKE ?
+            OR bs.name_ta LIKE ?
+            OR LOWER(bs.district_en) LIKE ?
+            OR bs.district_ta LIKE ?
+        ){type_filter};
         """,
         (like_pattern, like_pattern, raw_like, like_pattern, raw_like),
     ).fetchall()
@@ -98,22 +107,50 @@ def get_bus_types(conn: sqlite3.Connection | None = None) -> list[str]:
     return sorted(tokens)
 
 
-def search_stops(query: str | None = None, conn: sqlite3.Connection | None = None) -> list[dict[str, Any]]:
-    """Return bus stops matching query (or all stops if query is empty) using batch queries."""
+def search_stops(
+    query: str | None = None,
+    *,
+    kind: str = "all",
+    limit: int | None = 80,
+    conn: sqlite3.Connection | None = None,
+) -> list[dict[str, Any]]:
+    """Return bus stops matching query across GTFS intercity hubs and Chennai MTC stops."""
     db = conn or get_db()
     cleaned = (query or "").strip()
+    kind_clean = (kind or "all").strip().lower()
+
+    where_parts: list[str] = []
+    params: list[Any] = []
+
+    if kind_clean == "intercity":
+        where_parts.append("stop_type != 'Chennai MTC Bus Stop'")
+    elif kind_clean == "mtc":
+        where_parts.append("stop_type = 'Chennai MTC Bus Stop'")
 
     if cleaned:
-        stop_ids = resolve_stop_ids(cleaned, conn=db)
+        stop_ids = resolve_stop_ids(
+            cleaned,
+            conn=db,
+            intercity_only=(kind_clean == "intercity"),
+        )
         if not stop_ids:
             return []
-        placeholders = ",".join("?" for _ in stop_ids)
-        rows = db.execute(
-            f"SELECT * FROM bus_stops WHERE id IN ({placeholders}) ORDER BY name_en;",
-            tuple(stop_ids),
-        ).fetchall()
-    else:
-        rows = db.execute("SELECT * FROM bus_stops ORDER BY name_en;").fetchall()
+        # Cap IN-clause length to SQLite parameter limits while preserving all matches up to 500
+        bounded_ids = stop_ids[:500]
+        placeholders = ",".join("?" for _ in bounded_ids)
+        where_parts.append(f"id IN ({placeholders})")
+        params.extend(bounded_ids)
+
+    sql = "SELECT * FROM bus_stops"
+    if where_parts:
+        sql += " WHERE " + " AND ".join(where_parts)
+    sql += " ORDER BY CASE WHEN stop_type = 'Chennai MTC Bus Stop' THEN 1 ELSE 0 END, name_en"
+    if limit is not None:
+        sql += " LIMIT ?"
+        params.append(limit)
+    sql += ";"
+
+    rows = db.execute(sql, tuple(params)).fetchall()
 
     if not rows:
         return []
@@ -348,7 +385,7 @@ def search_routes(
     params: list[Any] = []
 
     if from_clean:
-        from_ids = resolve_stop_ids(from_clean, conn=db)
+        from_ids = resolve_stop_ids(from_clean, conn=db, intercity_only=True)
         if not from_ids:
             return []
         placeholders = ",".join("?" for _ in from_ids)
@@ -356,7 +393,7 @@ def search_routes(
         params.extend(from_ids)
 
     if to_clean:
-        to_ids = resolve_stop_ids(to_clean, conn=db)
+        to_ids = resolve_stop_ids(to_clean, conn=db, intercity_only=True)
         if not to_ids:
             return []
         placeholders = ",".join("?" for _ in to_ids)
@@ -392,7 +429,7 @@ def get_schedules(
     params: list[Any] = []
 
     if from_query and from_query.strip():
-        from_ids = resolve_stop_ids(from_query.strip(), conn=db)
+        from_ids = resolve_stop_ids(from_query.strip(), conn=db, intercity_only=True)
         if not from_ids:
             return []
         placeholders = ",".join("?" for _ in from_ids)
@@ -400,7 +437,7 @@ def get_schedules(
         params.extend(from_ids)
 
     if to_query and to_query.strip():
-        to_ids = resolve_stop_ids(to_query.strip(), conn=db)
+        to_ids = resolve_stop_ids(to_query.strip(), conn=db, intercity_only=True)
         if not to_ids:
             return []
         placeholders = ",".join("?" for _ in to_ids)
@@ -479,7 +516,7 @@ def get_fares(
     params: list[Any] = []
 
     if from_query and from_query.strip():
-        from_ids = resolve_stop_ids(from_query.strip(), conn=db)
+        from_ids = resolve_stop_ids(from_query.strip(), conn=db, intercity_only=True)
         if not from_ids:
             return []
         placeholders = ",".join("?" for _ in from_ids)
@@ -487,7 +524,7 @@ def get_fares(
         params.extend(from_ids)
 
     if to_query and to_query.strip():
-        to_ids = resolve_stop_ids(to_query.strip(), conn=db)
+        to_ids = resolve_stop_ids(to_query.strip(), conn=db, intercity_only=True)
         if not to_ids:
             return []
         placeholders = ",".join("?" for _ in to_ids)
@@ -657,6 +694,19 @@ def search_faqs(
 
     scored.sort(key=lambda pair: pair[0], reverse=True)
     return [pair[1] for pair in scored[:limit]]
+
+
+def get_corporations_metadata(conn: sqlite3.Connection | None = None) -> dict[str, Any]:
+    """Return TNSTC/SETC corporations, bus types metadata, and agency contacts."""
+    db = conn or get_db()
+    divisions = [dict(r) for r in db.execute("SELECT * FROM bus_divisions ORDER BY corporation_id;").fetchall()]
+    bus_types_info = [dict(r) for r in db.execute("SELECT * FROM bus_types_info ORDER BY type_id;").fetchall()]
+    contacts = [dict(r) for r in db.execute("SELECT * FROM agency_contacts ORDER BY contact_id;").fetchall()]
+    return {
+        "divisions": divisions,
+        "bus_types": bus_types_info,
+        "contacts": contacts,
+    }
 
 
 def save_contact_message(
